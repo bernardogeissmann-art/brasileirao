@@ -5,7 +5,7 @@
 // atualizar_textos.js, atualizar_noticias.js e atualizar_meu_time.js usam as funções daqui.
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
-import { simular, tabelaAtual, chancesDoJogo } from "../../site/js/simulacao.js";
+import { simular, tabelaAtual, chancesDoJogo, sementeDosDados } from "../../site/js/simulacao.js";
 import { brigasDoTime } from "../../site/js/briga.js";
 
 export const RAIZ = new URL("../../", import.meta.url);
@@ -38,7 +38,8 @@ function carregarCampeonato(campeonato) {
   const modelo = lerJson(`${pasta}modelo.json`);
   const config = lerJson(`${pasta}configuracao.json`);
   // "condicionais": também as chances conforme o resultado do próximo jogo (para as brigas da reta final).
-  const resultado = simular({ jogos, modelo, config }, { n: 10_000, semente: 7, condicionais: true });
+  // A semente vem dos jogos disputados: os mesmos números que o site mostra com estes dados.
+  const resultado = simular({ jogos, modelo, config }, { n: 10_000, semente: sementeDosDados(jogos), condicionais: true });
   const lista = tabelaAtual(jogos);
   return {
     campeonato, jogos, modelo, config, resultado, lista,
@@ -97,7 +98,8 @@ export function carregarContexto() {
     };
 
     // O próximo jogo, com as chances de vitória do ponto de vista do time.
-    const futuro = doTime.filter((j) => !j.disputado).sort((a, b) => a.data.localeCompare(b.data))[0];
+    // (Um jogo adiado fica de fora: a data dele no arquivo não vale mais.)
+    const futuro = doTime.filter((j) => !j.disputado && j.status_fonte !== "POSTPONED").sort((a, b) => a.data.localeCompare(b.data))[0];
     let proximo = null;
     if (futuro) {
       const c = chancesDoJogo(futuro, modelo);

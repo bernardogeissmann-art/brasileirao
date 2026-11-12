@@ -49,6 +49,31 @@ for (const id of COPAS) {
     }
   });
 
+  test(`${id}: no momento atual, um sorteio já marcado vale mesmo antes do 1º jogo da fase`, () => {
+    // A primeira fase de mata-mata da copa e o último momento ANTES dela começar (ex.: o fim da
+    // fase de grupos, quando as chaves já tinham sido sorteadas mas nenhum jogo delas rolara).
+    // (Na Copa do Brasil, que já começa no mata-mata, a 5ª fase não tem momento "antes": vale as oitavas.)
+    const momentoAntesDe = (f) => {
+      const primeiroJogo = dados.jogos.filter((j) => j.fase === f).map((j) => j.data).sort()[0];
+      return modelos.momentos.filter((m) => m.ate !== null && m.ate < primeiroJogo).at(-1);
+    };
+    const fase = ["playoffs", "quinta-fase", "oitavas"].find((f) => dados.jogos.some((j) => j.fase === f) && momentoAntesDe(f));
+    const antes = momentoAntesDe(fase);
+    const depois = { playoffs: "oitavas", "quinta-fase": "oitavas", oitavas: "quartas" }[fase];
+    const confrontos = new Map();
+    for (const j of dados.jogos.filter((j) => j.fase === fase)) confrontos.set(j.confronto, [j.mandante, j.visitante]);
+    // Como momento atual ("ultimo"), os confrontos marcados valem: de cada dupla real, passa
+    // exatamente um (as chances dos dois de chegar à fase seguinte somam 100%).
+    const comSorteio = simularMomento(dados, antes, formato, { n: 200, semente: 3, ultimo: true });
+    for (const [a, b] of confrontos.values()) {
+      assert.ok(Math.abs(comSorteio.times[a][depois] + comSorteio.times[b][depois] - 1) < 1e-9, `${a} x ${b}`);
+    }
+    // Como momento passado, o sorteio ainda não era conhecido: as duplas são sorteadas em cada
+    // simulação, e alguma dupla real não soma 100%.
+    const semSorteio = simularMomento(dados, antes, formato, { n: 200, semente: 3 });
+    assert.ok([...confrontos.values()].some(([a, b]) => Math.abs(semSorteio.times[a][depois] + semSorteio.times[b][depois] - 1) > 1e-9));
+  });
+
   test(`${id}: "Na disputa" mostra só quem ainda pode ser campeão, cada um num confronto`, () => {
     const chances = ler("chances.json");
     if (!mataMataEmAndamento(dados, chances)) return;   // copa já decidida: a página é a do histórico

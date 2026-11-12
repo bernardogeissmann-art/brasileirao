@@ -48,7 +48,7 @@ function cenarios(briga, times) {
   return `
     <div class="briga__proximo">
       <p class="briga__subtitulo">Próximo jogo: x ${adversario}, ${p.emCasa ? "em casa" : "fora"} · ${formatarDataJogo(p.data)}</p>
-      <ul class="briga__cenarios" aria-label="Chance ${SIGNIFICADO[briga.tipo]} conforme o resultado">
+      <ul class="briga__cenarios" aria-label="${SIGNIFICADO[briga.tipo].replace(/^de /, "")} conforme o resultado">
         ${item("Se vencer", p.vitoria, "vitoria")}
         ${item("Se empatar", p.empate, "empate")}
         ${item("Se perder", p.derrota, "derrota")}

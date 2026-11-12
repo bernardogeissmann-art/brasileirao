@@ -28,9 +28,11 @@ const dados = ler("jogos.json");
 const modelos = ler("modelos.json");
 
 const inicio = performance.now();
-const momentos = modelos.momentos.map((momento) => {
+const momentos = modelos.momentos.map((momento, i) => {
   // Semente fixa: rodando de novo com os mesmos dados, os números saem iguais.
-  const resultado = simularMomento(dados, momento, formato, { n: N_SIMULACOES_ESTADUAL, semente: 2026 });
+  // "ultimo": no momento atual, um sorteio já feito (jogos marcados) vale mesmo antes do 1º jogo.
+  const ultimo = i === modelos.momentos.length - 1;
+  const resultado = simularMomento(dados, momento, formato, { n: N_SIMULACOES_ESTADUAL, semente: 2026, ultimo });
   if (resultado.avisos.length > 0) {
     console.warn(`Aviso em ${momento.id}: ${resultado.avisos.join("; ")}`);
   }

@@ -46,12 +46,16 @@ export const COPA_DO_BRASIL_2026 = {
     const resultado = {};
     let vivos = null;
     for (const [fase, campo] of FASES) {
-      // Os confrontos já sorteados (os do arquivo de jogos) valem a partir do momento em que a
-      // fase começa; a 5ª fase já estava sorteada antes do 1º jogo. Antes disso, um sorteio por simulação.
-      let pares;
-      if (fase === "quinta-fase" || camp.temJogosReais(fase)) {
-        pares = camp.confrontosDaFase(fase);
-      } else {
+      // Os confrontos já sorteados (os do arquivo de jogos) valem assim que o sorteio é conhecido
+      // (os jogos da fase marcados, mesmo antes do 1º deles); a 5ª fase já estava sorteada antes
+      // do 1º jogo. Antes disso, um sorteio por simulação. Se o arquivo ainda não tiver todos os
+      // confrontos da fase (a ESPN publica aos poucos), vale o sorteio por simulação também.
+      let pares = null;
+      if (fase === "quinta-fase" || camp.faseSorteada(fase)) {
+        const doArquivo = camp.confrontosDaFase(fase);
+        if (fase === "quinta-fase" || doArquivo.length === vivos.length / 2) pares = doArquivo;
+      }
+      if (!pares) {
         const ordem = sim.sortear(vivos);
         pares = [];
         for (let i = 0; i < ordem.length; i += 2) pares.push([ordem[i], ordem[i + 1]]);

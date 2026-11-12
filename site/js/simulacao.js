@@ -21,6 +21,21 @@
 
 export const N_SIMULACOES_PADRAO = 10_000;   // o "_" só separa os milhares
 
+// Uma "semente" (o número que fixa os sorteios) calculada só a partir dos jogos já disputados.
+// Com a mesma semente, a simulação dá sempre os mesmos números. Assim o Início, o Simulador,
+// o Meu Time e os textos escritos pelos scripts mostram as MESMAS chances para os mesmos dados,
+// e os números só mudam quando um jogo acaba (sem isso, cada página sorteava do seu jeito e o
+// mesmo time podia aparecer com 31% numa página e 32% na outra).
+export function sementeDosDados(jogos) {
+  let semente = 0;
+  for (const jogo of [...jogos.jogos, ...(jogos.playoff ?? [])]) {
+    if (!jogo.disputado) continue;
+    // Mistura os gols de cada jogo num número inteiro (">>> 0" mantém o número dentro de 32 bits).
+    semente = (semente * 31 + jogo.gols_mandante * 7 + jogo.gols_visitante + 1) >>> 0;
+  }
+  return semente;
+}
+
 // Faixas da Série A (de, até), previstas nos Arts. 6º a 8º do REC 2026. São as mesmas da
 // ficha data/serie-a/configuracao.json (um teste confere) e valem quando a simulação
 // recebe dados sem ficha.
@@ -429,6 +444,8 @@ export function simular(dados, opcoes = {}) {
         roletaV: chancesAcumuladas(mediaV),
         fixado: fixadosPorId.get(jogo.id) ?? null,
         id: jogo.id, data: jogo.data ?? "",
+        // Jogo adiado: a data que está no arquivo não vale mais (a nova ainda não foi marcada).
+        adiado: jogo.status_fonte === "POSTPONED",
       });
     }
   }
@@ -466,10 +483,13 @@ export function simular(dados, opcoes = {}) {
   // 2 = derrota), em que posição o time terminou e se subiu. Assim a página mostra
   // "se vencer, X%; se empatar, Y%; se perder, Z%".
   // Também conta quais duplas se enfrentaram em cada confronto do playoff e quem passou.
+  // Um jogo adiado fica de fora dessa escolha: sem data nova, não dá para saber se ele é o
+  // próximo ou o último (ele continua sendo simulado normalmente).
   const rastrear = Boolean(playoff || opcoes.condicionais);
   const proximo = new Array(ids.length).fill(-1);         // time -> posição em "restantes"
   const ultimo = new Array(ids.length).fill(-1);
   restantes.forEach((jogo, i) => {
+    if (jogo.adiado) return;
     for (const t of [jogo.m, jogo.v]) {
       if (ultimo[t] === -1 || jogo.data >= restantes[ultimo[t]].data) ultimo[t] = i;
       if (proximo[t] === -1 || jogo.data < restantes[proximo[t]].data) proximo[t] = i;

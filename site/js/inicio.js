@@ -9,7 +9,7 @@
 //      (Libertadores, Copa do Brasil, Sul-Americana), elas vêm primeiro; as Séries A e B só
 //      aparecem se jogarem no mesmo dia.
 
-import { carregarDados, simular, tabelaAtual, chancesDoJogo, N_SIMULACOES_PADRAO } from "./simulacao.js";
+import { carregarDados, simular, tabelaAtual, chancesDoJogo, sementeDosDados, N_SIMULACOES_PADRAO } from "./simulacao.js";
 import {
   instalarCabecalho, montarRodape, cardTime, cartaoDestaque, mensagem, legendaCategorias, cabecalhoColunas,
   cardConfronto, legendaResultado, blocoCopaDoDia,
@@ -83,7 +83,8 @@ function calcularEMostrar(dados) {
   chapeu.textContent = `Brasileirão Série A ${jogos.temporada} · faltam ${restantes} de ${jogos.jogos.length} jogos`;
 
   const inicio = performance.now();               // marca a hora de início (em milésimos)
-  const resultado = simular(dados);
+  // A semente vem dos jogos disputados: as outras páginas usam a mesma e mostram os mesmos números.
+  const resultado = simular(dados, { semente: sementeDosDados(jogos) });
   const segundos = (performance.now() - inicio) / 1000;
 
   // Map: uma "agenda" que acha as chances de um time pelo id dele.

@@ -16,7 +16,9 @@ function listaDeDisputas(faixas) {
   return [
     { id: "titulo", titulo: "Título", faixa: faixas.titulo, cor: "titulo", detalhe: "1º lugar" },
     { id: "acesso_direto", titulo: "Acesso direto", faixa: faixas.acesso_direto, cor: "libertadores", detalhe: "1º e 2º sobem direto" },
-    { id: "g6", titulo: "Vaga no playoff", faixa: [1, ultimaDoPlayoff], cor: "sulamericana", detalhe: `terminar entre os ${ultimaDoPlayoff} primeiros` },
+    // Esta disputa é "terminar entre os 6 primeiros" (acesso direto OU playoff): é diferente da
+    // coluna "Playoff" da tabela, que conta só o 3º ao 6º. Por isso o nome não fala em "vaga no playoff".
+    { id: "g6", titulo: `Entre os ${ultimaDoPlayoff} primeiros`, faixa: [1, ultimaDoPlayoff], cor: "sulamericana", detalhe: "acesso direto ou vaga no playoff" },
     { id: "rebaixamento", titulo: "Rebaixamento", faixa: faixas.rebaixamento, cor: "rebaixamento", detalhe: `do ${faixas.rebaixamento[0]}º ao ${faixas.rebaixamento[1]}º caem`, ruim: true },
   ];
 }

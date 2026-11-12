@@ -82,8 +82,9 @@ export const SULAMERICANA_2026 = {
       sim.confronto(fase, a, b, { casaDaVolta: numeracao.get(a) < numeracao.get(b) ? a : b });
 
     // Antes do sorteio de verdade (que veio logo depois da fase de grupos), cada simulação
-    // faz o seu próprio sorteio. Depois dele, valem as chaves sorteadas.
-    const jaSorteado = camp.temJogosReais("playoffs");
+    // faz o seu próprio sorteio. Depois dele, valem as chaves sorteadas (assim que os jogos dos
+    // playoffs estiverem marcados, mesmo antes do 1º jogo).
+    const jaSorteado = camp.faseSorteada("playoffs");
     const timesDaLibertadores = DA_LIBERTADORES.map((id) => camp.numero.get(id));
     const rivaisDosPlayoffs = jaSorteado
       ? GRUPOS.map((g) => camp.numero.get(CHAVES_SORTEADAS.playoffs[g]))

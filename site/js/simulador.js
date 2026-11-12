@@ -7,7 +7,7 @@
 // Serve para a Série A (simulador.html) e para a Série B (serie-b.html): a página diz qual
 // campeonato é no <body data-campeonato="serie-b">. Sem isso, é a Série A.
 
-import { carregarDados, tabelaAtual } from "./simulacao.js";
+import { carregarDados, tabelaAtual, sementeDosDados } from "./simulacao.js";
 import { atualizarComEspn } from "./jogos-do-dia.js";
 import {
   instalarCabecalho, montarRodape, cardTime, mensagem, legendaCategorias, cabecalhoColunas, secaoRodada,
@@ -54,9 +54,10 @@ let temporizador = null;
 let semPalpites = null;            // resultado do cenário sem palpites (a base de comparação)
 let calculado = null;              // resultado mais recente: { versao, resultado, milissegundos }
 
-// Uma semente sorteada ao abrir a página. Todos os cálculos usam a mesma, então o
-// cenário com palpites e o sem palpites usam os mesmos sorteios nos outros jogos.
-const semente = Math.floor(Math.random() * 2 ** 31);
+// A semente dos sorteios, calculada a partir dos jogos disputados (depois que os dados chegam).
+// Todos os cálculos usam a mesma, então o cenário com palpites e o sem palpites usam os mesmos
+// sorteios nos outros jogos; e o cenário sem palpites bate com o da página inicial.
+let semente = 0;
 
 // O ajudante roda o arquivo trabalhador-simulacao.js separado da página.
 const ajudante = new Worker(new URL("./trabalhador-simulacao.js", import.meta.url), { type: "module" });
@@ -77,6 +78,7 @@ async function iniciar() {
   try {
     dados = await carregarDados(campeonato);
     await atualizarComEspn(dados.jogos);   // jogos que acabaram há pouco já entram com o placar final
+    semente = sementeDosDados(dados.jogos);
   } catch (erro) {
     console.error(erro);
     const aviso = `<strong>Não consegui carregar os dados.</strong><br>

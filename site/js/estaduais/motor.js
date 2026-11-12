@@ -18,7 +18,9 @@ export const N_SIMULACOES_ESTADUAL = 10_000;
 // PREPARAR UM MOMENTO (feito uma vez; depois serve para milhares de simulações)
 // ---------------------------------------------------------------------------
 
-export function prepararMomento(dados, momento) {
+//   opcoes.ultimo: true quando este é o momento atual (o "agora"): só nele os jogos já MARCADOS
+//                  (sorteados, mas ainda não jogados) contam como sorteio conhecido.
+export function prepararMomento(dados, momento, { ultimo = false } = {}) {
   const ids = Object.keys(dados.times);
   const n = ids.length;
   const numero = new Map(ids.map((id, i) => [id, i]));   // "barra" -> 1, por exemplo
@@ -42,6 +44,10 @@ export function prepararMomento(dados, momento) {
     const par = Math.min(m, v) * n + Math.max(m, v);
     (reaisDoPar.get(j.fase)[par] ??= []).push(jogo);   // "??=" cria a lista se ainda não existe
   }
+
+  // Fases que têm algum jogo no arquivo (jogado ou só marcado): se os jogos de uma fase de
+  // mata-mata já estão marcados, é porque o sorteio dela já aconteceu.
+  const marcadas = new Set(dados.jogos.map((j) => j.fase));
 
   // Grupos da 1ª fase, como listas de números.
   const grupos = {};
@@ -85,6 +91,11 @@ export function prepararMomento(dados, momento) {
     ids, n, numero, grupos, calendario, roleta, confrontosDaFase,
     // Já houve algum jogo real desta fase neste momento? (ex.: o sorteio do mata-mata já foi feito)
     temJogosReais: (fase) => reais.has(fase),
+    // O sorteio desta fase já é conhecido? Sim se já houve jogo real dela ou se, no momento atual,
+    // os jogos dela já estão marcados no arquivo. (Nos momentos passados, só o jogo real conta:
+    // antes do sorteio, ninguém sabia as chaves.) Entre o sorteio e o 1º jogo, sem isso, o site
+    // seguiria sorteando confrontos ao acaso, embora as chaves já fossem conhecidas.
+    faseSorteada: (fase) => reais.has(fase) || (ultimo && marcadas.has(fase)),
     real: (fase, m, v) => reais.get(fase)?.[m * n + v],
     reaisDoConfronto: (fase, a, b) => reaisDoPar.get(fase)?.[Math.min(a, b) * n + Math.max(a, b)] ?? [],
   };
@@ -364,8 +375,9 @@ export function criarSimulador(camp, sorteioGols, sorteioDesempate) {
 // ---------------------------------------------------------------------------
 
 // Simula um momento N vezes e conta quantas vezes cada time alcançou cada resultado.
-export function simularMomento(dados, momento, formato, { n = N_SIMULACOES_ESTADUAL, semente = 1 } = {}) {
-  const camp = prepararMomento(dados, momento);
+//   ultimo: true quando este é o momento atual (veja prepararMomento)
+export function simularMomento(dados, momento, formato, { n = N_SIMULACOES_ESTADUAL, semente = 1, ultimo = false } = {}) {
+  const camp = prepararMomento(dados, momento, { ultimo });
   // O calendário da 1ª fase é preparado uma vez só (e não a cada simulação).
   const calendarios = new Map();
   const campComCache = { ...camp, calendario: (fase) => {

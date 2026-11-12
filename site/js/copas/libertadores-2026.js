@@ -64,8 +64,9 @@ export const LIBERTADORES_2026 = {
       sim.confronto(fase, a, b, { casaDaVolta: numeracao.get(a) < numeracao.get(b) ? a : b });
 
     // Antes do sorteio de verdade (logo depois da fase de grupos), cada simulação faz o seu.
+    // (Depois do sorteio, as chaves valem assim que os jogos das oitavas estiverem marcados.)
     let chave = OITAVAS_SORTEADAS;
-    if (!camp.temJogosReais("oitavas")) {
+    if (!camp.faseSorteada("oitavas")) {
       const ordem = sim.sortear(GRUPOS);
       chave = GRUPOS.map((g, i) => [g, ordem[i]]);
     }

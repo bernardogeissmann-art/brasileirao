@@ -10,7 +10,7 @@
 //   7) toca, ao vivo, as rádios que cobrem o time (data/radios.json).
 
 import { lerIngressos, enderecoDoIngresso } from "./ingressos.js";
-import { carregarDados, simular, tabelaAtual, chancesDoJogo } from "./simulacao.js";
+import { carregarDados, simular, tabelaAtual, chancesDoJogo, sementeDosDados } from "./simulacao.js";
 import { atualizarComEspn } from "./jogos-do-dia.js";
 import { brigasDoTime } from "./briga.js";
 import { blocoBrigas } from "./componentes-briga.js";
@@ -230,7 +230,8 @@ function montarChances(id) {
   const doCampeonato = campeonatos[campeonato];
   // Calcula só na primeira vez. "condicionais" pede também as chances conforme o resultado
   // do próximo jogo de cada time (usadas no bloco da reta final).
-  doCampeonato.resultado ??= simular(dados, { condicionais: true });
+  // A semente vem dos jogos disputados: os mesmos números do Início e do texto "Situação atual".
+  doCampeonato.resultado ??= simular(dados, { condicionais: true, semente: sementeDosDados(dados.jogos) });
   doCampeonato.chances ??= new Map(doCampeonato.resultado.times.map((t) => [t.id, t]));
   const c = doCampeonato.chances.get(id);
   montarBriga(id, doCampeonato.resultado);
@@ -343,7 +344,8 @@ function montarJogos(id) {
       <span class="jogo-mt__placar">${j.golsPro} × ${j.golsContra}</span>
     </li>`).join("") || `<li class="bloco__nota">Nenhum jogo ainda.</li>`;
 
-  const proximos = todos.filter((j) => !j.disputado).sort((a, b) => a.data.localeCompare(b.data)).slice(0, 3);
+  // (Um jogo adiado fica de fora: a data dele no arquivo não vale mais; ele volta quando for remarcado.)
+  const proximos = todos.filter((j) => !j.disputado && j.status_fonte !== "POSTPONED").sort((a, b) => a.data.localeCompare(b.data)).slice(0, 3);
   // Só o primeiro próximo jogo ganha o botão "Comprar ingressos" (e só até a hora do início).
   const ingressoDoProximo = proximos[0] ? enderecoDoIngresso(proximos[0], ingressos) : null;
   $("proximos").innerHTML = proximos.map((j, i) => {
