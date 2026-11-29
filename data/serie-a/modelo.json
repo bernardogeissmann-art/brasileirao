@@ -1,132 +1,132 @@
 {
   "descricao": "gols_mandante ~ Poisson(ataque_mandante * defesa_visitante * fator_casa); gols_visitante ~ Poisson(ataque_visitante * defesa_mandante). Média dos ataques = 1. Defesa maior = sofre mais gols.",
   "temporada": 2026,
-  "dados_baixados_em": "2026-11-29T18:31:34-03:00",
-  "estimado_em": "2026-11-29T18:32:12-03:00",
-  "jogos_usados": 363,
-  "fator_casa": 1.3589503870804869,
-  "log_verossimilhanca": -995.6576398221966,
-  "empates_esperados": 88.55923748655373,
+  "dados_baixados_em": "2026-11-29T19:29:47-03:00",
+  "estimado_em": "2026-11-29T19:30:22-03:00",
+  "jogos_usados": 366,
+  "fator_casa": 1.3546544706852193,
+  "log_verossimilhanca": -1004.8302168946097,
+  "empates_esperados": 89.19745200432452,
   "times": {
     "bahia": {
       "nome": "Bahia",
-      "ataque": 1.0463866707766183,
-      "defesa": 1.0844559696188107,
-      "forca": 0.9648954868535844
+      "ataque": 1.0532917368547745,
+      "defesa": 1.076019674425753,
+      "forca": 0.9788777676550311
     },
     "botafogo": {
       "nome": "Botafogo",
-      "ataque": 0.9976278834042878,
-      "defesa": 1.3709501682460494,
-      "forca": 0.7276908428266372
+      "ataque": 0.9851048659793626,
+      "defesa": 1.3868332003343127,
+      "forca": 0.7103268552713414
     },
     "bragantino": {
       "nome": "Bragantino",
-      "ataque": 0.9534251010876851,
-      "defesa": 0.9620175558288807,
-      "forca": 0.9910682973620036
+      "ataque": 0.9496869043435013,
+      "defesa": 0.9633836151948527,
+      "forca": 0.9857827031357793
     },
     "chapecoense": {
       "nome": "Chapecoense",
-      "ataque": 0.7669719525638462,
-      "defesa": 1.7105300711452305,
-      "forca": 0.44838261864074963
+      "ataque": 0.7644145545360551,
+      "defesa": 1.7131609122409417,
+      "forca": 0.4462012581971323
     },
     "clube-do-remo": {
       "nome": "Clube do Remo",
-      "ataque": 0.8703450962213513,
-      "defesa": 1.4457652635669997,
-      "forca": 0.6019961318437207
+      "ataque": 0.8669080072970436,
+      "defesa": 1.4480778486761001,
+      "forca": 0.5986611894447602
     },
     "corinthians": {
       "nome": "Corinthians",
-      "ataque": 0.8586930573367085,
-      "defesa": 0.9968533317465839,
-      "forca": 0.8614036087256637
+      "ataque": 0.8553017028301411,
+      "defesa": 0.9983008097855596,
+      "forca": 0.8567574967848263
     },
     "coritiba": {
       "nome": "Coritiba",
-      "ataque": 0.8469219358975328,
-      "defesa": 1.2415924740035453,
-      "forca": 0.6821255392815102
+      "ataque": 0.8668739902466737,
+      "defesa": 1.2466555613686194,
+      "forca": 0.6953596623713698
     },
     "cruzeiro": {
       "nome": "Cruzeiro",
-      "ataque": 1.2310294738355743,
-      "defesa": 1.1515923879461585,
-      "forca": 1.0689802109851474
+      "ataque": 1.2262026489364626,
+      "defesa": 1.1533422755821636,
+      "forca": 1.0631732443151118
     },
     "flamengo": {
       "nome": "Flamengo",
-      "ataque": 1.5514293180996708,
-      "defesa": 0.7451678370827808,
-      "forca": 2.0819864209025467
+      "ataque": 1.5488443043863451,
+      "defesa": 0.7731654117533092,
+      "forca": 2.0032508966923737
     },
     "fluminense": {
       "nome": "Fluminense",
-      "ataque": 1.1466351908638035,
-      "defesa": 0.9958661179893946,
-      "forca": 1.15139492161738
+      "ataque": 1.1423197191276295,
+      "defesa": 0.9972905339803323,
+      "forca": 1.1454232043780308
     },
     "gremio": {
       "nome": "Grêmio",
-      "ataque": 0.8349037707226644,
-      "defesa": 1.0873175844957623,
-      "forca": 0.7678564042628323
+      "ataque": 0.8315990843423053,
+      "defesa": 1.0889052084827089,
+      "forca": 0.7637019989105054
     },
     "internacional": {
       "nome": "Internacional",
-      "ataque": 0.8569298721448905,
-      "defesa": 1.1520948718191126,
-      "forca": 0.7438014812025261
+      "ataque": 0.8535408344779531,
+      "defesa": 1.1536869233314728,
+      "forca": 0.7398374872909235
     },
     "mineiro": {
       "nome": "Atlético Mineiro",
-      "ataque": 0.9373247154269442,
-      "defesa": 0.9634434915147589,
-      "forca": 0.97289018368192
+      "ataque": 0.9334525878238715,
+      "defesa": 0.9651391225400667,
+      "forca": 0.9671689459310259
     },
     "mirassol": {
       "nome": "Mirassol",
-      "ataque": 0.8169485003182411,
-      "defesa": 1.14087216639482,
-      "forca": 0.7160736534574381
+      "ataque": 0.8137042238698137,
+      "defesa": 1.142524101562151,
+      "forca": 0.7121987385274864
     },
     "palmeiras": {
       "nome": "Palmeiras",
-      "ataque": 1.2863121746481052,
-      "defesa": 0.6697809293134305,
-      "forca": 1.9204968644996505
+      "ataque": 1.2815126325511363,
+      "defesa": 0.671161194454978,
+      "forca": 1.9093961974243747
     },
     "paranaense": {
       "nome": "Athletico Paranaense",
-      "ataque": 1.1676767598707924,
-      "defesa": 1.1072350117018055,
-      "forca": 1.0545880030257433
+      "ataque": 1.1630698122934793,
+      "defesa": 1.1087732464161886,
+      "forca": 1.0489699458864017
     },
     "santos": {
       "nome": "Santos",
-      "ataque": 1.083808317024181,
-      "defesa": 1.202403330658782,
-      "forca": 0.9013683590100967
+      "ataque": 1.1142863024753666,
+      "defesa": 1.21883279756003,
+      "forca": 0.9142240877551425
     },
     "sao-paulo": {
       "nome": "São Paulo",
-      "ataque": 0.8662440360796663,
-      "defesa": 0.9644360475692414,
-      "forca": 0.8981871200925581
+      "ataque": 0.8629836426923617,
+      "defesa": 0.9658391122745102,
+      "forca": 0.893506622091615
     },
     "vasco-da-gama": {
       "nome": "Vasco da Gama",
-      "ataque": 0.9902303232997951,
-      "defesa": 1.2183929565863472,
-      "forca": 0.8127347732493377
+      "ataque": 0.9873625192486825,
+      "defesa": 1.2205384837739734,
+      "forca": 0.8089564830399302
     },
     "vitoria": {
       "nome": "Vitória",
-      "ataque": 0.8901558503776393,
-      "defesa": 1.266128719783008,
-      "forca": 0.7030532018341675
+      "ataque": 0.8995399256870408,
+      "defesa": 1.306217520912518,
+      "forca": 0.6886601284130885
     }
   }
 }
