@@ -17,10 +17,12 @@ export function entradaValida(c) {
 }
 
 // A lista do YouTube de uma entrada: a playlist escolhida ou, para um canal, a lista "UULF" +
-// código do canal sem o "UC" (os vídeos do canal, sem Shorts nem lives). Vídeo avulso: nenhuma.
+// código do canal sem o "UC" (os vídeos do canal, sem Shorts nem lives). Canal com "lives": true
+// (que publica as coletivas como transmissões ao vivo) usa a lista "UULV", só das lives.
+// Vídeo avulso: nenhuma.
 export function listaDoYouTube(c) {
   if (c.tipo === "destaque" || !entradaValida(c)) return null;
-  return c.playlist ?? `UULF${c.canal.slice(2)}`;
+  return c.playlist ?? `${c.lives ? "UULV" : "UULF"}${c.canal.slice(2)}`;
 }
 
 // O endereço do player e o link "ver no YouTube" de uma entrada. "guardados" são os vídeos
@@ -35,7 +37,7 @@ export function playerDaEntrada(c, guardados = []) {
   }
   const link = c.playlist
     ? { endereco: `https://www.youtube.com/playlist?list=${c.playlist}`, texto: "Ver a playlist no YouTube" }
-    : { endereco: `https://www.youtube.com/channel/${c.canal}/videos`, texto: "Ver o canal no YouTube" };
+    : { endereco: `https://www.youtube.com/channel/${c.canal}/${c.lives ? "streams" : "videos"}`, texto: "Ver o canal no YouTube" };
   const videos = guardados.filter((v) => CODIGO_VIDEO.test(v));
   if (videos.length === 0) return { player: `${BASE}videoseries?list=${listaDoYouTube(c)}`, link };
   // Toca o primeiro vídeo e, depois dele, os outros (o parâmetro "playlist" monta a fila).

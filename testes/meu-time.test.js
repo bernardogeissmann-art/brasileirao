@@ -276,6 +276,10 @@ test("o player toca os vídeos guardados; sem eles, a lista do próprio YouTube"
   assert.equal(playerDaEntrada(canal, ["aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc"]).player,
     "https://www.youtube-nocookie.com/embed/aaaaaaaaaaa?playlist=bbbbbbbbbbb,ccccccccccc");
   assert.equal(listaDoYouTube({ tipo: "destaque", video: "Rrr110vATC4" }), null);
+  // Canal que publica as coletivas como lives: lista "UULV" e link para a aba de lives.
+  const lives = { ...canal, lives: true };
+  assert.equal(listaDoYouTube(lives), "UULVBKc-rPDivvwFiWdG-81wxw");
+  assert.equal(playerDaEntrada(lives).link.endereco, "https://www.youtube.com/channel/UCBKc-rPDivvwFiWdG-81wxw/streams");
 });
 
 test("Reta final: times numa briga ganham o bloco especial e o texto foca na luta", async () => {
