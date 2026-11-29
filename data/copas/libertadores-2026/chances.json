@@ -1,8 +1,8 @@
 {
  "competicao": "Copa Libertadores",
  "temporada": 2026,
- "dados_baixados_em": "2026-11-28T05:13:06-03:00",
- "calculado_em": "2026-11-28T08:13:17.258Z",
+ "dados_baixados_em": "2026-11-29T05:13:10-03:00",
+ "calculado_em": "2026-11-29T08:13:16.799Z",
  "simulacoes": 10000,
  "momentos": [
   {
@@ -2969,6 +2969,238 @@
      "semifinal": 1,
      "final": 1,
      "titulo": 0.5608
+    },
+    "penarol": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "platense": {
+     "oitavas": 1,
+     "quartas": 1,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "rosario-central": {
+     "oitavas": 1,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "sporting-cristal": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "ucv-fc": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "universidad-catolica": {
+     "oitavas": 1,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "universitario": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    }
+   }
+  },
+  {
+   "id": "final-1",
+   "rotulo": "Fim do campeonato",
+   "curto": "Fim",
+   "ate": "2026-11-28T17:00:00-03:00",
+   "times": {
+    "always-ready": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "atletico-junior": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "barcelona-sc": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "boca-juniors": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "bolivar": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "cerro-porteno": {
+     "oitavas": 1,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "coquimbo-unido": {
+     "oitavas": 1,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "corinthians": {
+     "oitavas": 1,
+     "quartas": 1,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "cruzeiro": {
+     "oitavas": 1,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "cusco-fc": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "deportes-tolima": {
+     "oitavas": 1,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "deportivo-la-guaira": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "estudiantes-de-la-plata": {
+     "oitavas": 1,
+     "quartas": 1,
+     "semifinal": 1,
+     "final": 1,
+     "titulo": 0
+    },
+    "flamengo": {
+     "oitavas": 1,
+     "quartas": 1,
+     "semifinal": 1,
+     "final": 0,
+     "titulo": 0
+    },
+    "fluminense": {
+     "oitavas": 1,
+     "quartas": 1,
+     "semifinal": 1,
+     "final": 0,
+     "titulo": 0
+    },
+    "independiente-del-valle": {
+     "oitavas": 1,
+     "quartas": 1,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "independiente-medellin": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "independiente-rivadavia": {
+     "oitavas": 1,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "independiente-santa-fe": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "lanus": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "libertad": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "liga-de-quito": {
+     "oitavas": 1,
+     "quartas": 1,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "mirassol": {
+     "oitavas": 1,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "nacional": {
+     "oitavas": 0,
+     "quartas": 0,
+     "semifinal": 0,
+     "final": 0,
+     "titulo": 0
+    },
+    "palmeiras": {
+     "oitavas": 1,
+     "quartas": 1,
+     "semifinal": 1,
+     "final": 1,
+     "titulo": 1
     },
     "penarol": {
      "oitavas": 0,

@@ -2,7 +2,7 @@
   "competicao": "Copa Libertadores",
   "temporada": 2026,
   "fonte": "ESPN (site.api.espn.com)",
-  "baixado_em": "2026-11-28T05:13:06-03:00",
+  "baixado_em": "2026-11-29T05:13:10-03:00",
   "liga_espn": "conmebol.libertadores",
   "times": {
     "always-ready": {
@@ -2657,21 +2657,15 @@
       "mandante": "palmeiras",
       "visitante": "estudiantes-de-la-plata",
       "neutro": true,
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
+      "disputado": true,
+      "gols_mandante": 1,
+      "gols_visitante": 0,
       "penaltis_mandante": null,
       "penaltis_visitante": null,
-      "status_fonte": "STATUS_SCHEDULED",
+      "status_fonte": "STATUS_FULL_TIME",
       "estadio": "Estadio Centenario",
       "perna": 1,
-      "transmissao": [
-        "Disney+",
-        "Globo",
-        "globoplay",
-        "Paramount+",
-        "Ge TV"
-      ]
+      "transmissao": null
     }
   ]
 }

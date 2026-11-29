@@ -1,8 +1,8 @@
 {
   "competicao": "Copa Libertadores",
   "temporada": 2026,
-  "dados_baixados_em": "2026-11-28T05:13:06-03:00",
-  "estimado_em": "2026-11-28T05:13:12-03:00",
+  "dados_baixados_em": "2026-11-29T05:13:10-03:00",
+  "estimado_em": "2026-11-29T05:13:12-03:00",
   "parametros": {
     "forca_prior": 3,
     "gols_por_jogo_prior": 2.5,
@@ -1815,6 +1815,145 @@
         "universitario": {
           "ataque": 0.7619601758377914,
           "defesa": 0.9443008945257326
+        }
+      }
+    },
+    {
+      "id": "final-1",
+      "rotulo": "Fim do campeonato",
+      "curto": "Fim",
+      "ate": "2026-11-28T17:00:00-03:00",
+      "jogos_usados": 125,
+      "jogos_do_brasileirao": 363,
+      "fator_casa": 1.3916015043985632,
+      "times": {
+        "always-ready": {
+          "ataque": 1.0311552614021606,
+          "defesa": 1.3151010843125284
+        },
+        "atletico-junior": {
+          "ataque": 0.9481230453549342,
+          "defesa": 1.284360831367533
+        },
+        "barcelona-sc": {
+          "ataque": 0.5513860020719104,
+          "defesa": 1.4127295863153058
+        },
+        "boca-juniors": {
+          "ataque": 0.8289263455168223,
+          "defesa": 0.8307955726738148
+        },
+        "bolivar": {
+          "ataque": 0.8928666057600244,
+          "defesa": 0.9431381617256275
+        },
+        "cerro-porteno": {
+          "ataque": 0.8494050762424181,
+          "defesa": 0.5099955055955585
+        },
+        "coquimbo-unido": {
+          "ataque": 0.9123542895383199,
+          "defesa": 0.8659445959866542
+        },
+        "corinthians": {
+          "ataque": 0.9677124541126783,
+          "defesa": 0.8502598653613764
+        },
+        "cruzeiro": {
+          "ataque": 1.3005150404627097,
+          "defesa": 0.9670139139615779
+        },
+        "cusco-fc": {
+          "ataque": 0.8123994104836679,
+          "defesa": 1.2992756364324343
+        },
+        "deportes-tolima": {
+          "ataque": 0.8885202340470336,
+          "defesa": 1.046196465331012
+        },
+        "deportivo-la-guaira": {
+          "ataque": 0.9865892618870631,
+          "defesa": 1.3726502847744901
+        },
+        "estudiantes-de-la-plata": {
+          "ataque": 0.8839282004779881,
+          "defesa": 0.531795938427197
+        },
+        "flamengo": {
+          "ataque": 1.6375635273141438,
+          "defesa": 0.6121993160286947
+        },
+        "fluminense": {
+          "ataque": 1.1975197966843705,
+          "defesa": 0.8490049333272447
+        },
+        "independiente-del-valle": {
+          "ataque": 1.263607225349769,
+          "defesa": 0.853849145589932
+        },
+        "independiente-medellin": {
+          "ataque": 1.0164948151667297,
+          "defesa": 1.2676337007962284
+        },
+        "independiente-rivadavia": {
+          "ataque": 1.482910932111043,
+          "defesa": 0.7715104993338845
+        },
+        "independiente-santa-fe": {
+          "ataque": 0.8992082448319213,
+          "defesa": 1.0699234587793218
+        },
+        "lanus": {
+          "ataque": 0.6002824106705795,
+          "defesa": 1.0001537540371428
+        },
+        "libertad": {
+          "ataque": 0.7609985339994887,
+          "defesa": 1.4933425959256867
+        },
+        "liga-de-quito": {
+          "ataque": 1.0206933288920772,
+          "defesa": 0.8342269051441523
+        },
+        "mirassol": {
+          "ataque": 0.9025504044068536,
+          "defesa": 0.9579227252586877
+        },
+        "nacional": {
+          "ataque": 1.0183113664747272,
+          "defesa": 1.302015295838596
+        },
+        "palmeiras": {
+          "ataque": 1.4062725242078766,
+          "defesa": 0.6537511575453726
+        },
+        "penarol": {
+          "ataque": 0.7213687070700464,
+          "defesa": 1.1224032799500343
+        },
+        "platense": {
+          "ataque": 0.9748464917471269,
+          "defesa": 0.988615953827765
+        },
+        "rosario-central": {
+          "ataque": 0.8643488785494056,
+          "defesa": 0.42774800998806456
+        },
+        "sporting-cristal": {
+          "ataque": 1.0152583882579818,
+          "defesa": 1.1249081313454132
+        },
+        "ucv-fc": {
+          "ataque": 1.035316108400142,
+          "defesa": 1.3961418648410566
+        },
+        "universidad-catolica": {
+          "ataque": 1.003952885187079,
+          "defesa": 0.9621814222681562
+        },
+        "universitario": {
+          "ataque": 0.7630897106336338,
+          "defesa": 0.9346562338837303
         }
       }
     }
