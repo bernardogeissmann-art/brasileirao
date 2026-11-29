@@ -2,7 +2,7 @@
   "fonte": "football-data.org",
   "competicao": "Campeonato Brasileiro Série A",
   "temporada": 2026,
-  "baixado_em": "2026-11-28T22:51:06-03:00",
+  "baixado_em": "2026-11-28T23:52:46-03:00",
   "times": {
     "bahia": {
       "nome": "Bahia",
@@ -4891,16 +4891,12 @@
       "data": "2026-11-28T21:00:00-03:00",
       "mandante": "botafogo",
       "visitante": "bahia",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "IN_PLAY",
+      "disputado": true,
+      "gols_mandante": 1,
+      "gols_visitante": 2,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio Nilton Santos (Engenhão)",
-      "transmissao": [
-        "sportv",
-        "Premiere",
-        "globoplay"
-      ]
+      "transmissao": null
     },
     {
       "id": 555104,
