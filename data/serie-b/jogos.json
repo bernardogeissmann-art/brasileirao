@@ -2,7 +2,7 @@
   "fonte": "ESPN",
   "competicao": "Campeonato Brasileiro Série B",
   "temporada": 2026,
-  "baixado_em": "2026-11-28T05:12:55-03:00",
+  "baixado_em": "2026-11-28T22:51:51-03:00",
   "times": {
     "america-mineiro": {
       "nome": "América Mineiro",
@@ -814,10 +814,7 @@
       "gols_visitante": 2,
       "status_fonte": "FINISHED",
       "estadio": "Estádio Presidente Vargas",
-      "transmissao": [
-        "Disney+",
-        "SportyNet"
-      ]
+      "transmissao": null
     },
     {
       "id": 401860117,
@@ -5152,10 +5149,10 @@
       "data": "2026-11-28T20:00:00-03:00",
       "mandante": "fortaleza",
       "visitante": "criciuma",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "SCHEDULED",
+      "disputado": true,
+      "gols_mandante": 2,
+      "gols_visitante": 0,
+      "status_fonte": "FINISHED",
       "estadio": "Arena Castelão",
       "transmissao": null
     }

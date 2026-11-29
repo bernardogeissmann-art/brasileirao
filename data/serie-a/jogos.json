@@ -2,7 +2,7 @@
   "fonte": "football-data.org",
   "competicao": "Campeonato Brasileiro Série A",
   "temporada": 2026,
-  "baixado_em": "2026-11-28T05:12:04-03:00",
+  "baixado_em": "2026-11-28T22:51:06-03:00",
   "times": {
     "bahia": {
       "nome": "Bahia",
@@ -4894,7 +4894,7 @@
       "disputado": false,
       "gols_mandante": null,
       "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "status_fonte": "IN_PLAY",
       "estadio": "Estádio Nilton Santos (Engenhão)",
       "transmissao": [
         "sportv",
