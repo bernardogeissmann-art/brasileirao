@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T08:40:49.464Z",
+ "gerado_em": "2026-11-30T16:00:50.395Z",
  "times": {
   "bahia": {
    "texto": "O Bahia vive uma fase de altos e baixos: 7 pontos nos últimos cinco jogos. No último jogo, venceu o Botafogo por 2 a 1 fora de casa. Em 6º lugar, com 57 pontos, a briga pela Libertadores está aberta: 16% de chance pelas nossas contas. Nos últimos 5 jogos, foram 7 gols marcados e 7 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Botafogo x Bahia: Tite e Rogério Ceni se reencontram em momentos opostos da carreira” (Globo Esporte). Agora o desafio é o Atlético Mineiro, em casa, quarta, 02/12, num jogo equilibrado: 46% de chance de vitória pelo modelo.",
@@ -408,19 +408,19 @@
    "texto_em": "2026-11-29T22:30:31.174Z",
    "videos": {
     "UULFbCD35_3aBxTYcpm8M2LviA": [
+     "Tigmuo-OiBw",
+     "-MoCKy0A4LE",
+     "FMXsmaIZUsg",
+     "JxFr69tONeY",
+     "4x_wJ7NI-UU",
      "nVdhh8wWbXY",
      "4Gnwz14whWM",
      "9iu5hijt1Bw",
      "iq9bDctdsyQ",
-     "9PWqyy4164I",
-     "84Xvoa4fMdk",
-     "f3jIgYioIcA",
-     "M_nqJxfoCPQ",
-     "HvcLZqs3_uQ",
-     "yXjz6Rf_Ud8"
+     "9PWqyy4164I"
     ]
    },
-   "videos_em": "2026-11-22T17:22:29.106Z"
+   "videos_em": "2026-11-30T16:00:44.892Z"
   },
   "cruzeiro": {
    "texto": "O Cruzeiro vive grande fase: 5 vitórias nos últimos cinco jogos. No último jogo, venceu o Fluminense por 1 a 0 fora de casa. São 7 vitórias seguidas. Em 3º lugar, com 69 pontos, o Cruzeiro já garantiu a vaga na Libertadores. Nos últimos 5 jogos, foram 9 gols marcados e 4 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Escalação do Cruzeiro: Gerson e Kaio Jorge voltam, mas Artur tem dúvida em meio a desfalques”, segundo o Globo Esporte. Agora o desafio é o Internacional, em casa, quarta, 02/12, e o Cruzeiro chega como favorito: 59% de chance de vitória.",
@@ -538,31 +538,31 @@
    "texto_em": "2026-11-29T22:30:31.174Z",
    "videos": {
     "UULF084Mraf1n0rUIhz0V3sZfg": [
-     "15y9EYefvpA",
-     "I7XImrb3Hoo",
-     "HWHtUiFcKss",
-     "2Ep2WB-EGL8",
-     "3V2d3wIYVtw",
-     "4w9lbhbCOu0",
-     "IDiWjZWDf2g",
-     "65ycZezaOio",
-     "IPYSyvorwsQ",
-     "MtY2rp-kAvw"
+     "ByNm3vkknpw",
+     "08VWh2rYb8E",
+     "RRWA4VTr4ZQ",
+     "f4XtEZ9k41o",
+     "EUn-GrEd5Rk",
+     "Lspf1-mrjmY",
+     "p1_gIP2u4UE",
+     "5dzH-kYeN7s",
+     "BmetEqvHhBs",
+     "iaM7YdVX8oo"
     ],
     "UULFOH0UtunvcOtBYvmHfHK3Nw": [
+     "kL38uZIZk4A",
+     "uL7AVTh1_EM",
+     "ZstjaorHzTo",
+     "iXCwfEif7j0",
+     "TVbbNe-0pyY",
+     "zwrttJ2fLKI",
      "hHxppNNbywY",
      "QqSm1QjhQ0A",
      "4zOgRakNOoE",
-     "2t_bpV12wdY",
-     "3_28QxD2axg",
-     "Bt9I5BEasx0",
-     "t0OxTAkj6ik",
-     "krCVYfz7xvI",
-     "wrsfaKbjrdE",
-     "q1mlIl75E6A"
+     "2t_bpV12wdY"
     ]
    },
-   "videos_em": "2026-11-22T15:42:32.833Z"
+   "videos_em": "2026-11-30T16:00:46.745Z"
   },
   "fluminense": {
    "texto": "O Fluminense vive grande fase: 4 vitórias nos últimos cinco jogos. No último jogo, perdeu para o Cruzeiro por 1 a 0 em casa. Em 4º lugar, com 63 pontos, o Fluminense já garantiu a vaga na Libertadores. A defesa vem segura, com só 2 gols sofridos. Fora de campo, o assunto da semana é: “Escalação do Fluminense: Marcão tem dúvida no ataque, e Martinelli pode voltar aos titulares” (Globo Esporte). Agora o desafio é o Bragantino, fora de casa, quarta, 02/12. Jogo difícil: o modelo dá 32% de chance de vitória.",
@@ -1082,6 +1082,8 @@
    "texto_em": "2026-11-29T22:30:31.174Z",
    "videos": {
     "UULF-6BRAVobi7q0paklYjgW3Q": [
+     "UlW5MYdrPbs",
+     "teITfp9C3AM",
      "H5XZPOWtUNc",
      "k3Udtm3PgwI",
      "PUMtdhtZ4Xw",
@@ -1089,24 +1091,22 @@
      "OxiFYiepMZ4",
      "Uk-Ilpog06Y",
      "jX-MBXGZ4V4",
-     "AdjFHmuD7pI",
-     "TRt2ZZyUbpo",
-     "pljW3JfhEaE"
+     "AdjFHmuD7pI"
     ],
     "UULF0uRT_armQXqds_rjTjqJ0g": [
-     "W_2xTmQEFKc",
-     "w3N4LaOFwkc",
-     "klqQNI2NvJY",
-     "kdKtA5ZkRVc",
-     "CG2wQyTeNrQ",
-     "I6DNylRSDsk",
-     "4GhU0hla2H0",
-     "nWNdqvI8Mzo",
-     "XH2KXyuJOPY",
-     "I8AU5AAj_Mg"
+     "O2vr4CThHoA",
+     "Eo0sswIVeRE",
+     "m2YZSTrrkQE",
+     "5LzFvW4zF54",
+     "GSp9gwqvYWQ",
+     "YtYdDK_JeLM",
+     "qh9j_D6YuCc",
+     "JCajGBNzDIc",
+     "BgY9U0w46E4",
+     "JdPoJ8fFvxU"
     ]
    },
-   "videos_em": "2026-11-24T20:34:15.143Z"
+   "videos_em": "2026-11-30T16:00:48.978Z"
   },
   "sao-paulo": {
    "texto": "A fase não é das melhores para o São Paulo: só 5 pontos nos últimos cinco jogos. No último jogo, venceu o Remo por 3 a 1 em casa. Em 10º lugar, com 48 pontos, a vaga na Sul-Americana é o objetivo mais realista: 93% de chance. Nos últimos 5 jogos, foram 6 gols marcados e 6 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Escalação do São Paulo: Dorival terá volta de Lucas contra o Remo” (Globo Esporte). Agora o desafio é o Athletico, fora de casa, quarta, 02/12. Pedreira: o modelo dá só 24% de chance de vitória.",
@@ -1283,31 +1283,31 @@
    "texto_em": "2026-11-29T22:30:31.174Z",
    "videos": {
     "UULFJrrx7FDDj1n4srLwoAK0WA": [
+     "ivYekGOcFhs",
+     "uRwszL3KgQE",
+     "gvCuSrioaoo",
+     "if1s7Kr7VG8",
+     "cX-Vdw7J3PA",
+     "dJu77kw5R_4",
      "lxGzfK-VJAA",
      "12EM1rPUXMs",
      "K3za6w6pYME",
-     "aCeRyhlsZWA",
-     "PXdEqTmKpZ8",
-     "E_7IEemrX8M",
-     "ZMl5jdgd6Z4",
-     "CKHxx_G4FRw",
-     "YL9_QtLW4AQ",
-     "aXFxsI_TLmk"
+     "aCeRyhlsZWA"
     ],
     "UULFT2ACrmb364amkLW8L8IhBA": [
+     "OPcdlJw7euU",
+     "AoNnVSWXNy8",
+     "JhzS3zDky5M",
+     "KGsUBelVsX4",
+     "YXLikylEV0E",
+     "jg3eRFP4eZs",
+     "murGbO6i7CM",
      "J83SE8hhEzo",
      "igQ_XjDRt6k",
-     "IaZzcH4M7eI",
-     "XvB3pSjZ_zU",
-     "ci0VgjIOXfQ",
-     "_SohikdB5-g",
-     "UHnah7zfh7o",
-     "Hhji-bvsThE",
-     "7EzId4ZAbHY",
-     "3aOqUVR9D2M"
+     "IaZzcH4M7eI"
     ]
    },
-   "videos_em": "2026-11-24T19:33:28.184Z"
+   "videos_em": "2026-11-30T16:00:50.395Z"
   },
   "america-mineiro": {
    "noticias": [
