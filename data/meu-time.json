@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T18:28:18.667Z",
+ "gerado_em": "2026-11-30T19:41:14.966Z",
  "times": {
   "bahia": {
    "texto": "O Bahia vive uma fase de altos e baixos: 7 pontos nos últimos cinco jogos. No último jogo, venceu o Botafogo por 2 a 1 fora de casa. Em 6º lugar, com 57 pontos, a briga pela Libertadores está aberta: 16% de chance pelas nossas contas. Nos últimos 5 jogos, foram 7 gols marcados e 7 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Botafogo x Bahia: Tite e Rogério Ceni se reencontram em momentos opostos da carreira” (Globo Esporte). Agora o desafio é o Atlético Mineiro, em casa, quarta, 02/12, num jogo equilibrado: 46% de chance de vitória pelo modelo.",
@@ -834,6 +834,7 @@
    "texto_em": "2026-11-30T01:58:14.788Z",
    "videos": {
     "UULF0BhAOfmm1tJaJkPyTM9D_g": [
+     "lbc78BuHZQA",
      "-RLZ63WtX_k",
      "V_PtZhl8Kmc",
      "uNGlboaKgAw",
@@ -842,11 +843,10 @@
      "iww-iv08wV0",
      "OQB3Dum1L5A",
      "q03yC--sn2w",
-     "hwU0bQSpJOI",
-     "MlGUF1drSd0"
+     "hwU0bQSpJOI"
     ]
    },
-   "videos_em": "2026-11-26T19:18:38.574Z"
+   "videos_em": "2026-11-30T19:41:13.001Z"
   },
   "mirassol": {
    "texto": "Na última rodada, o Mirassol está na luta contra o rebaixamento: 15º lugar, com 44 pontos, 3 pontos à frente do Internacional, 17º, o primeiro da zona de rebaixamento. Pelas nossas simulações, o risco de cair é de 11%. A briga é embolada: o Internacional (83%), o Grêmio (62%) e o Botafogo (44%) também estão nela. No último jogo, venceu o Athletico por 3 a 0 em casa. Nos bastidores, a notícia que mais chama atenção é “Como Mirassol x Athletico movimenta brigas por G5 e contra o rebaixamento; assista”, segundo o Globo Esporte. Agora vem o Grêmio, fora de casa, quarta, 02/12, e o jogo pesa: com vitória ou empate, o Mirassol está salvo; com derrota, o risco de cair vai a 25%.",
@@ -1212,31 +1212,31 @@
    "texto_em": "2026-11-30T01:58:14.788Z",
    "videos": {
     "UULFUzrTcQHWjvIF_XYTstdlbw": [
-     "qdrIhkZ64k0",
-     "XvTDFB3g7K4",
-     "rSlS4tx_DDQ",
-     "CJcfUNLbWpI",
-     "nUkRRFElNZk",
-     "c9_fxUYzaGA",
-     "fVGPSiNO-AY",
-     "C0ZUlN4jLt8",
-     "nxUQdpJ79Us",
-     "I6mztKadUZ8"
+     "wR-U1te6X_8",
+     "_zqP5dr9dpI",
+     "G6GpXaVwPPc",
+     "aU2vFx_1_Pg",
+     "2B_o7UL2u_A",
+     "vpsPB6ezh_U",
+     "sBW0mlaEtXY",
+     "lF5q9sK6VmA",
+     "YTD4lk1LUg0",
+     "ZUiqa-KmSe0"
     ],
     "UULFZD5qcen7lbLPFTjfvdLFcw": [
-     "0gSCKyjcdmE",
-     "pFgrCix2Kn4",
-     "BpuundWHPBM",
-     "z4SJoPVUtXY",
-     "uI9nt3_VjFY",
-     "ps8znkeNIdE",
-     "qs2tTS96T0c",
-     "dTGV_jHyA0s",
-     "pmzCb_xpMek",
-     "mAr96hIa6bk"
+     "Kz4_F1xiGBM",
+     "nyOyY6TCgXk",
+     "U3g2whDYG5A",
+     "p9yRpuYISkw",
+     "fSVgZQ4COhM",
+     "76jE7Ee_dVU",
+     "aznGtdfG_yI",
+     "5PoO0yBSqDQ",
+     "TjYOhLi6iU4",
+     "0gSCKyjcdmE"
     ]
    },
-   "videos_em": "2026-11-23T19:34:30.093Z"
+   "videos_em": "2026-11-30T19:41:14.966Z"
   },
   "vitoria": {
    "texto": "Nem lá, nem cá: o Vitória fez 6 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Santos por 3 a 2 em casa. Em 13º lugar, com 44 pontos, o Vitória está numa zona tranquila da tabela, longe das brigas de cima e de baixo. A defesa preocupa, com 11 gols sofridos. Nos bastidores, a notícia que mais chama atenção é “Entre espiritualidade e destino, Lacerda agradece permanência do Vitória e mira Sul-Americana”, segundo o Globo Esporte. Agora o desafio é o Vasco, fora de casa, quarta, 02/12. Pedreira: o modelo dá só 24% de chance de vitória.",
