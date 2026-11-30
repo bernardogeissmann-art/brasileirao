@@ -2,7 +2,7 @@
   "fonte": "football-data.org",
   "competicao": "Campeonato Brasileiro Série A",
   "temporada": 2026,
-  "baixado_em": "2026-11-29T19:29:47-03:00",
+  "baixado_em": "2026-11-29T21:20:57-03:00",
   "times": {
     "bahia": {
       "nome": "Bahia",
@@ -4930,14 +4930,12 @@
       "data": "2026-11-29T18:30:00-03:00",
       "mandante": "corinthians",
       "visitante": "gremio",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "IN_PLAY",
+      "disputado": true,
+      "gols_mandante": 3,
+      "gols_visitante": 1,
+      "status_fonte": "FINISHED",
       "estadio": "Neo Química Arena (Itaquerão)",
-      "transmissao": [
-        "Prime Video"
-      ]
+      "transmissao": null
     },
     {
       "id": 555106,
@@ -4945,16 +4943,12 @@
       "data": "2026-11-29T18:30:00-03:00",
       "mandante": "internacional",
       "visitante": "bragantino",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "IN_PLAY",
+      "disputado": true,
+      "gols_mandante": 1,
+      "gols_visitante": 0,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio José Pinheiro Borda (Beira-Rio)",
-      "transmissao": [
-        "sportv",
-        "Premiere",
-        "globoplay"
-      ]
+      "transmissao": null
     },
     {
       "id": 555107,
@@ -4962,14 +4956,12 @@
       "data": "2026-11-29T18:30:00-03:00",
       "mandante": "mirassol",
       "visitante": "paranaense",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "IN_PLAY",
+      "disputado": true,
+      "gols_mandante": 3,
+      "gols_visitante": 0,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio José Maria de Campos Maia (Maião)",
-      "transmissao": [
-        "Premiere"
-      ]
+      "transmissao": null
     },
     {
       "id": 555100,
@@ -4980,7 +4972,7 @@
       "disputado": false,
       "gols_mandante": null,
       "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "status_fonte": "IN_PLAY",
       "estadio": "Arena MRV",
       "transmissao": [
         "Premiere"
