@@ -2,7 +2,7 @@
   "fonte": "football-data.org",
   "competicao": "Campeonato Brasileiro Série A",
   "temporada": 2026,
-  "baixado_em": "2026-11-30T05:38:38-03:00",
+  "baixado_em": "2026-12-01T06:30:34-03:00",
   "times": {
     "bahia": {
       "nome": "Bahia",
@@ -4987,7 +4987,9 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Estádio Joaquim Américo Guimarães (Arena da Baixada)",
-      "transmissao": null
+      "transmissao": [
+        "Premiere"
+      ]
     },
     {
       "id": 555111,
@@ -5000,7 +5002,11 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Arena Fonte Nova",
-      "transmissao": null
+      "transmissao": [
+        "Premiere",
+        "Globo",
+        "globoplay"
+      ]
     },
     {
       "id": 555112,
@@ -5013,7 +5019,9 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Estádio Cícero de Souza Marques",
-      "transmissao": null
+      "transmissao": [
+        "Premiere"
+      ]
     },
     {
       "id": 555113,
@@ -5026,7 +5034,11 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Estádio Governador Magalhães Pinto (Mineirão)",
-      "transmissao": null
+      "transmissao": [
+        "sportv",
+        "Premiere",
+        "globoplay"
+      ]
     },
     {
       "id": 555114,
@@ -5039,7 +5051,9 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Estádio Jornalista Mário Filho (Maracanã)",
-      "transmissao": null
+      "transmissao": [
+        "Premiere"
+      ]
     },
     {
       "id": 555115,
@@ -5052,7 +5066,11 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Arena do Grêmio",
-      "transmissao": null
+      "transmissao": [
+        "Premiere",
+        "Globo",
+        "globoplay"
+      ]
     },
     {
       "id": 555116,
@@ -5065,7 +5083,9 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Nubank Parque",
-      "transmissao": null
+      "transmissao": [
+        "Premiere"
+      ]
     },
     {
       "id": 555117,
@@ -5078,7 +5098,11 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Estádio Jornalista Edgar Proença (Mangueirão)",
-      "transmissao": null
+      "transmissao": [
+        "Premiere",
+        "Globo",
+        "globoplay"
+      ]
     },
     {
       "id": 555118,
@@ -5091,7 +5115,12 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Estádio Urbano Caldeira (Vila Belmiro)",
-      "transmissao": null
+      "transmissao": [
+        "Premiere",
+        "Globo",
+        "globoplay",
+        "Ge TV"
+      ]
     },
     {
       "id": 555119,
@@ -5104,7 +5133,9 @@
       "gols_visitante": null,
       "status_fonte": "TIMED",
       "estadio": "Estádio São Januário",
-      "transmissao": null
+      "transmissao": [
+        "Prime Video"
+      ]
     }
   ],
   "liga_espn": "bra.1"

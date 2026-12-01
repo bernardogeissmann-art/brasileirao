@@ -2,7 +2,7 @@
   "competicao": "Copa do Brasil",
   "temporada": 2026,
   "fonte": "ESPN (site.api.espn.com)",
-  "baixado_em": "2026-11-30T05:39:28-03:00",
+  "baixado_em": "2026-12-01T06:31:30-03:00",
   "liga_espn": "bra.copa_do_brazil",
   "times": {
     "athletic": {
@@ -1481,7 +1481,14 @@
       "status_fonte": "STATUS_SCHEDULED",
       "estadio": "Arena BRB Mané Garrincha",
       "perna": 1,
-      "transmissao": null
+      "transmissao": [
+        "Premiere",
+        "Globo",
+        "globoplay",
+        "sportv",
+        "Prime Video",
+        "Ge TV"
+      ]
     }
   ]
 }
