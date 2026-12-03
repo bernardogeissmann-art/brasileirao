@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-02T09:31:42.963Z",
+ "gerado_em": "2026-12-03T04:11:47.599Z",
  "times": {
   "bahia": {
-   "texto": "O Bahia vive uma fase de altos e baixos: 7 pontos nos últimos cinco jogos. No último jogo, venceu o Botafogo por 2 a 1 fora de casa. Em 6º lugar, com 57 pontos, a briga pela Libertadores está aberta: 16% de chance pelas nossas contas. Nos últimos 5 jogos, foram 7 gols marcados e 7 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Botafogo x Bahia: Tite e Rogério Ceni se reencontram em momentos opostos da carreira” (Globo Esporte). Agora o desafio é o Atlético Mineiro, em casa, quarta, 02/12, num jogo equilibrado: 46% de chance de vitória pelo modelo.",
+   "texto": "Nem lá, nem cá: o Bahia fez 7 dos últimos 15 pontos possíveis. No último jogo, venceu o Atlético Mineiro por 2 a 1 em casa. Em 5º lugar, com 60 pontos, o Bahia já garantiu a vaga na Libertadores. Nos últimos 5 jogos, foram 6 gols marcados e 6 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Ceni exalta Everton Ribeiro após saída do Bahia: 'Mais diferente que vi'”, segundo o UOL Esporte. A temporada do Bahia no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -42,7 +42,7 @@
      "data": "2026-12-01T07:00:01.000Z"
     }
    ],
-   "texto_em": "2026-11-29T02:53:41.951Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "noticias_em": "2026-12-02T09:30:41.654Z",
    "videos": {
     "UULFcqRCjHozEb9CQHwf_cffdQ": [
@@ -61,7 +61,7 @@
    "videos_em": "2026-11-29T20:33:37.713Z"
   },
   "botafogo": {
-   "texto": "Na última rodada, o Botafogo está na luta contra o rebaixamento: 14º lugar, com 43 pontos, 2 pontos à frente do Mirassol, 17º, o primeiro da zona de rebaixamento. Pelas nossas simulações, o risco de cair é de 14%. A briga é embolada: o Internacional (92%), o Mirassol (44%) e o Grêmio (32%) também estão nela. No último jogo, perdeu para o Bahia por 2 a 1 em casa. Fora de campo, o assunto da semana é: “Com gol de ex-Botafogo e atuação discreta de Messi, Inter Miami é eliminado da MLS” (ESPN). Agora vem o Santos, fora de casa, quarta, 02/12, e o jogo pesa: com vitória, o Botafogo está salvo; com empate, o risco de cair vai a 16%; com derrota, a 18%.",
+   "texto": "O Botafogo anda devendo, com apenas 4 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Santos por 4 a 0 fora de casa. Já são 4 jogos sem vencer. Em 17º lugar, com 43 pontos, o rebaixamento já está confirmado, infelizmente. O ataque anda travado, com só 3 gols em 5 jogos, e a defesa preocupa, com 11 gols sofridos. Nos bastidores, a notícia que mais chama atenção é “Gabigol x Tite: como atritos antigos inflamam jogo que vai definir destino do Botafogo no Brasileiro”, segundo o Globo Esporte. A temporada do Botafogo no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -102,7 +102,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:43.341Z",
-   "texto_em": "2026-11-29T02:53:41.951Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFFxjZDrLCOCHkUCu632AmMQ": [
      "iIWXuckZQMk",
@@ -120,7 +120,7 @@
    "videos_em": "2026-11-29T20:33:38.190Z"
   },
   "bragantino": {
-   "texto": "O Bragantino atravessa uma boa fase: somou 9 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Internacional por 1 a 0 fora de casa. Em 9º lugar, com 50 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. Nos últimos 5 jogos, foram 7 gols marcados e 4 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Ao vivo: Internacional x Bragantino | Rodada 37 | Campeonato Brasileiro” (Globo Esporte). Agora o desafio é o Fluminense, em casa, quarta, 02/12, num jogo equilibrado: 40% de chance de vitória pelo modelo.",
+   "texto": "O momento do Bragantino é bom, com 9 pontos conquistados nos últimos cinco jogos. No último jogo, venceu o Fluminense por 2 a 1 em casa. Em 8º lugar, com 53 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. Nos últimos 5 jogos, foram 6 gols marcados e 5 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Ao vivo: Bragantino x Fluminense | Rodada 38 | Campeonato Brasileiro”, segundo o Globo Esporte. A temporada do Bragantino no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -161,7 +161,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:44.129Z",
-   "texto_em": "2026-11-30T00:21:35.543Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF0x9Ypk2Z1lUdR4a88jMC2Q": [
      "hd-baKoU9jU",
@@ -179,7 +179,7 @@
    "videos_em": "2026-11-30T18:28:12.232Z"
   },
   "chapecoense": {
-   "texto": "A fase não é das melhores para a Chapecoense: só 3 pontos nos últimos cinco jogos. No último jogo, venceu o Palmeiras por 3 a 0 em casa. Em 20º lugar, com 24 pontos, o rebaixamento já está confirmado, infelizmente. Nos últimos 5 jogos, foram 5 gols marcados e 8 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Chapecoense x Palmeiras terá série de homenagens às vítimas do acidente e à amizade entre os clubes” (Globo Esporte). Agora o desafio é o Flamengo, fora de casa, quarta, 02/12. Pedreira: o modelo dá só 3% de chance de vitória.",
+   "texto": "A fase não é das melhores para a Chapecoense: só 4 pontos nos últimos cinco jogos. No último jogo, ficou no 0 a 0 com o Flamengo fora de casa. Em 20º lugar, com 25 pontos, o rebaixamento já está confirmado, infelizmente. Nos últimos 5 jogos, foram 4 gols marcados e 6 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Zagueiro João Paulo se despede da Chapecoense após três temporadas” (Globo Esporte). A temporada da Chapecoense no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -220,7 +220,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:45.775Z",
-   "texto_em": "2026-11-24T23:35:53.015Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULV5of5voGUqec9K9JqL9al4Q": [
      "pAKLSyhnXew",
@@ -234,7 +234,7 @@
    "videos_em": "2026-11-28T20:00:00.000Z"
   },
   "clube-do-remo": {
-   "texto": "O Remo vive uma fase de altos e baixos: 6 pontos nos últimos cinco jogos. No último jogo, perdeu para o São Paulo por 3 a 1 fora de casa. Em 19º lugar, com 32 pontos, o rebaixamento já está confirmado, infelizmente. A defesa preocupa, com 14 gols sofridos. Fora de campo, o assunto da semana é: “Qual legado da Série A? Presidente do Remo destaca valorização de marca, estrutura e ativos” (Globo Esporte). Agora o desafio é o Corinthians, em casa, quarta, 02/12. Jogo difícil: o modelo dá 35% de chance de vitória.",
+   "texto": "O Remo anda devendo, com apenas 3 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Corinthians por 3 a 0 em casa. São 3 derrotas seguidas. Em 19º lugar, com 32 pontos, o rebaixamento já está confirmado, infelizmente. A defesa preocupa, com 16 gols sofridos. Nos bastidores, a notícia que mais chama atenção é “Seedorf confirma desfalques de Memphis, Angileri e Lingard contra o Remo”, segundo o UOL Esporte. A temporada do Remo no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -275,7 +275,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:47.391Z",
-   "texto_em": "2026-11-27T02:08:17.248Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFsLGx5V5iv-JHbG10oDZOcw": [
      "gD0fE9YAATI",
@@ -293,7 +293,7 @@
    "videos_em": "2026-11-27T19:15:38.931Z"
   },
   "corinthians": {
-   "texto": "O momento do Corinthians é bom, com 11 pontos conquistados nos últimos cinco jogos. No último jogo, venceu o Grêmio por 3 a 1 em casa. Já são 5 jogos sem perder. Em 14º lugar, com 44 pontos, o Corinthians está numa zona tranquila da tabela, longe das brigas de cima e de baixo. O ataque está afiado, com 10 gols em 5 jogos, e a defesa vem segura, com só 2 gols sofridos. Nos bastidores, a notícia que mais chama atenção é “Sergio Janikian é eleito presidente do Corinthians nos próximos três anos”, segundo o UOL Esporte. Agora o desafio é o Remo, fora de casa, quarta, 02/12. Jogo difícil: o modelo dá 39% de chance de vitória.",
+   "texto": "O Corinthians atravessa uma boa fase: somou 11 dos últimos 15 pontos possíveis. No último jogo, venceu o Remo por 3 a 0 fora de casa. Já são 6 jogos sem perder. Em 12º lugar, com 47 pontos, o Corinthians está numa zona tranquila da tabela, longe das brigas de cima e de baixo. O ataque está afiado, com 11 gols em 5 jogos, e a defesa vem segura, com só 2 gols sofridos. Fora de campo, o assunto da semana é: “Justiça pede auditoria em eleição do Corinthians e dá prazo por documentos” (UOL Esporte). A temporada do Corinthians no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -334,7 +334,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:49.025Z",
-   "texto_em": "2026-11-30T00:21:35.543Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFwpyuvmJ_mOrebYbUPXtaBQ": [
      "Yewolcpnsug",
@@ -364,7 +364,7 @@
    "videos_em": "2026-11-30T18:28:13.714Z"
   },
   "coritiba": {
-   "texto": "O Coritiba vive uma fase de altos e baixos: 7 pontos nos últimos cinco jogos. No último jogo, ficou no 2 a 2 com o Flamengo em casa. Em 12º lugar, com 46 pontos, o Coritiba está numa zona tranquila da tabela, longe das brigas de cima e de baixo. Nos últimos 5 jogos, foram 5 gols marcados e 4 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Mesmo após o título, por que Coritiba x Flamengo ainda vale muito no Brasileirão? Assista” (Globo Esporte). Agora o desafio é o Palmeiras, fora de casa, quarta, 02/12. Pedreira: o modelo dá só 9% de chance de vitória.",
+   "texto": "O Coritiba anda devendo, com apenas 5 dos últimos 15 pontos possíveis. No último jogo, ficou no 1 a 1 com o Palmeiras fora de casa. Já são 3 jogos sem perder. Em 13º lugar, com 47 pontos, o Coritiba está numa zona tranquila da tabela, longe das brigas de cima e de baixo. Nos últimos 5 jogos, foram 4 gols marcados e 5 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Josué fica? Saiba como estão as conversas do Coritiba para renovar com o meia”, segundo o Globo Esporte. A temporada do Coritiba no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -405,7 +405,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:50.615Z",
-   "texto_em": "2026-11-29T22:30:31.174Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFbCD35_3aBxTYcpm8M2LviA": [
      "Tigmuo-OiBw",
@@ -423,7 +423,7 @@
    "videos_em": "2026-11-30T16:00:44.892Z"
   },
   "cruzeiro": {
-   "texto": "O Cruzeiro vive grande fase: 5 vitórias nos últimos cinco jogos. No último jogo, venceu o Fluminense por 1 a 0 fora de casa. São 7 vitórias seguidas. Em 3º lugar, com 69 pontos, o Cruzeiro já garantiu a vaga na Libertadores. Nos últimos 5 jogos, foram 9 gols marcados e 4 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Escalação do Cruzeiro: Gerson e Kaio Jorge voltam, mas Artur tem dúvida em meio a desfalques”, segundo o Globo Esporte. Agora o desafio é o Internacional, em casa, quarta, 02/12, e o Cruzeiro chega como favorito: 59% de chance de vitória.",
+   "texto": "O Cruzeiro vive grande fase: 5 vitórias nos últimos cinco jogos. No último jogo, venceu o Internacional por 3 a 2 em casa. São 8 vitórias seguidas. Em 3º lugar, com 72 pontos, o Cruzeiro já garantiu a vaga na Libertadores. O ataque está afiado, com 11 gols em 5 jogos. Nos bastidores, a notícia que mais chama atenção é “Com contrato perto do fim, Cássio volta ao gol do Cruzeiro após oito meses; entenda situação”, segundo o Globo Esporte. A temporada do Cruzeiro no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -463,7 +463,7 @@
      "data": "2026-11-30T21:00:09.000Z"
     }
    ],
-   "texto_em": "2026-11-28T01:53:34.474Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "noticias_em": "2026-12-02T09:30:52.293Z",
    "videos": {
     "UULFy7aeNy60EVhMwBziYsET-A": [
@@ -494,7 +494,7 @@
    "videos_em": "2026-11-28T19:30:15.168Z"
   },
   "flamengo": {
-   "texto": "O Flamengo atravessa uma boa fase: somou 11 dos últimos 15 pontos possíveis. No último jogo, ficou no 2 a 2 com o Coritiba fora de casa. Já são 14 jogos sem perder. Em 1º lugar, com 81 pontos, o Flamengo já tem o título garantido. É campeão! O ataque está afiado, com 12 gols em 5 jogos. Fora de campo, o assunto da semana é: “À la Premier League, Flamengo usará patch dourado de campeão nas mangas no último jogo do ano” (Globo Esporte). Agora o desafio é a Chapecoense, em casa, quarta, 02/12, e o Flamengo chega como favorito: 90% de chance de vitória.",
+   "texto": "O momento do Flamengo é bom, com 9 pontos conquistados nos últimos cinco jogos. No último jogo, ficou no 0 a 0 com a Chapecoense em casa. Já são 15 jogos sem perder. Em 1º lugar, com 82 pontos, o Flamengo já tem o título garantido. É campeão! Nos últimos 5 jogos, foram 8 gols marcados e 5 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Bastidores: falta de unanimidade marca fim de Jardim e Boto no Flamengo”, segundo o Globo Esporte. A temporada do Flamengo no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -535,7 +535,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:53.993Z",
-   "texto_em": "2026-11-29T22:30:31.174Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF084Mraf1n0rUIhz0V3sZfg": [
      "ByNm3vkknpw",
@@ -565,7 +565,7 @@
    "videos_em": "2026-11-30T16:00:46.745Z"
   },
   "fluminense": {
-   "texto": "O Fluminense vive grande fase: 4 vitórias nos últimos cinco jogos. No último jogo, perdeu para o Cruzeiro por 1 a 0 em casa. Em 4º lugar, com 63 pontos, o Fluminense já garantiu a vaga na Libertadores. A defesa vem segura, com só 2 gols sofridos. Fora de campo, o assunto da semana é: “Escalação do Fluminense: Marcão tem dúvida no ataque, e Martinelli pode voltar aos titulares” (Globo Esporte). Agora o desafio é o Bragantino, fora de casa, quarta, 02/12. Jogo difícil: o modelo dá 32% de chance de vitória.",
+   "texto": "O Fluminense atravessa uma boa fase: somou 9 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Bragantino por 2 a 1 fora de casa. Em 4º lugar, com 63 pontos, o Fluminense já garantiu a vaga na Libertadores. A defesa vem segura, com só 3 gols sofridos. Fora de campo, o assunto da semana é: “Veja cinco jogadores que podem ter chance no Fluminense na última rodada do Brasileirão” (Globo Esporte). A temporada do Fluminense no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -606,7 +606,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:55.631Z",
-   "texto_em": "2026-11-28T01:53:34.474Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFccH-KOg311lpEtTCy-3TTA": [
      "WqqYoOCmoI0",
@@ -636,7 +636,7 @@
    "videos_em": "2026-11-28T19:30:16.389Z"
   },
   "gremio": {
-   "texto": "Na última rodada, o Grêmio está na luta contra o rebaixamento: 18º lugar, com 41 pontos, 2 pontos atrás do Botafogo, 16º, o primeiro fora da zona. Pelas nossas simulações, o risco de cair é de 62%. A briga é embolada: o Internacional (83%), o Botafogo (44%) e o Mirassol (11%) também estão nela. No último jogo, perdeu para o Corinthians por 3 a 1 fora de casa. Fora de campo, o assunto da semana é: “Corinthians x Grêmio: para quem a vitória é mais importante na luta contra o rebaixamento? Vitor Birner analisa” (ESPN). Agora vem o Mirassol, em casa, quarta, 02/12, e o jogo pesa: com vitória, o risco de cair vai a 12%; com empate ou derrota, o Grêmio cai.",
+   "texto": "Nem lá, nem cá: o Grêmio fez 7 dos últimos 15 pontos possíveis. No último jogo, venceu o Mirassol por 1 a 0 em casa. Em 15º lugar, com 44 pontos, o Grêmio está numa zona tranquila da tabela, longe das brigas de cima e de baixo. Nos últimos 5 jogos, foram 5 gols marcados e 6 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Veja as combinações em que Grêmio e Inter escapam ou são rebaixados juntos para a Série B”, segundo o Globo Esporte. A temporada do Grêmio no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -677,7 +677,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:57.282Z",
-   "texto_em": "2026-11-30T00:21:35.543Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFBOGYcnvM-9iI-8d-DUEeMw": [
      "mV0gy2Wq2-Y",
@@ -719,7 +719,7 @@
    "videos_em": "2026-11-30T18:28:15.812Z"
   },
   "internacional": {
-   "texto": "Na última rodada, o Internacional está na luta contra o rebaixamento: 17º lugar, com 41 pontos, 2 pontos atrás do Botafogo, 16º, o primeiro fora da zona. Pelas nossas simulações, o risco de cair é de 83%. A briga é embolada: o Grêmio (62%), o Botafogo (44%) e o Mirassol (11%) também estão nela. No último jogo, venceu o Bragantino por 1 a 0 em casa. Fora de campo, o assunto da semana é: “Bastidores: como o Inter se mobiliza para tentar novo milagre e evitar rebaixamento” (Globo Esporte). Agora vem o Cruzeiro, fora de casa, quarta, 02/12, e o jogo pesa: com vitória, o risco de cair vai a 13%; com empate ou derrota, o Internacional cai.",
+   "texto": "Nem lá, nem cá: o Internacional fez 6 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Cruzeiro por 3 a 2 fora de casa. Em 18º lugar, com 41 pontos, o rebaixamento já está confirmado, infelizmente. A defesa preocupa, com 10 gols sofridos. Nos bastidores, a notícia que mais chama atenção é “Veja as combinações em que Grêmio e Inter escapam ou são rebaixados juntos para a Série B”, segundo o Globo Esporte. A temporada do Internacional no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -760,7 +760,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:30:58.922Z",
-   "texto_em": "2026-11-30T00:21:35.543Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFBgSy_cNIoGYnyLjmKHQOAg": [
      "6uL3Q36W5xk",
@@ -790,7 +790,7 @@
    "videos_em": "2026-11-30T18:28:16.840Z"
   },
   "mineiro": {
-   "texto": "Momento difícil para o Atlético Mineiro: 2 pontos nos últimos cinco jogos. No último jogo, perdeu para o Vasco por 2 a 0 em casa. Já são 6 jogos sem vencer. Em 8º lugar, com 52 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. O ataque anda travado, com só 1 gol em 5 jogos. Fora de campo, o assunto da semana é: “Organizada do Atlético-MG protesta no CT, detona jogadores e exige saída de Paulo Bracks” (ESPN). Agora o desafio é o Bahia, fora de casa, quarta, 02/12. Jogo difícil: o modelo dá 26% de chance de vitória.",
+   "texto": "A fase é ruim para o Atlético Mineiro, que fez só 2 pontos dos últimos 15 possíveis. No último jogo, perdeu para o Bahia por 2 a 1 fora de casa. Já são 7 jogos sem vencer. Em 10º lugar, com 52 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. O ataque anda travado, com só 2 gols em 5 jogos. Nos bastidores, a notícia que mais chama atenção é “Bahia e Atlético-MG ainda brigam por posições na despedida do Brasileirão”, segundo o UOL Esporte. A temporada do Atlético Mineiro no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -831,7 +831,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:31:00.626Z",
-   "texto_em": "2026-11-30T01:58:14.788Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF0BhAOfmm1tJaJkPyTM9D_g": [
      "lbc78BuHZQA",
@@ -849,7 +849,7 @@
    "videos_em": "2026-11-30T19:41:13.001Z"
   },
   "mirassol": {
-   "texto": "Na última rodada, o Mirassol está na luta contra o rebaixamento: 15º lugar, com 44 pontos, 3 pontos à frente do Internacional, 17º, o primeiro da zona de rebaixamento. Pelas nossas simulações, o risco de cair é de 11%. A briga é embolada: o Internacional (83%), o Grêmio (62%) e o Botafogo (44%) também estão nela. No último jogo, venceu o Athletico por 3 a 0 em casa. Nos bastidores, a notícia que mais chama atenção é “Como Mirassol x Athletico movimenta brigas por G5 e contra o rebaixamento; assista”, segundo o Globo Esporte. Agora vem o Grêmio, fora de casa, quarta, 02/12, e o jogo pesa: com vitória ou empate, o Mirassol está salvo; com derrota, o risco de cair vai a 25%.",
+   "texto": "O Mirassol vive uma fase de altos e baixos: 7 pontos nos últimos cinco jogos. No último jogo, perdeu para o Grêmio por 1 a 0 fora de casa. Em 16º lugar, com 44 pontos, o Mirassol está numa zona tranquila da tabela, longe das brigas de cima e de baixo. A defesa vem segura, com só 3 gols sofridos. Fora de campo, o assunto da semana é: “Ao vivo: Grêmio x Mirassol | Rodada 38 | Campeonato Brasileiro” (Globo Esporte). A temporada do Mirassol no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -890,7 +890,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:31:01.378Z",
-   "texto_em": "2026-11-30T00:21:35.543Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFiz7EFM1alBWxE2hM8k4f4Q": [
      "-dcax2tMWiQ",
@@ -908,7 +908,7 @@
    "videos_em": "2026-11-30T18:28:17.034Z"
   },
   "palmeiras": {
-   "texto": "A fase não é das melhores para o Palmeiras: só 5 pontos nos últimos cinco jogos. No último jogo, perdeu para a Chapecoense por 3 a 0 fora de casa. Já são 3 jogos sem vencer. Em 2º lugar, com 74 pontos, o Palmeiras já garantiu a vaga na Libertadores. Nos últimos 5 jogos, foram 8 gols marcados e 7 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Palmeiras negocia venda de Micael ao Inter Miami e tem otimismo por transferência” (ESPN). Agora o desafio é o Coritiba, em casa, quarta, 02/12, e o Palmeiras chega como favorito: 74% de chance de vitória.",
+   "texto": "A fase não é das melhores para o Palmeiras: só 5 pontos nos últimos cinco jogos. No último jogo, ficou no 1 a 1 com o Coritiba em casa. Já são 4 jogos sem vencer. Em 2º lugar, com 75 pontos, o Palmeiras já garantiu a vaga na Libertadores. Nos últimos 5 jogos, foram 9 gols marcados e 8 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Como Abel 'previu' jogada de gol do título da Libertadores do Palmeiras: 'O Sosa tem que...'” (ESPN). A temporada do Palmeiras no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -949,7 +949,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:31:03.047Z",
-   "texto_em": "2026-11-24T23:35:53.015Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFBKc-rPDivvwFiWdG-81wxw": [
      "OOfJJv1ov30",
@@ -967,7 +967,7 @@
    "videos_em": "2026-11-25T17:16:37.252Z"
   },
   "paranaense": {
-   "texto": "O Athletico anda devendo, com apenas 3 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Mirassol por 3 a 0 fora de casa. Em 5º lugar, com 57 pontos, a vaga na Libertadores está bem encaminhada: 64% de chance. A defesa preocupa, com 12 gols sofridos. Nos bastidores, a notícia que mais chama atenção é “Como Mirassol x Athletico movimenta brigas por G5 e contra o rebaixamento; assista”, segundo o Globo Esporte. Agora o desafio é o São Paulo, em casa, quarta, 02/12, num jogo equilibrado: 49% de chance de vitória pelo modelo.",
+   "texto": "A fase não é das melhores para o Athletico: só 4 pontos nos últimos cinco jogos. No último jogo, ficou no 1 a 1 com o São Paulo em casa. Em 6º lugar, com 58 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. A defesa preocupa, com 11 gols sofridos. Fora de campo, o assunto da semana é: “Athletico-PR encaminha venda de Viveros em negócio que pode chegar a R$ 163 milhões; veja destino” (ESPN). A temporada do Athletico no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -1008,7 +1008,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:31:04.746Z",
-   "texto_em": "2026-11-30T00:21:35.543Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF1MwZRE5_wAu1Pe8pWcZtyQ": [
      "rCflHmcDs4s",
@@ -1038,7 +1038,7 @@
    "videos_em": "2026-11-30T18:28:18.667Z"
   },
   "santos": {
-   "texto": "Nem lá, nem cá: o Santos fez 7 dos últimos 15 pontos possíveis. No último jogo, venceu o Vitória por 3 a 2 fora de casa. Em 7º lugar, com 53 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. Nos últimos 5 jogos, foram 5 gols marcados e 6 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Escalação do Santos: Gustavo Henrique retorna para jogo contra o Vitória”, segundo o Globo Esporte. Agora o desafio é o Botafogo, em casa, quarta, 02/12, e o Santos chega como favorito: 58% de chance de vitória.",
+   "texto": "O Santos atravessa uma boa fase: somou 9 dos últimos 15 pontos possíveis. No último jogo, venceu o Botafogo por 4 a 0 em casa. Em 7º lugar, com 56 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. Nos últimos 5 jogos, foram 9 gols marcados e 6 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Além do futebol: por que a vaga na Libertadores é tão importante para o Santos” (Globo Esporte). A temporada do Santos no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -1079,7 +1079,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:31:06.481Z",
-   "texto_em": "2026-11-29T22:30:31.174Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF-6BRAVobi7q0paklYjgW3Q": [
      "UlW5MYdrPbs",
@@ -1109,7 +1109,7 @@
    "videos_em": "2026-11-30T16:00:48.978Z"
   },
   "sao-paulo": {
-   "texto": "A fase não é das melhores para o São Paulo: só 5 pontos nos últimos cinco jogos. No último jogo, venceu o Remo por 3 a 1 em casa. Em 10º lugar, com 48 pontos, a vaga na Sul-Americana é o objetivo mais realista: 93% de chance. Nos últimos 5 jogos, foram 6 gols marcados e 6 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Escalação do São Paulo: Dorival terá volta de Lucas contra o Remo” (Globo Esporte). Agora o desafio é o Athletico, fora de casa, quarta, 02/12. Pedreira: o modelo dá só 24% de chance de vitória.",
+   "texto": "Nem lá, nem cá: o São Paulo fez 6 dos últimos 15 pontos possíveis. No último jogo, ficou no 1 a 1 com o Athletico fora de casa. Já são 3 jogos sem perder. Em 11º lugar, com 49 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. Nos últimos 5 jogos, foram 5 gols marcados e 4 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Situação não registra chapa, Portugal Gouvêa é candidato único e será presidente do São Paulo”, segundo o Globo Esporte. A temporada do São Paulo no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -1150,7 +1150,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:31:08.228Z",
-   "texto_em": "2026-11-27T02:08:17.248Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFX3zTAsEoZ61rQMYb_08Tow": [
      "HoCMTOg-wNw",
@@ -1168,7 +1168,7 @@
    "videos_em": "2026-11-27T19:15:39.703Z"
   },
   "vasco-da-gama": {
-   "texto": "Fase de ouro para o Vasco, que venceu 4 dos últimos cinco jogos. No último jogo, venceu o Atlético Mineiro por 2 a 0 fora de casa. Em 10º lugar, com 50 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. A defesa vem segura, com só 3 gols sofridos. Fora de campo, o assunto da semana é: “Na Arena MRV, Vasco tenta quebrar terceiro tabu do ano com Pedro Emanuel” (Globo Esporte). Agora o desafio é o Vitória, em casa, quarta, 02/12, num jogo equilibrado: 54% de chance de vitória pelo modelo.",
+   "texto": "O Vasco está embalado: fez 12 dos últimos 15 pontos possíveis. No último jogo, venceu o Vitória por 3 a 0 em casa. Em 9º lugar, com 53 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. A defesa vem segura, com só 2 gols sofridos. Nos bastidores, a notícia que mais chama atenção é “Do Z-4 ao sonho por Libertadores: veja o que mudou em um turno de Pedro Emanuel no Vasco”, segundo o Globo Esporte. A temporada do Vasco no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -1209,7 +1209,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:31:09.954Z",
-   "texto_em": "2026-11-30T01:58:14.788Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFUzrTcQHWjvIF_XYTstdlbw": [
      "wR-U1te6X_8",
@@ -1239,7 +1239,7 @@
    "videos_em": "2026-11-30T19:41:14.966Z"
   },
   "vitoria": {
-   "texto": "Nem lá, nem cá: o Vitória fez 6 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Santos por 3 a 2 em casa. Em 13º lugar, com 44 pontos, o Vitória está numa zona tranquila da tabela, longe das brigas de cima e de baixo. A defesa preocupa, com 11 gols sofridos. Nos bastidores, a notícia que mais chama atenção é “Entre espiritualidade e destino, Lacerda agradece permanência do Vitória e mira Sul-Americana”, segundo o Globo Esporte. Agora o desafio é o Vasco, fora de casa, quarta, 02/12. Pedreira: o modelo dá só 24% de chance de vitória.",
+   "texto": "O Vitória vive uma fase de altos e baixos: 6 pontos nos últimos cinco jogos. No último jogo, perdeu para o Vasco por 3 a 0 fora de casa. Em 14º lugar, com 44 pontos, o Vitória está numa zona tranquila da tabela, longe das brigas de cima e de baixo. A defesa preocupa, com 12 gols sofridos. Fora de campo, o assunto da semana é: “Osvaldo revela dificuldade para se aposentar e explica novo cargo no Vitória: \"Elo entre direção e atletas\"” (Globo Esporte). A temporada do Vitória no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
     {
@@ -1280,7 +1280,7 @@
     }
    ],
    "noticias_em": "2026-12-02T09:31:11.582Z",
-   "texto_em": "2026-11-29T22:30:31.174Z",
+   "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFJrrx7FDDj1n4srLwoAK0WA": [
      "ivYekGOcFhs",

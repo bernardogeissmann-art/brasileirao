@@ -2,7 +2,7 @@
   "fonte": "football-data.org",
   "competicao": "Campeonato Brasileiro Série A",
   "temporada": 2026,
-  "baixado_em": "2026-12-02T06:29:28-03:00",
+  "baixado_em": "2026-12-03T01:10:56-03:00",
   "times": {
     "bahia": {
       "nome": "Bahia",
@@ -4982,14 +4982,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "paranaense",
       "visitante": "sao-paulo",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 1,
+      "gols_visitante": 1,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio Joaquim Américo Guimarães (Arena da Baixada)",
-      "transmissao": [
-        "Premiere"
-      ]
+      "transmissao": null
     },
     {
       "id": 555111,
@@ -4997,16 +4995,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "bahia",
       "visitante": "mineiro",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 2,
+      "gols_visitante": 1,
+      "status_fonte": "FINISHED",
       "estadio": "Arena Fonte Nova",
-      "transmissao": [
-        "Premiere",
-        "Globo",
-        "globoplay"
-      ]
+      "transmissao": null
     },
     {
       "id": 555112,
@@ -5014,14 +5008,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "bragantino",
       "visitante": "fluminense",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 2,
+      "gols_visitante": 1,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio Cícero de Souza Marques",
-      "transmissao": [
-        "Premiere"
-      ]
+      "transmissao": null
     },
     {
       "id": 555113,
@@ -5029,16 +5021,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "cruzeiro",
       "visitante": "internacional",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 3,
+      "gols_visitante": 2,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio Governador Magalhães Pinto (Mineirão)",
-      "transmissao": [
-        "sportv",
-        "Premiere",
-        "globoplay"
-      ]
+      "transmissao": null
     },
     {
       "id": 555114,
@@ -5046,14 +5034,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "flamengo",
       "visitante": "chapecoense",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 0,
+      "gols_visitante": 0,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio Jornalista Mário Filho (Maracanã)",
-      "transmissao": [
-        "Premiere"
-      ]
+      "transmissao": null
     },
     {
       "id": 555115,
@@ -5061,16 +5047,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "gremio",
       "visitante": "mirassol",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 1,
+      "gols_visitante": 0,
+      "status_fonte": "FINISHED",
       "estadio": "Arena do Grêmio",
-      "transmissao": [
-        "Premiere",
-        "Globo",
-        "globoplay"
-      ]
+      "transmissao": null
     },
     {
       "id": 555116,
@@ -5078,14 +5060,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "palmeiras",
       "visitante": "coritiba",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 1,
+      "gols_visitante": 1,
+      "status_fonte": "FINISHED",
       "estadio": "Nubank Parque",
-      "transmissao": [
-        "Premiere"
-      ]
+      "transmissao": null
     },
     {
       "id": 555117,
@@ -5093,16 +5073,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "clube-do-remo",
       "visitante": "corinthians",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 0,
+      "gols_visitante": 3,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio Jornalista Edgar Proença (Mangueirão)",
-      "transmissao": [
-        "Premiere",
-        "Globo",
-        "globoplay"
-      ]
+      "transmissao": null
     },
     {
       "id": 555118,
@@ -5110,17 +5086,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "santos",
       "visitante": "botafogo",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 4,
+      "gols_visitante": 0,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio Urbano Caldeira (Vila Belmiro)",
-      "transmissao": [
-        "Premiere",
-        "Globo",
-        "globoplay",
-        "Ge TV"
-      ]
+      "transmissao": null
     },
     {
       "id": 555119,
@@ -5128,14 +5099,12 @@
       "data": "2026-12-02T21:30:00-03:00",
       "mandante": "vasco-da-gama",
       "visitante": "vitoria",
-      "disputado": false,
-      "gols_mandante": null,
-      "gols_visitante": null,
-      "status_fonte": "TIMED",
+      "disputado": true,
+      "gols_mandante": 3,
+      "gols_visitante": 0,
+      "status_fonte": "FINISHED",
       "estadio": "Estádio São Januário",
-      "transmissao": [
-        "Prime Video"
-      ]
+      "transmissao": null
     }
   ],
   "liga_espn": "bra.1"
