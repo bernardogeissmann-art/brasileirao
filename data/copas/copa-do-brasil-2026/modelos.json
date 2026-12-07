@@ -1,8 +1,8 @@
 {
   "competicao": "Copa do Brasil",
   "temporada": 2026,
-  "dados_baixados_em": "2026-12-06T05:14:20-03:00",
-  "estimado_em": "2026-12-06T05:14:25-03:00",
+  "dados_baixados_em": "2026-12-07T17:35:51-03:00",
+  "estimado_em": "2026-12-07T17:35:53-03:00",
   "parametros": {
     "forca_prior": 3,
     "gols_por_jogo_prior": 2.5,
@@ -1259,6 +1259,145 @@
         "vitoria": {
           "ataque": 0.9003600650535625,
           "defesa": 1.0854780451021797
+        }
+      }
+    },
+    {
+      "id": "final-1",
+      "rotulo": "Fim do campeonato",
+      "curto": "Fim",
+      "ate": "2026-12-06T16:00:00-03:00",
+      "jogos_usados": 61,
+      "jogos_do_brasileirao": 764,
+      "fator_casa": 1.3585005043280594,
+      "times": {
+        "athletic": {
+          "ataque": 0.9980184196883374,
+          "defesa": 1.1291608905984127
+        },
+        "atletico-goianiense": {
+          "ataque": 0.9112197093705378,
+          "defesa": 0.8068533482856011
+        },
+        "bahia": {
+          "ataque": 1.1539679657140396,
+          "defesa": 1.0384292828076884
+        },
+        "barra-fc": {
+          "ataque": 0.637565829624132,
+          "defesa": 0.9638463493976138
+        },
+        "botafogo": {
+          "ataque": 1.0247367610556017,
+          "defesa": 1.2779902052868959
+        },
+        "bragantino": {
+          "ataque": 1.0443467450061863,
+          "defesa": 0.9068432379867968
+        },
+        "ceara": {
+          "ataque": 0.8715301894510972,
+          "defesa": 1.1234494619324922
+        },
+        "chapecoense": {
+          "ataque": 0.799282917988527,
+          "defesa": 1.3753117038661418
+        },
+        "clube-do-remo": {
+          "ataque": 0.9565783579830265,
+          "defesa": 1.2649546539228038
+        },
+        "confianca": {
+          "ataque": 0.6270387462724459,
+          "defesa": 1.4829486973142854
+        },
+        "corinthians": {
+          "ataque": 1.0153696144601763,
+          "defesa": 0.8961479781203804
+        },
+        "coritiba": {
+          "ataque": 0.9360312075589484,
+          "defesa": 1.0919715664797622
+        },
+        "crb": {
+          "ataque": 1.2054755738016285,
+          "defesa": 1.2059226216444159
+        },
+        "cruzeiro": {
+          "ataque": 1.3035334800145422,
+          "defesa": 1.0426410722568287
+        },
+        "flamengo": {
+          "ataque": 1.5665234740312926,
+          "defesa": 0.7391105866921681
+        },
+        "fluminense": {
+          "ataque": 1.1980971861005625,
+          "defesa": 0.9167170804299747
+        },
+        "fortaleza": {
+          "ataque": 0.97284108349048,
+          "defesa": 0.8056647696868432
+        },
+        "goias": {
+          "ataque": 0.8435141809048324,
+          "defesa": 1.024694441788781
+        },
+        "gremio": {
+          "ataque": 0.9926178950100016,
+          "defesa": 0.9376590814577381
+        },
+        "internacional": {
+          "ataque": 1.0184622340070824,
+          "defesa": 1.0660140265667937
+        },
+        "jacuipense": {
+          "ataque": 0.898121254140236,
+          "defesa": 1.5438529056115267
+        },
+        "juventude": {
+          "ataque": 1.0361058970483688,
+          "defesa": 0.6461686223195754
+        },
+        "mineiro": {
+          "ataque": 0.996429135440536,
+          "defesa": 0.9053278603400188
+        },
+        "mirassol": {
+          "ataque": 0.934438606637332,
+          "defesa": 1.000574139010019
+        },
+        "operario-pr": {
+          "ataque": 1.062570505089504,
+          "defesa": 1.1433926492976672
+        },
+        "palmeiras": {
+          "ataque": 1.4435582045882258,
+          "defesa": 0.6509179776042718
+        },
+        "paranaense": {
+          "ataque": 1.1750746556300877,
+          "defesa": 1.0335872307639626
+        },
+        "paysandu": {
+          "ataque": 0.9554158799891382,
+          "defesa": 1.228944319130978
+        },
+        "santos": {
+          "ataque": 1.156271856539073,
+          "defesa": 0.9915674411382067
+        },
+        "sao-paulo": {
+          "ataque": 0.9822579182538437,
+          "defesa": 0.9004996429017368
+        },
+        "vasco-da-gama": {
+          "ataque": 1.162794559545199,
+          "defesa": 0.9611315255312737
+        },
+        "vitoria": {
+          "ataque": 0.9953956441293409,
+          "defesa": 1.1416174162184336
         }
       }
     }
