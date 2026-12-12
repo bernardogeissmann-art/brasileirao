@@ -1,10 +1,16 @@
 {
- "gerado_em": "2026-12-10T23:50:02.618Z",
+ "gerado_em": "2026-12-12T00:17:31.193Z",
  "times": {
   "bahia": {
    "texto": "Nem lá, nem cá: o Bahia fez 7 dos últimos 15 pontos possíveis. No último jogo, venceu o Atlético Mineiro por 2 a 1 em casa. Em 5º lugar, com 60 pontos, o Bahia já garantiu a vaga na Libertadores. Nos últimos 5 jogos, foram 6 gols marcados e 6 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Ceni exalta Everton Ribeiro após saída do Bahia: 'Mais diferente que vi'”, segundo o UOL Esporte. A temporada do Bahia no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
+    {
+     "titulo": "Bahia planeja ter Kauê Furquim e mais um reforço como opção para o lado direito do ataque em 2027",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/11/bahia-planeja-ter-kaue-furquim-e-mais-um-reforco-como-opcao-para-o-lado-direito-do-ataque-em-2027.ghtml",
+     "data": "2026-12-11T10:00:40.000Z"
+    },
     {
      "titulo": "Eleições do Bahia: Emerson Ferretti avalia gestão e coloca foco em esportes olímpicos; veja propostas",
      "veiculo": "Globo Esporte",
@@ -34,16 +40,10 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/08/entenda-planos-do-bahia-para-kayky-que-retorna-apos-emprestimo-ao-internacional.ghtml",
      "data": "2026-12-08T14:46:19.000Z"
-    },
-    {
-     "titulo": "Bahia e Vitória sobem posições no ranking da CBF 2027; veja todos os clubes baianos",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/ba/noticia/2026/12/08/bahia-e-vitoria-sobem-posicoes-no-ranking-da-cbf-2027-veja-todos-os-clubes-baianos.ghtml",
-     "data": "2026-12-08T09:48:15.000Z"
     }
    ],
    "texto_em": "2026-12-03T04:11:47.594Z",
-   "noticias_em": "2026-12-10T23:48:58.573Z",
+   "noticias_em": "2026-12-12T00:16:17.938Z",
    "videos": {
     "UULFcqRCjHozEb9CQHwf_cffdQ": [
      "K41yf7V2900",
@@ -65,10 +65,28 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Quem se salvou na temporada do Botafogo? Veja os candidatos e vote",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/11/quem-se-salvou-na-temporada-do-botafogo-veja-os-candidatos-e-vote.ghtml",
+     "data": "2026-12-11T22:28:36.000Z"
+    },
+    {
+     "titulo": "Jefferson pede retratação de Andrew após provocação ao Botafogo: \"Gratidão não tem prazo\"",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/11/jefferson-critica-insulto-de-andrew-ao-botafogo-gratidao-nao-tem-prazo-de-validade.ghtml",
+     "data": "2026-12-11T17:00:01.000Z"
+    },
+    {
      "titulo": "Botafogo lança camisa comemorativa pelos 30 anos da conquista do Teresa Herrera; fotos",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/10/botafogo-lanca-camisa-comemorativa-pelos-30-anos-da-conquista-do-teresa-herrera-fotos.ghtml",
      "data": "2026-12-10T19:19:08.000Z"
+    },
+    {
+     "titulo": "Botafogo recua sobre Nilton Santos e Jogo das Estrelas busca novo estádio",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSm9LOUZKRzA0eldybHFFWEYxOXA2bzc1ZWU2eEFuTzk2bkZQVEU0OTRhcFJlYUlLalRGb2E4TGNVVVhROXkzZXR3d0doR3I4bnpEdmI3WVdTR2RuWk5iWk44U0JYVXlVM252bXpPTTlVTFRwMTgwRVNYamlDQ1RBNW1PMWNpSUhBbUFHWGZ2RUNIODNzVDNjTlNQQUlsZGxyVnQzcWo5X0gycnFPamlHRk5xU2VERlV6dlVaSDRHTkhfM0U0bUpkQ2VqaENWWHB6ZktLaGg3U3RMV2k0ZGc?oc=5",
+     "data": "2026-12-10T18:20:20.000Z"
     },
     {
      "titulo": "Palmeiras tem 'caso Andreas' como exemplo em nova estratégia para tentar Danilo, do Botafogo; veja detalhes",
@@ -81,27 +99,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/10/botafogo-volta-atras-e-veta-jogo-das-estrelas-de-zico-no-estadio-nilton-santos.ghtml",
      "data": "2026-12-10T15:57:04.000Z"
-    },
-    {
-     "titulo": "Dois torcedores do Botafogo são presos após morte de santista em SP - UOL Notícias",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNnpWUC0xWmkxdURudndsNF85YmRheTQ0SWtLZmU3V0o0S3ppSmNjMjRNc3lhNDBCNDN3Tkk3VF9lQllKX041Ykp2c2hsREVndjRaMldHSFhPWXhfYkhTUzIxMkFkbWQwNVQ3ZjVYOTdvWTc0aGNoWkhkR1RfVExFYjctSFRUSVlyTUQ4dV9zUjFHdUNMZFFqdm9iVlRmRW1lbTBOU29pcUw0cnJwVkJ6YTQtazFCWVRQaFh2ejFwX0dSREZFQm5vQlZ2QVplQXQybTE2WA?oc=5",
-     "data": "2026-12-10T11:12:52.000Z"
-    },
-    {
-     "titulo": "Botafogo não procura Edenilson para renovar, e meia não deve ficar para Série B",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/09/botafogo-nao-procura-edenilson-para-renovar-e-meia-nao-deve-ficar-para-serie-b.ghtml",
-     "data": "2026-12-09T21:32:13.000Z"
-    },
-    {
-     "titulo": "Tite teve pior desempenho entre os quatro técnicos do Botafogo na temporada; veja os retrospectos",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/09/tite-teve-pior-desempenho-entre-os-quatro-tecnicos-do-botafogo-na-temporada-veja-os-retrospectos.ghtml",
-     "data": "2026-12-09T19:03:34.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:00.272Z",
+   "noticias_em": "2026-12-12T00:16:19.953Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFFxjZDrLCOCHkUCu632AmMQ": [
@@ -123,6 +123,18 @@
    "texto": "O momento do Bragantino é bom, com 9 pontos conquistados nos últimos cinco jogos. No último jogo, venceu o Fluminense por 2 a 1 em casa. Em 8º lugar, com 53 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. Nos últimos 5 jogos, foram 6 gols marcados e 5 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Ao vivo: Bragantino x Fluminense | Rodada 38 | Campeonato Brasileiro”, segundo o Globo Esporte. A temporada do Bragantino no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
+    {
+     "titulo": "Vasco faz acordo verbal e deve fechar com atacante do RB Bragantino para 2027",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc2d3d3lERklsSWM3MmYzVEtldEtBYjAwa1ZMWDRrY1FZRDRpQVdkODBNdlRITTVIX2ZiaC1IS1BkR3ZQTlBfZm05SFNDdjBvUDE5d0lnVVBQLTlJSHpHc3puU1hXSTlwX1JPcXdlU3VvQjBZenpTbktkaFhlbTlkMlFkdjcwSzJwaWFsTUUzSWtXWF9sQTlpdDFQRFRzSjlwQW1rMHFjMzdLVk0yOGdMOUlad3FBVnJUOWt2UDhkbEpYZw?oc=5",
+     "data": "2026-12-11T01:55:00.000Z"
+    },
+    {
+     "titulo": "Jhuan Nunes projeta temporada 2027 com Bragantino",
+     "veiculo": "Globo Esporte",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOTJIa1ltTzR2bHI5MG5TeHQ5dFhjamtJc19Ic3pjeVdxc3Y1OE5NZUdfMWUtSzBGd0Q1ZnRuSjJZaG9LOWoyNGUwUjZvUFJXUVFNVWZaRkFvVkpxaTZnR0RQUzJPTUNORV8zdEptLV9fanBfZmdsRkZid0dsb05QZjhXZlI4THF4QnJzaDdxc09pN2kzUW0yeGdZck5BUnVoMl95WF9LZUJTN0k2dUlkNVE1ZVpYbnI0UmxSQkQ1SUVoVGFRMDEw0gHHAUFVX3lxTE45MkhrWW1PNHZscjkwblN4dDl0WGNqa0lzX0hzemN5V3FzdjU4Tk1lR18xZS1LMEZ3RDVmdG5KMllob0s5ajI0ZTBSNm9QUldRUU1VZlpGQW9WSnFpNmdHRFBTMk9NQ05FXzN0Sm0tX19qcF9mZ2xGRmJ3R2xvTlBmOFdmUjhMcXhCcnNoN3FzT2k3aTNRbTJ4Z1lyTkFSdWgyX3lYX0tlQlM3STZ1SWQ1UTVlWlhucjRSbFJCRDVJRWhUYVEwMTA?oc=5",
+     "data": "2026-12-10T20:25:02.000Z"
+    },
     {
      "titulo": "Ferroviária vence RB Bragantino e abre vantagem na semi do Paulistão F",
      "veiculo": "UOL Esporte",
@@ -146,21 +158,9 @@
      "veiculo": "ESPN",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRXZRMmRzTW9kM2pqSGFucS1PWktYV1JzRjI4UW5MRW04d3I2ajJJVlV6U1JZMFlXdGxhU0NIdVVrVUt5dlZ2T1V1SW5OZVI4WUhKYS1IY2JlX0Mwc2tWMVU5OGpEaXV4cEc1NkJqdUZIZnEzU1dXMWhSOWk2SDVUYzhVTGdOYXdHTzhJbDlOY2RKeEdSU29jQkNTVHhydUUtaU5yalU1S1ZzdkhKRHRueXlzRUNPc181QndOeGlRMlExaGpUSVRCcXRrY0kxMXBNTFRUdnVhYVVDT1hGUVo0VUVhS2taUQ?oc=5",
      "data": "2026-12-08T22:59:00.000Z"
-    },
-    {
-     "titulo": "Bragantino avança em negociação para renovar contrato com Vagner Mancini",
-     "veiculo": "Globo Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbFNWMER5SFEwZGh6bVpjVDFfQWZUaGY3ajV4bl84bWllT2JvRDZ5QnZhM1I2cUZnakN2cnBhRnE5ZEFnVW13VWx3YWhhb3d4MEh0RzlqRDI3T2QxVHZUTnJJUksyUmk3M3dSWG9OX21GRHhYT1o5S2hwanc3TUxnc3RpZW9POXRkQ3RRZl8tLTlQVHZhR3N4VWdrY0V5eEVfRVF2ZEljVnFwSFYtMDF5cVh4ajB0VU1GQmJ1M3ZFM1dxZnYzZjVDZXZXLVpYWklYNGstRW1nNzg5alBrUWRKQ3FPWVpNamw2dmN3T3UzQnc1ZDkyX2ZKNlBSTjEwUdIBjAJBVV95cUxQSC02V0hKR3JpdDdUX2hRMDlZRENEbUhsUDE1ZWFwS0ZRVGlORzkxcUxRTl9VbGF5NHFkNy0zQTNsZmxmc1lSc0hlS3J6Qld4VjdVTzhYTlhVT1R6X01aZnlGbXdVeDJTNGE1dGhIVXhsanhPbW1NT29HRVdHRWhfVGhadDVxbXhTOGlhQkFGNlFSbDZUQTI5QnpBMUFGQnM2S2lXbjFGMHpOTWJiMlRxamY1QWVCUDlfd0FVXzhwY1R0MlZXVlltLXotVzcteGRpVHk5UGktNEQ5LXI5QmtqWC1uck9LbVNsN3ZfeFp4Q3hJV1N2WTVDV0d5ei10bkp1dVlFeE1LdzFJdjRP?oc=5",
-     "data": "2026-12-08T22:04:53.000Z"
-    },
-    {
-     "titulo": "Corinthians avança por Diego Cerri, mas precisa convencer Bragantino",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0FNSDBUNk9TblhwdlVXR29jUGd1cUxtS3NlMnBZVktpcnh3N1lQQmlrQ3A0RDNYcG56U0dNOENVMmxfdHdQRVk4Y29EOE1uX3BUQ0RWT1RDSHFMdDB2bl9ycUhaUVR1a29YSEt2S1NUVVA4RDc1T3lKVFJBVFRfY0V4WHRPVmdWVzZLeXZseDZKNEdia2xndzB3UlFrVVo3VDBmMFM1MzBlZWZSUEplQlpaY2ZxQUN0QnBWVVU1NmV6Y3MyUTJIOTBGNXdtWFBuMWc?oc=5",
-     "data": "2026-12-08T19:04:44.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:01.028Z",
+   "noticias_em": "2026-12-12T00:16:20.697Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF0x9Ypk2Z1lUdR4a88jMC2Q": [
@@ -219,7 +219,7 @@
      "data": "2026-12-07T18:23:01.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:02.984Z",
+   "noticias_em": "2026-12-12T00:16:22.681Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULV5of5voGUqec9K9JqL9al4Q": [
@@ -242,6 +242,24 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Remo anuncia contratação de zagueiro para Série B",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/11/remo-anuncia-a-contratacao-de-zagueiro-para-serie-b.ghtml",
+     "data": "2026-12-11T21:14:33.000Z"
+    },
+    {
+     "titulo": "Remo acerta renovação com Marcelinho por duas temporadas",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/11/remo-acerta-renovacao-com-marcelinho-por-duas-temporadas.ghtml",
+     "data": "2026-12-11T18:36:35.000Z"
+    },
+    {
+     "titulo": "Remo discute realizar pré-temporada de 2027 em Castanhal",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/10/remo-discute-realizar-pre-temporada-de-2027-em-castanhal.ghtml",
+     "data": "2026-12-10T23:57:21.000Z"
+    },
+    {
      "titulo": "Ítalo no Remo: relembre atletas que \"atravessaram a Almirante\"",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/pa/futebol/noticia/2026/12/10/italo-no-remo-relembre-atletas-que-atravessaram-a-almirante.ghtml",
@@ -258,27 +276,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/09/remo-acerta-retorno-do-tecnico-eduardo-baptista-ex-internacional.ghtml",
      "data": "2026-12-09T21:44:26.000Z"
-    },
-    {
-     "titulo": "Favorito para assumir o Remo, Eduardo Baptista teve passagem pelo Leão com rebaixamento e título",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/09/favorito-para-assumir-o-remo-eduardo-baptista-teve-passagem-pelo-leao-com-rebaixamento-e-titulo.ghtml",
-     "data": "2026-12-09T21:27:50.000Z"
-    },
-    {
-     "titulo": "Remo encaminha contratação de Eduardo Baptista para a disputa da Série B em 2027",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbjFlQ0lHYWFCLXQ0XzlvRUwtZ2Q0NE1HRUxTN252N0lSUEhEUkdZRXBGaFItYWhxVDVQbE81OFc1MGRoZDFtTHBQWHdYcFB4RnhEZV9jSHBaZmlEeXZfVEVCZi03OUE4cHVibW5Ra014X2hWM00yc1d1MTc2WEpjbk8tOUlJd3lDM2lCZmgzbEMxUlZyT25CcGRWM29sMF9FajNGTUxVclJuMXJXU1YwRGkxMkhQVHQ3bHc?oc=5",
-     "data": "2026-12-09T13:30:00.000Z"
-    },
-    {
-     "titulo": "Thiago Carpini se despede do Remo e não seguirá no comando em 2027",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/08/thiago-carpini-se-despede-do-remo-e-nao-seguira-no-comando-em-2027.ghtml",
-     "data": "2026-12-08T18:07:51.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:04.640Z",
+   "noticias_em": "2026-12-12T00:16:24.526Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFsLGx5V5iv-JHbG10oDZOcw": [
@@ -301,43 +301,43 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Corinthians usa adiantamento de R$ 30 milhões para pagar parte de atrasados com elenco e um transfer ban",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa09fQXZVS3V6dGF1SzFudmJHbERtS0lxOE5uZ3NfUzJlelY0NDRpeHpfMERFSzVodU9TY2ppdEVhR2djQjAteVhCYzFiQ1IyVTk0Sm9QTzJjZzZoano5WGRmc01vLW5SZXZfbi16WWtyelMyXzdrYUhFQU80cDFBcFlFSDlnUXB0TThwSDl3dTdNeDBGY2xPWWs5ZWdfOUJmbWpsYm16RmFSaHFqVUhFQVo4UlpoNWxWbmRMV2FfenJRXzFmUTIxYXZHWGpZcDlhc1lkYmRNSWxnU193cy1hQ3ln?oc=5",
+     "data": "2026-12-11T22:25:09.000Z"
+    },
+    {
+     "titulo": "Yuri Alberto consegue liberação imediata do Corinthians via Justiça e fica livre para assinar com outro clube",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTRnZ1NyU1hNRHl5Z05zVV83bjhmMllPRzVaUGZzZ2RFZHc5WTQyenRCZXozSEhQYUdwX0RtSzI4UWl3NHlyV0g2RmJHdk8teGRoQkJYN3NVSDBLTlgtZlhYTk5lekFyY2xULV9CeXFtSTJUT2VIQl8zZ2tuNnJKY25QcjluNmowczA5bkJ1YnJlYWswQU4zN0pCUnpjd2lHS1EyT0pZaXB4emlISmx3Z1Vvb3RUa3BMb0pUeUljblZvWUZWZ2MtcHlmTE0tV2ZYUGZjU2JScHFlbEVJWXUtTmVnZ0hUcjJPbjZtb3hqY3Fudw?oc=5",
+     "data": "2026-12-11T21:22:00.000Z"
+    },
+    {
+     "titulo": "Corinthians paga parte de transfer bans e salários atrasados com adiantamento da Ticketmaster",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/11/corinthians-assina-com-a-ticketmaster-e-paga-parte-dos-transfer-bans-e-dos-atrasados.ghtml",
+     "data": "2026-12-11T19:47:05.000Z"
+    },
+    {
+     "titulo": "Justiça concede liminar e determina liberação imediata de Yuri Alberto pelo Corinthians",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/11/justica-concede-liminar-e-determina-liberacao-imediata-de-yuri-alberto-pelo-corinthians.ghtml",
+     "data": "2026-12-11T19:07:21.000Z"
+    },
+    {
+     "titulo": "Empresário de André diz que situação com Corinthians é 'irreversível'",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3NweElteldEYWRvckJielhWYVFGeFpacXJsb3c5VV9QalQ4a1dJV3U4YWhlSjlScVBSSmpqLVRlMkZiTHh1bFVUaGp0dWRzZUtfaHlIUUYwQzBTVWhuczlfVGlhSThQZVAzNjFwSU1tbXpFdTcxeU9sWjZkNVdTalFsa0FIeVE0eTZ4UmZMWWlkS1RfaGtnZlppSDBzcVFSSkFOQmdNZXZSVmNjR3c?oc=5",
+     "data": "2026-12-11T00:52:53.000Z"
+    },
+    {
      "titulo": "Corinthians divulga nova coleção de uniformes de treino; veja imagens",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/10/corinthians-divulga-nova-colecao-de-uniformes-de-treino-veja-imagens.ghtml",
      "data": "2026-12-10T22:53:54.000Z"
-    },
-    {
-     "titulo": "Justiça suspende posse de novo presidente do Corinthians e nomeia perito para auditar eleição",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNVUwSTdUb1BEelI2RnN1UG4xSVVPaFg2Y0o2THduQThydm1aLUJxVDBYUGkzT1ltV3B5RVBnR1FfaG81WkxQR0o4dmd4TVA4bjg4ZWh5elQ5UDR6VDI5TUZIU1Y5U2ZrSnlBY3pvM2Zxa1l0c3NhVlpsZm1vTlRick53X1lwdk1sZ1lpUGQ1LWc5U0pibzJKUlhCRk0yWFhiMnozSkxnUklHdEhTM0RJTmVTX1Q2TS1nVldMckU0eHZlRVpXQVB0ckJRSnpTdlZVTzFuUll3ZTNmOUZxTzk3a2YtMjFWMkx4V09fYkc4RQ?oc=5",
-     "data": "2026-12-10T18:14:00.000Z"
-    },
-    {
-     "titulo": "André é procurado por dois clubes do Brasileirão após pedir rescisão no Corinthians e define preferência para 2027",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQX2VkTy1STHF3NE5MM1c5UVNyNEtsQWs2UkZhRDUyMjZQbll3MlVhSF9aSE42VWFhNXZfYkxnMmNibGNBb2JWVTEweEV4WTVFbjRYakFGeWkyNU9oSS1aWDd1UzFhMnYwemgyU2RVRzBEMFBUOWM4V2hXZXpQRGFwZW40bHBkMnluUTQ2UHQ2TXdneWY5NFduMGt0ZzVMLVBsV0dyZTB4YmJOZ010amFwajl0aUU0U2hNMVBmUnNGb0RGTU50X3ROY1MzS2dheTBOcW5RVF9wb1JZLXpqaElqbzJZVWlJYWY2Z2NLemg3NERjanBYMndUeGVsSjhmd2p0NzFtZWV4T1V2Wjg?oc=5",
-     "data": "2026-12-10T17:31:00.000Z"
-    },
-    {
-     "titulo": "Justiça suspende posse de presidente eleito do Corinthians até conclusão de perícia",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/10/justica-suspende-posse-de-presidente-eleito-do-corinthians-ate-conclusao-de-pericia-sobre-eleicao.ghtml",
-     "data": "2026-12-10T17:01:53.000Z"
-    },
-    {
-     "titulo": "Justiça concede liminar e Corinthians tem 48 horas para rescindir com André",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1FuTkl4amlRcmE1YVJldFRfQ2tuZ0cwNWFCZmd4bUdFXzZONm03dlRsSVpzdVNMYU1zd3VVdXpOV3VYeHREenp3SDZLSXJ2ZlZNcVJtVGtMbmVyT0ZWM2xNcGlBeHF6S2V6bDVUUXFTc0t5OEtjUEpEQVBKTUN1aWpCVWZTd0xSU3IweExySVY1WGkxdnhIaEpaQm1LWlQtVjVLZlBsc2lRMlM5eTI5RWFEMWpCdUVsXzFMcFJqTGgwRTRaRGYxM2F3akNheGJlSXBYekJZOThYeDBZX0prRA?oc=5",
-     "data": "2026-12-10T01:47:24.000Z"
-    },
-    {
-     "titulo": "Justiça dá 5 dias para Corinthians detalhar dívidas com time e transfer ban",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN3hhSW5HaTJNUF9aelVEYXdhRkN3M0p0UVFTWjJEM2k5Z1J3YUdMY0FocHc2Z2d1ZFNJaWp0RWpDWUh2cGF3dzlQQ2dyLXBMMUQzMDNCTWhfWTZTdXRwRDJuWmNNZDVTcXFQZ09RYjg0YlJGSmNjbzNzOXFYQ3lBNTgwRmczMjZfVERWMDBDaFRLNVBsOTk5SGtEZUI4MnFsOWxsN3ZGNEUybEE0X2d1cmVZM2kyQWd0bWdDOGNJRkkydk5aRlhUUjRGcFVCOUNhWnhhM3BqdVRzUkQweElDZQ?oc=5",
-     "data": "2026-12-10T01:15:19.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:06.320Z",
+   "noticias_em": "2026-12-12T00:16:26.469Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFwpyuvmJ_mOrebYbUPXtaBQ": [
@@ -372,6 +372,12 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Maicon detalha saída do Coritiba, planeja aposentadoria após 2027 e abre o jogo sobre futuro",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/11/maicon-detalha-saida-do-coritiba-planeja-aposentadoria-apos-2027-e-abre-o-jogo-sobre-futuro.ghtml",
+     "data": "2026-12-11T07:00:00.000Z"
+    },
+    {
      "titulo": "Tiago Nunes descarta convite para treinar o Coritiba; veja os próximos alvos",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/10/tiago-nunes-descarta-convite-para-treinar-o-coritiba-veja-os-proximos-alvos.ghtml",
@@ -384,6 +390,12 @@
      "data": "2026-12-10T17:53:14.000Z"
     },
     {
+     "titulo": "Destaque do Coritiba, Josué relembra como gesto em comemoração de gol de Cristiano Ronaldo se tornou maior arrependimento da carreira",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxM0JZVFVfd1Z6b012Z0prajlONHAyXzBFcGZ0bDNTdjFMZkZIZjM0WHk3dWM4eFNsUjVZYzY2UVFPWC1aT0d3ZE5hZFBGZGVzQ0hfaVhmdFkxVGVid3c?oc=5",
+     "data": "2026-12-09T13:46:47.000Z"
+    },
+    {
      "titulo": "Coritiba não renova com Maicon, e zagueiro fica livre no mercado para 2027",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/09/coritiba-nao-renova-com-maicon-e-zagueiro-fica-livre-no-mercado-para-2027.ghtml",
@@ -394,21 +406,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/08/coritiba-se-distancia-da-compra-de-lavega-que-deve-retornar-ao-fluminense.ghtml",
      "data": "2026-12-08T13:41:47.000Z"
-    },
-    {
-     "titulo": "Entenda como o Coritiba planeja oportunizar jovens durante o Campeonato Paranaense",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/08/entenda-como-o-coritiba-planeja-oportunizar-jovens-durante-o-campeonato-paranaense.ghtml",
-     "data": "2026-12-08T07:00:01.000Z"
-    },
-    {
-     "titulo": "Santos tem interesse na contratação de Jacy, do Coritiba",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMnM5MHdnODBnN2JsbHRrM0s3Q09SRU5GVlU1OEpVdE9MTFFBcjJYbFQyclpXaVBnUl85Mm5yQVg4aU00a1RQRmJZQWpyd0pJS09UaVBYbFVEanp0?oc=5",
-     "data": "2026-12-07T16:22:31.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:08.065Z",
+   "noticias_em": "2026-12-12T00:16:28.301Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFbCD35_3aBxTYcpm8M2LviA": [
@@ -431,6 +431,12 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Tevis volta ao Cruzeiro? Entenda situação de atacante emprestado ao futebol japonês",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/11/tevis-volta-ao-cruzeiro-entenda-situacao-de-atacante-emprestado-ao-futebol-japones.ghtml",
+     "data": "2026-12-11T21:38:43.000Z"
+    },
+    {
      "titulo": "Cruzeiro anuncia saída de Fagner e renovação de contrato de William",
      "veiculo": "ESPN",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRjE2a29YcmdPeEN5NXlwVlMtRUdKal9kMFl5X2dCUDJybDRpUEZfUWRrYjJTdGd5QTVUX0ZvT2stQk50OWFYc1p3elM5djdHcmJlVnRwYU53LXVxTWlCdWZnaWpIRDVwODQtOFJjUUY0ZzdSVHhRWkxad3dqdElvRGdFcFNWWmt3ZXp1ZjlMNGEwMGd6OEMxWEtieFlRRFZBWWhVN3RtRGNSRGZTZnhTa0lSOXQ2aGMyeTFrNzZjQUJrckE?oc=5",
@@ -449,26 +455,20 @@
      "data": "2026-12-10T14:17:50.000Z"
     },
     {
+     "titulo": "Como Kaio Jorge driblou ausência na Seleção para se valorizar pelo segundo ano no Cruzeiro",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/10/como-kaio-jorge-driblou-ausencia-na-selecao-para-se-valorizar-pelo-segundo-ano-no-cruzeiro.ghtml",
+     "data": "2026-12-10T07:00:01.000Z"
+    },
+    {
      "titulo": "Ex-Flamengo e Cruzeiro, Bruno Spindel entra na mira do Fortaleza",
      "veiculo": "UOL Esporte",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYVVWUTJQamlIaE1GODg4SW9TRk5NTnlQZVNkOTJ0WnhOTEczZVYxYUlyNnpEZWVRaF9PbklyTXd6M3ZJclUzQldOYnRLQUVHYWR5MFUyclREWDFid2E4dXBVbTUzdFFydDRDWkR0UlNiU2Q5aW5rdldiSzl6emMzZ3A4YmxHZEVoa3BsTDNXZGdZR25TNTFHeTgxM0REWHF0X1Y1WVY2eWFvZWdvanQyZ2EtdkRFaUZGQkZKQnZuZWw1aV9hS1NJT2hlQmFMdEt6?oc=5",
      "data": "2026-12-09T18:06:40.000Z"
-    },
-    {
-     "titulo": "Entenda por que o Cruzeiro trata a defesa como prioridade no mercado",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/09/cruzeiro-sofre-20-gols-a-mais-em-2026-e-faz-da-defesa-prioridade-no-mercado.ghtml",
-     "data": "2026-12-09T17:08:26.000Z"
-    },
-    {
-     "titulo": "Cássio fica no Cruzeiro em 2027? O que sabemos sobre situação do goleiro, que está livre para assinar pré-contrato",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa0xlYnZEaFJvQTdpNHNKNVgzQ0J3dG5JbWNmVndfLXBsNGdXV213MHp5QzRsSGZMbU9TYW9TdUxUbWxMYmtFNzZiSE1UZzdhYk1XdXd6WHQwSWxnRl8yWjVXRk9xaUtKNV8zZVZSVWFRNzlCd1RFdE82VlNXWk5oWW1nRk12Q3RZd2twMnJWZEpZbTFYa3pjN2RzWlNCT1hFV0ZqZkFvWG01eTJ6eDJTdURIRHFBZzQ4bVlaamJFRXhyRmw5eVJmem5sNFhRR1dZMUFOWkhhMWxjU054Qk83YWJNYw?oc=5",
-     "data": "2026-12-09T12:27:00.000Z"
     }
    ],
    "texto_em": "2026-12-03T04:11:47.594Z",
-   "noticias_em": "2026-12-10T23:49:09.747Z",
+   "noticias_em": "2026-12-12T00:16:30.318Z",
    "videos": {
     "UULFy7aeNy60EVhMwBziYsET-A": [
      "Y11pCFsdqGI",
@@ -502,6 +502,30 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Flamengo costurou acordo rápido com Joaquín Papa, trará auxiliares e espera técnico no Rio para assinar",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/flamengo-costurou-acordo-rapido-com-joaquin-papa-trara-auxiliares-e-aguarda-tecnico-no-rio-para-assinar.ghtml",
+     "data": "2026-12-11T23:01:06.000Z"
+    },
+    {
+     "titulo": "Técnico do Flamengo, Joaquín Papa tratou Libertadores como 'obsessão' em última entrevista e foi sincero sobre desafio: 'Não somos mágicos'",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeVVJWm92cjdfTnk5bl9ybHNpaTh0T1dDMExhZFhiOHFEMUlXcTZMTUt1Um5Xb1pmOHhoTUVnR19VSnM3dUNpWDN6b3N3REFtVEdaSXROWlAyU0huamdMWThLdzJyQ0ZueHlxZkVXakVHVWFSNDF0dkhUa05MQ1pXVVNMeTh2SVFLUXpTVWhTa1VyVGV5OWhBMEFhNDdjTnNROVJ0cE0xbkhVaUJPY1U0RHNPTXkzZnRFblVtY0FxSVRrMkEzTWVEczZPVGk2ZkMzY1NRU1d2Tjk0VFRTR3VmNmtfSlJaNDJZZzhURFM4WFE4U2wzcjdzaEFHSGFGeDRJeENhSk45cU1DcEJpOUNhTA?oc=5",
+     "data": "2026-12-11T22:47:58.000Z"
+    },
+    {
+     "titulo": "'Substituto surpreendente' e 'comparado a Bielsa': imprensa internacional reage a Flamengo de técnico novo",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmVFUTBKRG9rRDFtVEVKbmo5ZVZRWTJkbkNBMHl1ck5FMmRGYmZvT1RDNzBkek5RRUtTbzgydnp4UXNQaXczMVFCZVV2VzZEd2RIM3d2WlhZclAtMEF3ZWRoR1lNNjZUeTZ0Mm9rbkdVcG9zV0dnX1drWWFwRzZXRTFTVEtqZm1wcFhHTV9hVzJPMW15Uk85UnRxVkxjeXRxbUNrNGdNSFE4RzktNnFuMnV4eDRKZ3hOSm4xVjZPZjBhV3J5Y3FIam5qdw?oc=5",
+     "data": "2026-12-11T21:28:07.000Z"
+    },
+    {
+     "titulo": "Flamengo anuncia contratações do técnico Joaquín Papa e do coordenador Eduardo Barroca",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/flamengo-anuncia-papa-e-barroca.ghtml",
+     "data": "2026-12-11T17:29:41.000Z"
+    },
+    {
      "titulo": "Boto explica saída de Jardim do Flamengo: \"Manifestou azedume de sentir que não era querido\"",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/10/boto-explica-saida-de-jardim-do-flamengo-manifestou-azedume-de-sentir-que-nao-era-querido.ghtml",
@@ -512,33 +536,9 @@
      "veiculo": "ESPN",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ2RMZDA2ZEdGa3RnTElaR3B0aWlQekxHbkY5cXQtWlc2SWlERU5vSXRxYVhURU1CRVFKLWM3Qld1aVZMYUw4WkoxUVNTMEtFb2dYMV9tTVdKQW56UXlpVE8wQjMwbUM4SzE3YVlDOXRUeVk0Z0dic3A1VnBBRUVCX3B1blY2ZWFoYTRmYnJZMkpRbi1JbVRkdGV5MFJ5ZTZNdEI1ejZKMjF0MjVNdElKMDRwVTNZTlBmZ0pLVndoNmludWh2UzhLZHd1dFhndzNGV0M4dk5ESnNxakZDa1JleU9n?oc=5",
      "data": "2026-12-10T17:33:00.000Z"
-    },
-    {
-     "titulo": "Danilo conclui curso da CBF, e Arrascaeta brinca com busca do Flamengo: \"Achamos o treinador?\"",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/10/danilo-conclui-curso-da-cbf-e-arrascaeta-brinca-com-busca-do-flamengo-achamos-o-treinador.ghtml",
-     "data": "2026-12-10T16:55:38.000Z"
-    },
-    {
-     "titulo": "Danilo se manifesta sobre possível 'influência' em escolha de novo técnico do Flamengo",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2N5aUc2a2dmSTNoMDcyMU81WlhCbXhWYXRNRWd5RWU2WXFZUUdXeXlwV05zNkJ2WTN2YnRBU1ZkRGNZd2M5VzZCd2ZfNGFvQlZVU2RnRDFhOE9PQUVxODlWWGpDaDNiUnJlcHNuRThya2poNFczelprZmNfTWtYWHNiWEc3Z1NWT3NyeWlVQ3pQM3VHYmRuSm95eGFadXoyc0dSbnhTaG1Rdm1OUXpQalk0ZDBweEZlRkVHUnhyNzZmZ29MNnU0?oc=5",
-     "data": "2026-12-10T14:58:00.000Z"
-    },
-    {
-     "titulo": "Craque do Flamengo no ano, Samuel Lino tem sondagens de clubes da Itália",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTWEwdE9kLWtvWlRPWVlQRmpjeUZtZDBSX2ZpNFBBRHE5Y3U1S0Utci1nU3ZDWXpnNzdKNlhnbl9icjRKQlB1c0lSX3dHelZJLXczR0QzblBnejRKZE9oRmFrdzRRdEF3NTduVHFTdFlfbFdFWXkwM2VTUFFnOUVXWVZFazBkWWFYMTlUb2J6aWtvbUdzUG9CQWF0eENZYmxGV3FpWXdnUy1RZ3c4U2RycE03YU5XZUU4NEFJTnV2MG1YSXR3M3pnekx6NHh1VDhvWi1UY2dGQUFlNXM?oc=5",
-     "data": "2026-12-10T08:30:00.000Z"
-    },
-    {
-     "titulo": "Clube russo faz proposta de R$ 92 milhões por Carrascal, do Flamengo",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZTVxb0tocEUyaFNBZndsUWoxdUJ1RUc5TzhhYjY4dGUxdFFWQVlEVTl0SDBhdGt1Q0RmMTZQLW5xdm5qSEhGdVpNZXgwRXpGMGR2dUlIaUR5Q3ZsMFB3SUZVS2JNb3BqUEh3RlhwOVRhTXVGVjZZbk5PaUtnWGRQWU5LbXVBTzRSNUR5UldxZVMxYWNsa0MwVjVoX2huV2U1eVVZVEItZF9aN2wtZDJDajgwbDNwVTJoVmZldXA2cjFuRC1lQVR4UlphdlZVTzM2a2tPVQ?oc=5",
-     "data": "2026-12-09T19:05:30.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:11.418Z",
+   "noticias_em": "2026-12-12T00:16:32.381Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF084Mraf1n0rUIhz0V3sZfg": [
@@ -573,43 +573,43 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Fluminense confirma saída de Ganso, 'desejo' de Neymar para reforçar o Santos em 2027",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOW5tckM0NEQyX3YydkRVZTJabi1LWmthWFZYdmtGdVNFbzdmaXBiLUFVb0dEX0Y4MmpmSHRXTmFwcUhEamNMY2FMdzRpbkVjQXJ4MVRnQVlfOXpaNW5aNmhoZHFqT1BSMnlCNVdHZDBmd242OHM5dE5QbUhSOFVVZG9SclVKWGIxYTNZcXI1UGVzYlpMOGdabFRUVTNidG1iT19BVU9Pb29KUmFIbXVRMTZHSkZuOU9rTERFSTVXSWJPbHVqb2NIenFTWVdJWXY1?oc=5",
+     "data": "2026-12-11T22:29:00.000Z"
+    },
+    {
+     "titulo": "Fluminense anuncia saída do meia Ganso, que fica livre no mercado",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUFZpZ2Z4SU5sMXp0SEFCdzlWV3c0SERjZ3h2NzJSZnA1NlBqVVpzNmRVb21NVlpRQUxIZlE5NHUwMUUyMlVzY2ZDNjZFS3cwNTY3S1V4RnR0QVRaaXlpcUVhR21QQWFtcUFQVWNqNXdJa241eVlqMlMtMHVDZVlYRF9pa1NvOVNRWld1M0VVcmJvR3hoMmhiT2RkNllsY2ZmM2s2MzVJTEVNMkZHWHhUNWc2dC1xZ1M2NXhIWUFSclhfdndK?oc=5",
+     "data": "2026-12-11T19:51:54.000Z"
+    },
+    {
+     "titulo": "Fluminense anuncia saída de Ganso",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/11/fluminense-oficializa-saida-de-ganso.ghtml",
+     "data": "2026-12-11T19:42:14.000Z"
+    },
+    {
+     "titulo": "Fluminense atrasa salários de novembro, férias e 13º terceiro de funcionários e jogadores",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/11/fluminense-atrasa-salarios-de-novembro-ferias-e-13o-terceiro-de-funcionarios-e-jogadores.ghtml",
+     "data": "2026-12-11T14:53:30.000Z"
+    },
+    {
+     "titulo": "Fluminense sofre com aperto financeiro e processo de SAF estagnado há mais de um ano",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/11/fluminense-sofre-com-aperto-financeiro-e-processo-de-saf-estagnado-ha-mais-de-um-ano.ghtml",
+     "data": "2026-12-11T06:00:01.000Z"
+    },
+    {
      "titulo": "Câmara do Rio adia votação sobre venda do potencial construtivo de sede do Fluminense",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/10/camara-do-rio-adia-votacao-sobre-venda-do-potencial-construtivo-de-sede-do-fluminense.ghtml",
      "data": "2026-12-10T19:24:01.000Z"
-    },
-    {
-     "titulo": "Lavega, Lima e mais: veja quais jogadores emprestados pelo Fluminense podem retornar em 2027",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/10/lavega-lima-e-mais-veja-quais-jogadores-emprestados-pelo-fluminense-podem-retornar-em-2027.ghtml",
-     "data": "2026-12-10T14:51:25.000Z"
-    },
-    {
-     "titulo": "Fluminense aposta em primeira pré-temporada por evolução de Castillo em 2027",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/10/fluminense-aposta-em-primeira-pre-temporada-por-evolucao-de-castillo-em-2027.ghtml",
-     "data": "2026-12-10T07:00:01.000Z"
-    },
-    {
-     "titulo": "Fluminense vira sobre o Inter e encara Ferroviária na final da Copinha F",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVBaNWRuOFRQRnRWV19UTXotYkZEaHMtaHpNOGN5bGFIQmdXNklxRThQSkMtTkJHd242QkJrU2xsQnhYZENvVWJlUkRZVzExVzlHekpvYVpRa1pUUnY5RUM2ZXhPTXZvUnl5V21sQnEybEozMWd1RjlkUnVMbjY4bTVoUHlnZEtSUHEzcmZvZG9CWGNYQlZXaHZybU1fUGxOWGZPcFVKNG85WDh0Y2t6RS0xOHkySXBmNm80cjBjVlpWMzZZVGVNVXNkNmpsSVZYc0xHSzBTS2djeWZM?oc=5",
-     "data": "2026-12-10T01:36:58.000Z"
-    },
-    {
-     "titulo": "Ganso tem futuro indefinido no Fluminense e recebe contato do Santos",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFlsUThWYmtpUk5CM2s4LTgxSVJYTFNURVRReDc0RnU4T2V5azgtU1hGSExMTDEwdm1zaEJfM1VuU2NzZ1cyWmdwSldJa3plY3RYem1neXRWU0ZQTXNLdnVqRFQtTXNHVnN3NmRmWnlQUmlCRDkxUnljSUxCMWwzV1N2V0lUNEV2bmI0M0VfUzQzczJmd0xudmMySkhSOTVYNnlMMmNFdF9Tbkg2R18zcTV3bGw3R1JKcjZ3eU0xVVkya2dmQ3o0NmNMSVNnTmRMSTJpU2lPd0o?oc=5",
-     "data": "2026-12-09T19:01:09.000Z"
-    },
-    {
-     "titulo": "Martinelli traça meta para 2027 no Fluminense e comenta elogios de Guardiola: \"Referência para todos\"",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/09/martinelli-traca-meta-para-2027-no-fluminense-e-comenta-elogios-de-guardiola-referencia-para-todos.ghtml",
-     "data": "2026-12-09T14:01:47.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:13.141Z",
+   "noticias_em": "2026-12-12T00:16:34.135Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFccH-KOg311lpEtTCy-3TTA": [
@@ -644,6 +644,24 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Grêmio prevê R$ 220 milhões em vendas de atletas em 2027 e vai repassar 30% para empresário",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/11/gremio-preve-r-220-milhoes-em-vendas-de-atletas-em-2027-e-vai-repassar-30percent-para-empresario.ghtml",
+     "data": "2026-12-11T20:10:30.000Z"
+    },
+    {
+     "titulo": "Carlos Vinicius revela dificuldade com Kannemann ao definir saída do Grêmio: \"Ficava sem jeito\"",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/11/carlos-vinicius-releva-dificuldade-com-kannemann-ao-definir-saida-do-gremio-ficava-sem-jeito.ghtml",
+     "data": "2026-12-11T17:55:10.000Z"
+    },
+    {
+     "titulo": "Grêmio define substituto para Carlos Vinicius e acena com proposta de quase R$ 40 milhões a clube brasileiro",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXU0ajVSLU9WUlFLWWYtU1lHamRtYjNIWnczVHFYTzlrLVlwWUszUEpSdDdHckZrNU5TekFCWUM0V1dQM1k0VGoxSVVPYy1ZcFY2dUdOSHRjOVB2a2VOeFZsQlctc0o2RmMxNDd0SU1pYVpudUNfOGV1aTFXRlBiWHJVSldPTGxKbzc3U21NQmpWZ3Z1NUdDbE01MjBua3JmMG9EVEllTkd4dWlKSmF5cnpJeUtSRzcwVnlwNzcyMU45S1k?oc=5",
+     "data": "2026-12-11T14:28:00.000Z"
+    },
+    {
      "titulo": "Renato e dirigente 'não falam a mesma língua', e Grêmio pode sofrer transformações no futebol para 2027; veja os bastidores",
      "veiculo": "ESPN",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUnAtOFItSkNrQnJ0U21aV3daazhxUVg3d3lVZlRLRWdyZUVESUZjVVJDRm04djU4Ty03VHJLUzFOLUE0Y1UyQ0EzNjBydmpBQjZQS2Y1WHhNaUt6T0hYNUw5cy02Y1paQkVmVzhtV1FlOEtHckhUU2RZd1EwdTg1WGdnRlZ2dGFMS3hia29KWTVCNkRYQThnN3RlcUpPV0E3UG1KNFF6LVhDdTN4dFdUWlFnX05SVTNJUTRGN2Z6M3FFTUhmR3N4Ulg1cHlZTi1zMzhXbVFZbFJISm43SE5OOEhR?oc=5",
@@ -660,27 +678,9 @@
      "veiculo": "ESPN",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Galh5VmQ5bnZrWXFQeDJDaWlQTjJOVGQ0Wm9BRGZfOHpuYTF4Vi1EcV9zZUlIM0VYMEI5QTJScms2dldjWS00QlNmY2gzYnAyLXdiaDNkTkFQOHJtY09Wa0c3cHlZZHRDdjRlNW9TYkRFWUk4OTZRc3kxX0hELXc?oc=5",
      "data": "2026-12-10T16:29:12.000Z"
-    },
-    {
-     "titulo": "Carlos Vinicius fecha 2026 perto de 50% dos gols do ataque do Grêmio; veja números",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/10/carlos-vinicius-fecha-2026-perto-de-50percent-dos-gols-do-ataque-do-gremio-veja-numeros.ghtml",
-     "data": "2026-12-10T08:00:01.000Z"
-    },
-    {
-     "titulo": "Grêmio é punido no STJD por incidentes na partida contra o Mirassol; veja pena",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/09/gremio-e-punido-no-stjd-por-incidentes-na-partida-contra-o-mirassol-veja-pena.ghtml",
-     "data": "2026-12-09T19:21:58.000Z"
-    },
-    {
-     "titulo": "Orçamento do Grêmio para 2027 projeta déficit assustador e metas esportivas conservadoras; veja os números",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmV3M3pQSUpVeWdvYUtKY3Z3LVNFYnI1bVdkeGlWeXduZE1Ib3NzejJNbG9rMVpxamhqTG1RdWdzQTBiTGgxV2VxUGdmWERtZFMwSG1VZXNUOUlUVzZqZGRmQlhWcS1qWHhabnRHVGNQeDRqaktMVDItWE14MEpqYzdzc09POWFfVlE4NWNpaGtPR3R1dUxYMWVKaVNvRUNvZjgwRlJPMmtCVlMtb3h2ZTUzY3Q?oc=5",
-     "data": "2026-12-09T17:22:00.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:14.863Z",
+   "noticias_em": "2026-12-12T00:16:36.084Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFBOGYcnvM-9iI-8d-DUEeMw": [
@@ -727,6 +727,18 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Inter recorre a Delcir Sonda pela terceira vez no ano para quitar dívidas; veja valores",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/11/inter-recorre-a-delcir-sonda-pela-terceira-vez-no-ano-para-quitar-dividas-veja-valores.ghtml",
+     "data": "2026-12-11T20:00:27.000Z"
+    },
+    {
+     "titulo": "Internacional deve parcelas ao Criciúma pela contratação de Eduardo Baptista",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/11/internacional-deve-parcelas-ao-criciuma-pela-contratacao-de-eduardo-baptista.ghtml",
+     "data": "2026-12-11T14:16:31.000Z"
+    },
+    {
      "titulo": "Saiba qual perfil de técnico o Inter busca para a Série B em 2027",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/10/saiba-qual-perfil-de-tecnico-o-inter-busca-para-a-serie-b-em-2027.ghtml",
@@ -739,31 +751,19 @@
      "data": "2026-12-10T18:00:49.000Z"
     },
     {
+     "titulo": "Fluminense vira sobre o Inter e encara Ferroviária na final da Copinha F",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVBaNWRuOFRQRnRWV19UTXotYkZEaHMtaHpNOGN5bGFIQmdXNklxRThQSkMtTkJHd242QkJrU2xsQnhYZENvVWJlUkRZVzExVzlHekpvYVpRa1pUUnY5RUM2ZXhPTXZvUnl5V21sQnEybEozMWd1RjlkUnVMbjY4bTVoUHlnZEtSUHEzcmZvZG9CWGNYQlZXaHZybU1fUGxOWGZPcFVKNG85WDh0Y2t6RS0xOHkySXBmNm80cjBjVlpWMzZZVGVNVXNkNmpsSVZYc0xHSzBTS2djeWZM?oc=5",
+     "data": "2026-12-10T06:36:58.000Z"
+    },
+    {
      "titulo": "Veja a lista de dívidas a funcionários apresentada pelo Inter à Justiça e valores",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/09/veja-a-lista-de-dividas-a-funcionarios-apresentada-pelo-inter-a-justica-e-valores.ghtml",
      "data": "2026-12-09T18:45:31.000Z"
-    },
-    {
-     "titulo": "Inter lista dívidas com ex-atletas à Justiça; veja principais nomes e maiores valores",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/09/inter-lista-dividas-com-ex-atletas-a-justica-veja-principais-nomes-e-maiores-valores.ghtml",
-     "data": "2026-12-09T13:15:35.000Z"
-    },
-    {
-     "titulo": "Inter diz à Justiça que tem dívidas com pedreiro, faxineiro, zelador, vigilantes e loja de tintas",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWRodVlCTFFzMDlXQ3lsWkJwZlRqNFFJWUNfZDEzZjF3Tml0cl91ZVNOTXJ5TE8wc01NeG9xdUJqcDZmZXplU21JeExlcDc0RXktM3A0MV9qMElDb2Z3TngzTHFXY2k2T0FWYkxlZlcwbDZXSzlWUHFIRkRJZXRiNlViSTVmY0tNa0oyY0hDaDJzNTRyVVF2UW9IVWpteDQ0TC1LbzZPLUdRZnQ0Y0ktQTlkRG5aY1JMeHhMdEhGWQ?oc=5",
-     "data": "2026-12-08T15:27:00.000Z"
-    },
-    {
-     "titulo": "Messi confirma que jogará pelo Inter Miami em 2027",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnVKRElTdkphOEViRnlhQkU1Xy0zOUVpNGhlZkpSMXhqUER4cTBucV9iVUYtZTVNRUc4TVZJZEhhZXc5SkxaZEpuSTIyUkNiS21CbV9oZWVFYU9aNkhMRExqNGw0MVF0NndnZmZZZ2dkZ3pzYk5UN1NyWVZERlBkc0ZqM194MUtpWF9hTEpkS3dlcThTM3pISEdXOFAyNFBnWS1ERg?oc=5",
-     "data": "2026-12-08T12:33:00.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:16.571Z",
+   "noticias_em": "2026-12-12T00:16:37.886Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFBgSy_cNIoGYnyLjmKHQOAg": [
@@ -798,43 +798,43 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Atlético-MG recusa proposta do Como, da Itália, por Vitão",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY0Z1VDhQWlhPdmFSbWwyYlJUbGY1Si1acU1MRkZwZXhxZGZvcjYwbmZxdG9zdUxnX1pZc1h0T053TjBXWElEMkVQWVZXQVVDUDJDQW9EVVZ0SDVHNGlkYzJGeU1QU3JYYmlfV2RLVVFPc3Q2elg1NW9MRDR1c2dBckYxdW9pOG5ERFVNSjhlM1lqa3JmOUwzYzFZTGhVaU5QWGE5a3VRSGVlRk1IS00yRWpJUWFXMTNnRTlMMW5WVHI0bUw0R0E?oc=5",
+     "data": "2026-12-11T18:31:54.000Z"
+    },
+    {
+     "titulo": "Atlético-MG assina acordo de R$ 271 milhões com a PGFN e coloca Cidade do Galo como garantia",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/11/atletico-mg-faz-acordo-de-r-271-milhoes-com-a-pgfn-e-coloca-cidade-do-galo-como-garantia.ghtml",
+     "data": "2026-12-11T16:02:47.000Z"
+    },
+    {
+     "titulo": "Atlético-MG fecha acordo com a PGFN para pagamento de quase R$ 300 milhões em dívidas com a União",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRHFTWUdiSlR0R285ajVQbnhnb0NaYl9OUFltQ0JSbzNPXzVQVUtCWHZ5a1o1dmk4eXgzYVZrdVdVYzNSWkNpY3UyaVhjYTZhV3pGSDRnX0ZzRlB6bktPQjc3cHl6Sk04M1Q4MmMzSVJQb09pY2s4UVNmVDVkNWR1aHJ2UDV1b3E3Qi0tQVZqWkwzak40alVDMVkwT19ZNmJqTFhNOHhYbUl2WkN1RzdMQlFpN1M1RjZGRXpCd25rY0hmWnpmaFdiSm1jeVM5ai1za0FTSWlCUk5LRWp1Wm1MNHk3YVFlSWEwTkU4VW9lVEpQU0tO?oc=5",
+     "data": "2026-12-11T15:00:00.000Z"
+    },
+    {
+     "titulo": "Procurador-Geral Adjunto da União explica acordo do Atlético-MG para pagamento de dívida milionária",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XNWtrRzVmNXJHakxEdXByU2Q2U1E1N3RaOEljTEpsQVhVcWIxN2MwNVF0bmhXMkhycnA1X0tLdUZ3c0tzVTNSUGFZZUtFaGZ6TE5Xd1hPQUl2MGFvZVE?oc=5",
+     "data": "2026-12-11T13:58:03.000Z"
+    },
+    {
+     "titulo": "Quais serão os desafios do novo VP de futebol do Atlético-MG?",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/11/quais-serao-os-desafios-do-novo-vp-de-futebol-do-atletico-mg.ghtml",
+     "data": "2026-12-11T07:00:01.000Z"
+    },
+    {
      "titulo": "Destaque do Atlético-MG, Vitão entra na mira de clubes da Premier League; veja valores e condições",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/10/destaque-do-atletico-mg-vitao-entra-na-mira-de-clubes-da-premier-league-veja-valores-e-condicoes.ghtml",
      "data": "2026-12-10T21:30:46.000Z"
-    },
-    {
-     "titulo": "Atlético-MG marca jogo-treino contra time de Michel Salgado, ex-Real",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/10/atletico-mg-marca-amistoso-contra-time-de-michel-salgado-ex-real.ghtml",
-     "data": "2026-12-10T15:07:45.000Z"
-    },
-    {
-     "titulo": "Atlético-MG mantém ex-atacante como diretor técnico e busca substituto para Bracks",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/09/atletico-mg-mantem-ex-atacante-como-diretor-tecnico-e-busca-substituto-para-bracks.ghtml",
-     "data": "2026-12-09T13:55:32.000Z"
-    },
-    {
-     "titulo": "Atlético-MG tem lista de negociáveis com Dudu, Scarpa, Lyanco e mais dois; veja a situação de cada um",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTEpNUlBvZ1MxS0NxWUdoTkl4Y3BBNGlKRllLWnZjZDNrNUd1QkVWQnJmdXdvN2JPRE9JS0FnbkZYNl9WMDBmVy0weW1RaWcyMTBJSjhBUEg3MUFMS3dEZFhoelFlMWh5WmVMR3FqRDFlUnhUT1JFeDZmUGtoRlU4ZzhWaThleFlwcHV1RUhhVmF5Y2k1TkNrT1dkd0Y0VGxqZVo2WjFHVVdWYVRyT2hIY3lzWDZoajdrMjI5T0w4MUJ4U01GQ1BoLUNvR09XbGZBT3JMWTZablNEczFfemNnVkE0RFlYaUFwS3hQT3lWV0ZMMHZOTGc?oc=5",
-     "data": "2026-12-09T13:01:00.000Z"
-    },
-    {
-     "titulo": "Atlético-MG terá quarto executivo de futebol na era SAF e com mudanças na estrutura",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/09/atletico-mg-tera-quarto-executivo-de-futebol-na-era-saf-e-com-mudancas-na-estrutura.ghtml",
-     "data": "2026-12-09T07:41:37.000Z"
-    },
-    {
-     "titulo": "Paulo Bracks no Atlético-MG: contratações, números e destaques da passagem",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/08/paulo-bracks-no-atletico-mg-contratacoes-numeros-e-destaques-veja-balanco-apos-saida.ghtml",
-     "data": "2026-12-08T19:02:17.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:18.247Z",
+   "noticias_em": "2026-12-12T00:16:39.848Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF0BhAOfmm1tJaJkPyTM9D_g": [
@@ -857,6 +857,24 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Mirassol anuncia permanência de Reinaldo para 2027",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdUdjLUl1amR2cEJ2VTdsdVFUeFNveWtrcnZhVjBlQ2NUdTV1TmM5NFFnOTFWOTFSQUFWYUVVZHMtRmFQdkQzaDVQVUo0UUpsNW9FbDM3UnJ4dTY3WHg5QkY4TWhTN0ZKZzdzb0dMb05XTEUwM1BVa01wdkJySTR0U0dVLUhHNWdCazZTWHRUMlJHTzVSU19Bb3dxd3BvOGxOVVJHamxmTDdsZDlUSmVUcG5UcG1TUmVROWU5aWhB?oc=5",
+     "data": "2026-12-11T21:28:29.000Z"
+    },
+    {
+     "titulo": "Mirassol anuncia a renovação do lateral-esquerdo Reinaldo",
+     "veiculo": "Globo Esporte",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdU1Qa1U2RmtuQ2dFemFlalNhV09mVFFhS2Qyd0loZEd1UVpSZ1ZHVkdvWFo1RUd6WVZOMDI1cWxoWUE0NUV0Y2FFM182cXMtZFM0MnM1cFNNSDMzd0pPSkdQSUI5eW83T3NVU0dyQTdDRDBfbE4zTUpKV1N5WE5OdEVXazE2SkI0ejViVExFX3RYdUxPNFpfVzNsdExnT291YWVKUTRFcVF5SEhhOHozOUFzd0sya183MTJ6M3NRbUhzMHUzYlRxRHlGUnJSWXdvTXV2a1RIX2rSAecBQVVfeXFMUExheVJlYVpCRmwwVHNfaTdkaFlFN1lnMDVTUWVWV0g1bzZidjVGX0prMzVjQVUyN0l5SlNtWGFKX000Z2RVUThiZ3MwVThtaDNua2YwNjVFazFyMzhMakpRYXZGUXRPcXUtVG05SFFTby1RbFFmbHRBN2VqeUg0c2xnX3h2STFMTERMU1JEcGRveUJpMjhlUlF0SThZY3ZjZEdwQTNNRlVCTE1pQmhmZ2EyelItY0VfSmtZZHRQZXNGUXhZejM0aDlTM081Nm1LYjNSaW1mSkJMVk1jOEQ4a2dyRVZvUXJj?oc=5",
+     "data": "2026-12-11T21:17:43.000Z"
+    },
+    {
+     "titulo": "Novorizontino provoca Mirassol nas redes sociais e projeta rival na lanterna da Série A de 2027",
+     "veiculo": "Globo Esporte",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdEs1Ykd1cnJyY3VUUkt2eTgtQWFaTmNoUUJjb1FUdmNyNnluS1NhTjhDUjNSdXhpQ0s2MGdvLU9YS2JHVURPZVRJeXBxSzI3Q2JqcFhHMzA5WmtodXBBQ0oweXRTNVZfTGtGS1hZSTV4UnQwLThIUHEtUHllWUQxN1ZQWTJUeUZTY005dXdtUXZ2M19seEJyYjJQOU9mLVFFWWJrSU9hUWczczA0aG92b2FMZGdHZ1R5OU43R3pkOHMydlZEQXdnMW9oYnhZWjZkYWl5eThGSzluQkdlZUZTeHpsRHc0VzN2WkY1bVlkdjNKYmFyUS1B0gGGAkFVX3lxTE8yUnJUeEZ3Y3J3dEVMUFJjN1ZYNzRVMDhGU3pRN25LdV9TZERCWl8wU0lJYjB2bkEzM25TWHVJcnBOZ3B2OUZ3b0lrMUdNZUo4NnZ0OVZNaGJGVENuWFJMdEF6bGdwa182VHhlQTA5STNfaEIxVEo3bm5tSGFIV0tDbnp1X0ZiT282LTkyQzJDRmpDMUg1Z1E4UEZZTElNTzJBY3ZQWkZnN19wNUdWZFVFYXdaMlRaYkxYNDVmaUxpRjhxc21ONmhyZFNRN01CSWprVFBLTENRLVBZTDV4N29Wb09WU3BzOUdQeUNSV3Zhd3BMQVlvWF82OF9ELVVKbWhDR2VCcVE?oc=5",
+     "data": "2026-12-11T17:20:16.000Z"
+    },
+    {
      "titulo": "Eduardo, Muralha e mais seis: veja a lista de jogadores que deixam o Mirassol",
      "veiculo": "Globo Esporte",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOd2NUd0tvUEdSdUlUdUJPek9ZSUlrVFZDdE92SjFGVUZ4azZGSEdVWENHVkhMVlFGMmJjU2VwSzhvQVBvWVdYcGVvd0lMNkJrVjZUaW4wMmQzWnpoaUhKckZ2RlF4S0xqNDdwZ1FjSUxFQVpybU1yYktWd0U3ZDZNSnR2SnNPRjZtU0Z4Z0lBOHUxU1FKeTlVd1pLU25KVm5EeFc3eDlkNEg2eFhWd1BUMmJjaUtHVERsSkxVQjUtNTJoYW5IdDZPM0ZsYmhRNWY3SFdIZXVsWW85NHItTGx5YTlpMWdhLVJvakRSa2FHRnPSAf8BQVVfeXFMTUxTQ29mRzhnTGJEeUxrbE9WeEZCRmVhSjhJWlFmLTc4YWI3cV9ZZVVEX2kzMTFWVU55d2JheDlhMkxGS3hQb3NoamFuQWxxX0dyR0pxR3VnMVZuQkNrZENmV1pZUEhVZFZaUTRPalVYQ3hOV3VLenQwakpCZUVPR3RKS0VHblVvb01VcWNHVFdQclM3eFItTExFaU9TeHpJcDE2ajFlRmlYRmg1eTI1czh0aGZudllId0FLYk9KNEI5azBMTklTVUJtNV9CSV9sUllyQnpFQXlhMW9HVXhHOGJQX2dFczJkaW1ieUZMeDR3SHRtV3BqN08za093RlE0?oc=5",
@@ -873,27 +891,9 @@
      "veiculo": "UOL Esporte",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRU1YWFBkWUpJTmdodTluX0ZKTWJ1LUNDYTVJb1kxTkNOQUpxQlpfNTM3M0VzT1NpZjFHSm9HRVlzUFpvVFFXU0NfR3ctdVRnbFc4OHBEYzIzczEtT0lOVVFoVWoxRDBNd2h3bEtXcXdIWi1OQzJUQkEtU3VpbWlMVUJBdURjdlhqRENEVjByVDR3MDh6bmN1MFRQcmxFX1g4VFZtaDhlYjVoblBVSXNwaGpxNmlUdFVrbzVMWUstRUdmanlvMXBSc1NGNFJJblJHWHB5Nk9PeTQ?oc=5",
      "data": "2026-12-09T21:32:33.000Z"
-    },
-    {
-     "titulo": "Alvo de Vasco e Athletico, Walter renova com o Mirassol",
-     "veiculo": "Globo Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMERQYXA2eFpUdnZTZ0EwZVEzcGhwTWxXYWVYTzlaaTFTTGY2cVVrSEVCQ09qTE9xMi1JNDZpTGhlaFl1ZGthYmtjNGd2QVh0ZjNLdk5OblpDUFJkQUdsbXVROWVKdFEyTHB0ekh4VVhsaTNkZHZUMl93OG1pWERNcXJZaGk4b21aby1lYjNnbDJFbHh5Sy1XZHFXS0lGWmJwQ3hmbDN4X005bTdHNUZzWm56eEYwZW5hUXNlSFdhdll6a1V5bk5OREwxLTQxTC1zRHpVSNIB4wFBVV95cUxPSDYzWXNmR1F6UnpiTUFjTjg5Nll0WFBscTBXN2VNS3dDUlFMVDlBa0xYcEcwanRiZDBkQ3BUYnctbGttblRtdWxWT0xMNTRvVm9yT2U2cURocllzd2VDUmtOeHFxSVdvU2xfMHdKa25BaWs4b2diRUlXUGlBcUs1bmgtNU94clIxLTJHMTZYWU54ZTBTZ0FlQ0QxMURXZzRsTGVwOVc4NFVCV2ZMMS1fTHJZSVQydm5wZHJybkNpYU1PQ2dZRzVPby1NNXo4WmQ1TWJEU0Q0NzdVY0VCSm5Vc0NRTQ?oc=5",
-     "data": "2026-12-09T20:32:04.000Z"
-    },
-    {
-     "titulo": "Grêmio é punido no STJD por incidentes na partida contra o Mirassol; veja pena",
-     "veiculo": "Globo Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ2ZBMHJZNVV4cXBTekhYSEgwMTV2a204Q1lhdEhyTnBuSlBtSHhjRXBteGJjVVQ3ZUNzM0VPRlU3UERZYTZrMFVxQVlXeWo4Q3BGY3FiWjQySkNyWWtMVkM4M1pHWjVTaVo4NVBwMDZ0VVhMTjEzejBNRFBlcGhrUnZPdEc0RzdvbHNlaE9VNURab1ZNclBmQlk2ZmViMzJiUC1UUlgwOWVmYzc1UHdYeE4tajRMOGF1ZVcxX3oyYzBjRG5ZNzhwaXo1cEZ2T2Etd2FqTEZjVXJabTcyQlprR9IB7wFBVV95cUxQb0FINU9kOUF2SUttekVEZ0pValJob2Y4dW5GMGF1X1NzdWJqY2tJb3pxbXUyTHZiWGJWcHhZRldPeHVsVWsyeE1SaENCYXFSRk1xYkNHeW9JTWlBM0RkX2hpRnN5QTZyclktdlZtcWR0OWl1OWdfWXlwd0EybkNMY2tJeDNxZGVaUEV5YkplRTgwRXVsazlMTjMxMDBlQVp2VnBwN3ZMa3Q2WjdBZnlId1JVNmdSX1NTM203YUYtVTk5dk5jRS1qd2xaWTF2bmRRYS01bkc1a20xTVNicngyUzdQeEI5WUQ4ODBXV1B5bw?oc=5",
-     "data": "2026-12-09T19:21:58.000Z"
-    },
-    {
-     "titulo": "São Paulo encaminha a contratação do técnico Rafael Guanaes, ex-Mirassol",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0lURDZwTXBDZm1JOE1mR1c0Mjd2VGRvQ0pZMFVlVUhYdkRQd1NZNXYzS1pQSkk3RU1FN1BVZWxYdDZxRVp0d3dSZEcxTzlYcXFzQXAxYjJOLWRBY0ptVTUybVBGVVZSTHBRNkt6OFBwUjBzV2xUQklKdmI0aHB3RFhXR0VHMWFubmNIdkRlY0JLR2pvR0Q3MTZfLThiZVFQOEVtMVZkTG9jTTAydWl5TDUwQXQxZw?oc=5",
-     "data": "2026-12-09T14:03:00.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:19.108Z",
+   "noticias_em": "2026-12-12T00:16:40.671Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFiz7EFM1alBWxE2hM8k4f4Q": [
@@ -916,6 +916,30 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Zagueiro do Mamelodi diz que Palmeiras não é favorito: 'No Mundial, enfrentamos adversários talvez até de nível acima'",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTG54WTJZMWJmRjNGYUljSjNzTGNMNlRLVTlPYmV1VWVoY09ONDlLX1dmZkJPZEplaUhJWEJtUklxZV8wVTFPN3hZM05NRzhRM0RiRm9DaGg4d3RUcVM4U1RhdzVJNldVWUdBUEIzeUdVMDg2V3VQa0NjWTBvTHhVaENSRGF6U1FSeVZFRWFDLUVXdTFtSUFOcWtLX1h3Zmo2RGFLWjlfb1R1NFdtaDQ5eEVBYUZGVFJmV3lkRHg4SVhSakpnaElmUnIxUmVCM3NoQW9mYVgwN2puS2dXU0RqbA?oc=5",
+     "data": "2026-12-11T23:33:00.000Z"
+    },
+    {
+     "titulo": "Palmeiras \"paga\" avião fretado com prêmio e pode ganhar quase R$ 30 milhões no Intercontinental",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/11/palmeiras-paga-aviao-fretado-com-premio-e-pode-ganhar-quase-r-30-milhoes-no-intercontinental.ghtml",
+     "data": "2026-12-11T20:51:16.000Z"
+    },
+    {
+     "titulo": "Palmeiras acerta a venda de Micael para o Inter Miami, dos Estados Unidos",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/11/palmeiras-acerta-a-venda-de-micael-para-o-inter-miami-dos-estados-unidos.ghtml",
+     "data": "2026-12-11T20:08:11.000Z"
+    },
+    {
+     "titulo": "Palmeiras intensifica contatos e reforça interesse em Martinelli para 2027",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbktuRnd3XzE2VlRnQnVsZ2E2Smp4QnhZV0RNYlpZeGhJRHRwckpHOWhqeGJacnBRSnE4NUlJTlpGRnNyaHVnMlhZY3N4VjdoZWoxb0Y2Z21vbEdoUWFKNlhoU09xVVVtOUFMNEhFVUFvZWtLVmphU19MNlNzTnZja3BGbm9CYllLd1BiN1J2dk5WWHhNOXp4RzRpYXVSUDJRVkdLVjFSLVR2V0JiT0ZGdElOZldvVTU5d3NaQ3pJcHoyR1N6ZU16a0hqRGNCdw?oc=5",
+     "data": "2026-12-11T19:50:00.000Z"
+    },
+    {
      "titulo": "Palmeiras acerta venda do zagueiro Micael ao Inter Miami, dos Estados Unidos",
      "veiculo": "ESPN",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUFma0pXY3NrOW9YVWxCalZBWjN1UE13WVBQQ01JdllHOXkyTW90a1lfZ2ZKR3NVdDNhLU9mR0xCd2poUHBFdUhCc1k1Wk0zN213TGV4ZXlfOFEwUTFDaTFLc2FMWFlqNTdqc2RYOWFNb1ZQNHdab3NXNTh0OTRxeElSTnYtaGg3LUZERDh0ZVZHYkxPUkt2Nmw5ZWIxdGt5aGl6bkkxeU5Ib0E?oc=5",
@@ -926,33 +950,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/10/palmeiras-abre-mao-de-premio-de-patrocinadora-por-titulo-mas-ja-recebe-pagamento-de-nova-marca.ghtml",
      "data": "2026-12-10T21:45:14.000Z"
-    },
-    {
-     "titulo": "E o Piquerez? Entenda a situação do lateral antes do próximo jogo do Palmeiras no Intercontinental",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/10/e-o-piquerez-entenda-a-situacao-do-lateral-antes-do-proximo-jogo-do-palmeiras-no-intercontinental.ghtml",
-     "data": "2026-12-10T21:00:00.000Z"
-    },
-    {
-     "titulo": "Por que Mamelodi Sundowns, rival do Palmeiras, não inscreveu 'craques' na Copa Intercontinental",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdTJoX2h0ZDVxUWxIV1dZVFIyZXQ1YUV6NGFUeHNJTmhrNGhuQjB2RnlXSXIzdzdnT2dTOXZGeFdfU1pobDJVci1zSlJ2MVVoNUZqajYyemoxNmlwLUhrVEplbXlhbllrMjFGVl92ZWZxN3ZMUVNrdXNBX0p6enlOTHBVZExpazNwTEZBWEdnbE9ta3NTa3NTZUt5bF9HLTBteWstaG10RTlxcWhaSnJ5UXI1Y0x2bEZLQzVoTXBpUVVFRDFEM2lWTUQtNzFQR3E5ODU5UklQVGxjb2gyQlZiZVd0aG1PZw?oc=5",
-     "data": "2026-12-10T19:20:00.000Z"
-    },
-    {
-     "titulo": "Filho de Luan, do Toluca, ganha camisa de Flaco López depois de vitória do Palmeiras; vídeo",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/09/filho-de-luan-do-toluca-ganha-camisa-de-flaco-lopez-depois-de-vitoria-do-palmeiras.ghtml",
-     "data": "2026-12-09T21:34:14.000Z"
-    },
-    {
-     "titulo": "Palmeiras venceu muito mais do que o Toluca",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/blogs/meia-encarnada/post/2026/12/09/palmeiras-venceu-muito-mais-do-que-o-toluca.ghtml",
-     "data": "2026-12-09T20:20:49.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:20.884Z",
+   "noticias_em": "2026-12-12T00:16:42.707Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFBKc-rPDivvwFiWdG-81wxw": [
@@ -974,6 +974,18 @@
    "texto": "A fase não é das melhores para o Athletico: só 4 pontos nos últimos cinco jogos. No último jogo, ficou no 1 a 1 com o São Paulo em casa. Em 6º lugar, com 58 pontos, a vaga na Sul-Americana é o objetivo mais realista: 100% de chance. A defesa preocupa, com 11 gols sofridos. Fora de campo, o assunto da semana é: “Athletico-PR encaminha venda de Viveros em negócio que pode chegar a R$ 163 milhões; veja destino” (ESPN). A temporada do Athletico no Brasileirão já terminou.",
    "autor": "frases",
    "noticias": [
+    {
+     "titulo": "Athletico convoca reunião para reformar estatuto e avançar no projeto da SAF; veja detalhes",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/11/athletico-convoca-reuniao-para-reformar-estatuto-e-avancar-no-projeto-da-saf-veja-detalhes.ghtml",
+     "data": "2026-12-11T15:41:51.000Z"
+    },
+    {
+     "titulo": "Athletico retoma negociação pelo volante Andrés Cubas, titular do Paraguai na Copa",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/11/athletico-retoma-negociacao-pelo-volante-andres-cubas-desejo-antigo-de-odair.ghtml",
+     "data": "2026-12-11T14:23:27.000Z"
+    },
     {
      "titulo": "Athletico volta à Série A com uma de suas melhores campanhas em 20 anos; veja os números",
      "veiculo": "Globo Esporte",
@@ -997,21 +1009,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/08/leozinho-sonha-com-selecao-apos-primeira-serie-a-pelo-athletico-jogar-a-copa-do-mundo-em-2030.ghtml",
      "data": "2026-12-08T16:10:46.000Z"
-    },
-    {
-     "titulo": "OPINIÃO: R$ 1 bilhão positivo, R$ 1 bilhão negativo e como Athletico-PR hoje engole o Corinthians",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR0lOdl9rQ2praktPTlhaMjZLYkQtOVFoVGQ4TXltdld3eHhBalpLMjVBOE5jakt2bGVteV9PTGhQcXZzR1NJOUc0WWFwRnFLSlhFZFJMYVloWElSam42em80SGpsWkY5cEhERS1mdjhRd25qNVRHMmswajRkbFd0MFpEYVdqbmNiSEtiZndYakt4cHl3WHd2SUhIMTE3QTBUMGpYTmtNTFNvcm5lRm4yU3l6cmVGYXZsV1gtaGtsZGdvV29lU0xDMkdtN0dxQnp6cXB6RUY4VEJZbXVVTEdINVFiTFFPaTg?oc=5",
-     "data": "2026-12-08T13:40:00.000Z"
-    },
-    {
-     "titulo": "Entenda o planejamento do Athletico para o Campeonato Paranaense 2027",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/08/entenda-o-planejamento-do-athletico-para-o-campeonato-paranaense-2027.ghtml",
-     "data": "2026-12-08T11:14:52.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:22.547Z",
+   "noticias_em": "2026-12-12T00:16:44.552Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF1MwZRE5_wAu1Pe8pWcZtyQ": [
@@ -1046,43 +1046,43 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Fluminense confirma saída de Ganso, 'desejo' de Neymar para reforçar o Santos em 2027",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOW5tckM0NEQyX3YydkRVZTJabi1LWmthWFZYdmtGdVNFbzdmaXBiLUFVb0dEX0Y4MmpmSHRXTmFwcUhEamNMY2FMdzRpbkVjQXJ4MVRnQVlfOXpaNW5aNmhoZHFqT1BSMnlCNVdHZDBmd242OHM5dE5QbUhSOFVVZG9SclVKWGIxYTNZcXI1UGVzYlpMOGdabFRUVTNidG1iT19BVU9Pb29KUmFIbXVRMTZHSkZuOU9rTERFSTVXSWJPbHVqb2NIenFTWVdJWXY1?oc=5",
+     "data": "2026-12-11T22:29:00.000Z"
+    },
+    {
+     "titulo": "Preparador físico que cuidou de Neymar desde os 18 anos se despede do craque do Santos",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/11/preparador-fisico-que-cuidou-de-neymar-desde-os-18-anos-se-despede-do-craque-do-santos.ghtml",
+     "data": "2026-12-11T19:30:22.000Z"
+    },
+    {
+     "titulo": "Santos define saída de Gabriel Menino, Lima e mais três jogadores",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/11/santos-define-saida-de-gabriel-menino-lima-e-mais-tres-jogadores.ghtml",
+     "data": "2026-12-11T18:35:09.000Z"
+    },
+    {
+     "titulo": "Ganso vê Santos com bons olhos após 'lobby' de Neymar e falta de acerto com Fluminense",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUkxvSUttTENTOWVJRDVGU1VMV0dGMGs2aUF5YW9UeDZGTkZoYlZWYVA4TFdBODV5RHIxMllUeWtzQ1R1czd4UDdrVHVJb205ZDhvTWNqUElrREdoUml3VndINHBlelNFcV96X0NIaHc5eGlKVkd2TkVMRHhnNkRsQTN5RHUxeTZTX3g1ZDFNYmdJUmtBYzBERTZabWI5TmtwbHVpVDdIcEtGMFJpTHJsREJubmNZYU16SkV3Ml8yQmlLVVBqdmc4SU9LS2dTSGgtX2tLOVRtRm9rUmNMMDJGN3A0R2IyWjZa?oc=5",
+     "data": "2026-12-11T15:58:00.000Z"
+    },
+    {
+     "titulo": "Eleição no Santos: Teixeira mira clube autossustentável e reserva salarial",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOVNtcnhLTFlFNFlCdGhaOGI1c2x3eDA1VG5kZjV4RUVQdnBLaDNZSEYzWV9CSmhhcTQzV0Nta0Jjd3NSTllSMmFtUGVuSzQ3dTRpNnp2Rkk2SzFhakhuVmRlbjFZZWdCaldjd2RjMzltVVV5WUNXeWVmbmI2dDhYNy1BVlFueHZYOGpFbG5rbTFNZzBmamtUQmxxQVU4dnM0aWlEQXllWWFLX0dZNWNuUnlOUWpyUmNRQlpnSmFiZ05OZWlzZkNWa3pTVXRwYjFnV1FRc2ctMTRka3phdHc?oc=5",
+     "data": "2026-12-11T13:30:00.000Z"
+    },
+    {
      "titulo": "Santos tenta rejuvenescer elenco em 2027; veja panorama do mercado",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/10/santos-tenta-rejuvenescer-elenco-em-2027-veja-panorama-do-mercado.ghtml",
      "data": "2026-12-10T19:32:15.000Z"
-    },
-    {
-     "titulo": "Botafogo recua sobre Nilton Santos e Jogo das Estrelas busca novo estádio",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSm9LOUZKRzA0eldybHFFWEYxOXA2bzc1ZWU2eEFuTzk2bkZQVEU0OTRhcFJlYUlLalRGb2E4TGNVVVhROXkzZXR3d0doR3I4bnpEdmI3WVdTR2RuWk5iWk44U0JYVXlVM252bXpPTTlVTFRwMTgwRVNYamlDQ1RBNW1PMWNpSUhBbUFHWGZ2RUNIODNzVDNjTlNQQUlsZGxyVnQzcWo5X0gycnFPamlHRk5xU2VERlV6dlVaSDRHTkhfM0U0bUpkQ2VqaENWWHB6ZktLaGg3U3RMV2k0ZGc?oc=5",
-     "data": "2026-12-10T18:20:20.000Z"
-    },
-    {
-     "titulo": "Santos lança nova coleção em homenagem a Pelé; veja fotos",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/10/santos-lanca-nova-colecao-em-homenagem-a-pele-veja-fotos.ghtml",
-     "data": "2026-12-10T15:47:56.000Z"
-    },
-    {
-     "titulo": "Eleição no Santos: Maruca quer SAF sem desespero e investidor com reputação",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEVfLWxHWWp4b2ZaMnR6ajhYUzRCbWlDTmVUdkNuX05JVUdHZTBsd3NqbmIzY3dmZUhzcHM1S3lUQTBwLWJpWVJNZVRGXzF2Mk9MSXZYRlhHdVNoM29YZTNGZ1ZrOEdOVENjaC1TR3ZFVlREQmR2THY1SWdNQUo2WDU3Qk1heVc1SzZXaWlhU1RYeWFjYllMWHBOUE4wTVhPU3Rkc091Nm0?oc=5",
-     "data": "2026-12-10T13:30:00.000Z"
-    },
-    {
-     "titulo": "Santos avança para ter o lateral Emerson Palmieri em 2027",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/09/santos-avanca-para-ter-o-lateral-emerson-palmieri-em-2027.ghtml",
-     "data": "2026-12-09T16:48:00.000Z"
-    },
-    {
-     "titulo": "Santos quer estrear no Paulistão em São Bernardo, mas depois vai priorizar estádios dos rivais",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/09/santos-quer-estrear-no-paulistao-em-sao-bernardo-mas-depois-vai-priorizar-estadios-dos-rivais.ghtml",
-     "data": "2026-12-09T15:38:48.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:24.257Z",
+   "noticias_em": "2026-12-12T00:16:46.608Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULF-6BRAVobi7q0paklYjgW3Q": [
@@ -1117,43 +1117,43 @@
    "autor": "frases",
    "noticias": [
     {
-     "titulo": "Massis diz que única falha como presidente do São Paulo foi momento da demissão de Crespo",
+     "titulo": "São Paulo contrata empresa de headhunter para escolher CEO e diretores",
      "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/10/massis-diz-que-unica-falha-como-presidente-do-sao-paulo-foi-momento-da-demissao-de-crespo.ghtml",
-     "data": "2026-12-10T22:06:32.000Z"
+     "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/11/sao-paulo-contrata-empresa-de-headhunter-para-escolher-ceo-e-diretores.ghtml",
+     "data": "2026-12-11T20:38:43.000Z"
     },
     {
-     "titulo": "Dossiê Rafael Guanaes: entenda a filosofia e o estilo de jogo do novo treinador do São Paulo",
+     "titulo": "São Paulo reduz cota de ingressos gratuitos de jogos para conselheiros",
      "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/blogs/painel-tatico/post/2026/12/10/dossie-rafael-guanaes-entenda-a-filosofia-e-o-estilo-de-jogo-do-novo-treinador-do-sao-paulo.ghtml",
-     "data": "2026-12-10T14:00:00.000Z"
+     "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/11/sao-paulo-reduz-cota-de-ingressos-gratuitos-de-jogos-para-conselheiros.ghtml",
+     "data": "2026-12-11T20:22:47.000Z"
     },
     {
-     "titulo": "Mercado: novidades no São Paulo, Fla sem Jardine e proposta por Carrascal",
+     "titulo": "Lucas fica? E Luciano? O que São Paulo planeja para 2027 com Guanaes e como base deve ganhar mais espaço",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc29BZlM0NmQycmtqcWRaVjNEVjBQR3lqX2owUDRPWDlQYUQxOXpzeTRVb3V4OEMzeGtTYXl5UWtkYS00VjNXcTA3eWFOa2dYZFhYajlCUnFoMmhLekpCcmI1cEh6aUJOZDRxTTRtdUh6d0k0SDBTcDhFdHZjQzhTbHBCWjZMdkhzQ3VheTJaQVplc1UxMTRrRDdjalI1ZTc5bXJlWVdDell1cnA5VExRcXVmVE8wcWpFRHlmc3lQZ1R3VjZodllCRlE1RVZQMFA5c1FUVVBtUzF0N0tSUHc?oc=5",
+     "data": "2026-12-11T17:00:00.000Z"
+    },
+    {
+     "titulo": "De 'time pipoqueiro' ao tri mundial: como foi a gestão de Marcelo Portugal Gouvêa, o pai, no São Paulo",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkxiWnE2aFFqMFlBUTNvRlUwY2RvZ3lsQVA2R09zSWRoRURNMlJpQjY0aDBXTmlvanBrYXlRU29lU3VPTXdTNUJLLS03SGpTWFQyUHBDNC11Yk51ZnlMbGtnV3NmeHJLUDEzY1pURC1PN2d3bzFnT1g1SkNUcnlTbGl3T1pObnVNVVRQcEtRRzZSalpmY2V1dGtiUFV2OGJ2ZzBRcUJsYWRPaHRVclhvUl8zUmZpb0wwQjl2ODh0ZGk1R2JPTFhkUVRaN19hV25tbnZTLURtZFVraDB0?oc=5",
+     "data": "2026-12-11T08:00:00.000Z"
+    },
+    {
+     "titulo": "São Paulo fecha acordo com Rafael Guanaes para comandar time em 2027",
      "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRUhJTUc0V1JLMzA4ZUp4OWZ0TU5WQTRFSHprV21JM0Z0TEdpUFptMFJNRHJiaFdMdFhXWDZvSWl4dXpiVUxMeldRTVI3ankza3NHa29faEIxX3A4TkRNQWF5Ujk1a1BrY25GZ1MxSm5CQUZSNkJKZ1Fya05ZeUxBajczN1g5MlAwUVR1c3JHOHJyV2pJc3V5UWtINGQyYzRsT3dWcGJ3eEJqMWhuQ3Q0RQ?oc=5",
-     "data": "2026-12-09T23:45:05.000Z"
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSGNzLVZIbUk5NGx6c0RzRk5veExRcXM3QmpLUU1oQm5wRGVodHBIVEg0QUJFY296T0dUTkdyelZzVUowOWdtczJONUQ5bnhLTFFWQ3FyWGhZcDNiQ000dUJxdWhwLVdoOFd1RURxREk0UGk4c2E1eWJwRU1JVzVDUG1pck9CYVVXTFoycTBHbWpQY095VUxQdTNVWUpJMHljN0xqVU1CeWNaX3pXZUQ1bXJMZ3RaZlpjelNUa1BBQy1qT1lOU3VVa0hvckJoRlA2clB5RHNmOA?oc=5",
+     "data": "2026-12-11T01:19:35.000Z"
     },
     {
-     "titulo": "Sem atuar em 2026, ex-São Paulo retorna à Ponte Preta para segunda passagem",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/09/sem-atuar-em-2026-ex-sao-paulo-retorna-a-ponte-preta-para-segunda-passagem.ghtml",
-     "data": "2026-12-09T20:00:00.000Z"
-    },
-    {
-     "titulo": "Rafael Guanaes chegará ao São Paulo com dois auxiliares",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/09/rafael-guanaes-chegara-ao-sao-paulo-com-dois-auxiliares.ghtml",
-     "data": "2026-12-09T19:34:10.000Z"
-    },
-    {
-     "titulo": "Guanaes vira 1ª opção e tem conversa avançada para assumir São Paulo",
+     "titulo": "Candidato único, Marcelo Portugal Gouvêa é eleito presidente do São Paulo - Folha de S.Paulo",
      "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVlBsN1ZiOHd1ZHJ1VzNaNE5CSWVMUDR6aFRkUWFjTkFkYTNGWHNaVy1VUzJIcXFTRmItZ045eHBndzh4T0J6SHZPd3RLeXluTXhWa0QzYU1HWTRUVjR5elRZLUtWVUtqd3hYWU9UNHZPZXRmZ3JJWGZRbFo1ZmEyOEVtN0l4dU5uMzdiUkhQUUFXSlEwVm9BekpINVE3elgtaU9GZ0JaY09qT1VUTk5GWEpyV0ZqTEZVMGNHeEZyXzc3WFNmLW5hLTZIVDRkY1dsZEhReG9iZTM3QU0?oc=5",
-     "data": "2026-12-09T17:54:28.000Z"
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX2hMRTdWWFk4QnRObEZQR25mRVluamZCbGRvdHpFaGVLQnlnMDl3MVNNaTI5RWpiM1FlemRWMTlpSEZfS2Q3ZzBHOFgxVUR5SDAxSzY0YjdEamZCS202Z0IzSXJzVE55dTNGTktGcHNqeWQ2a09ZYk10dFlkTjZ4ZC1YZ2VpUFhMRWdpSmFwejN4WWJCNFNWRGhlSEEzcEhhOUdLNXN1Rng4UXFLMVRjb2pFSldkWWlsTkVYR3RlV29DZw?oc=5",
+     "data": "2026-12-11T00:26:00.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:25.993Z",
+   "noticias_em": "2026-12-12T00:16:48.857Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFX3zTAsEoZ61rQMYb_08Tow": [
@@ -1176,43 +1176,43 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Vegetti é sincero sobre encarar Vasco na Sul-Americana: 'Muito difícil para o meu coração'",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOREF3V00xMUZ3SFh5NzZwbUlReng1MXVva1UybE1VVjBzZ2RuNkVQalR2ZWlZZS1NVWxheExUeVd3NjlqdUlCWnVvS1dwODlwb2Z1eWppTzhCaWlDeWY0cXlrSFBPWExiSkFtRHpqd1dSbFBjOW9XQ2VCNGZ1TDNNVUw2X0V2WkdFNlpPSU1OWlpYZ29pQXhONXNRcjIyaXAycDkybjdWNlFCUVNad3pNWnp5cGs4QUhTQXJmdW1VNkdWeTExMGtQeTN0bldvR3JxQzNNM21KcTFSUlpxZkpBVzcybUJpdzFrOTFfNWdUaTZ2YXhtVWR2Yk1xSm1ickVuenhnTEN6ZzVOZjF3U1Vyb3FkWGk0N0RFRnlCYkI4QVQ?oc=5",
+     "data": "2026-12-11T23:03:14.000Z"
+    },
+    {
+     "titulo": "Vegetti abre o jogo sobre possível reencontro com o Vasco na Sul-Americana: 'Pior que pegar o Palmeiras'",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VVXRSRkNBNUZrbE1vTHA0aG93cEV6YW51YXhVNnNINTVjU1dQQ2tjbkRtYVZvT29nYzE5MnRLS2EwMUtZaWgwVGVLaktUMm52SVBlOVZtdmlnclNFSEE?oc=5",
+     "data": "2026-12-11T22:59:44.000Z"
+    },
+    {
+     "titulo": "Lyncon e Samuel: veja quem são as jovens promessas que o Vasco cederá ao Goiás",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/11/lyncon-e-samuel-veja-quem-sao-as-jovens-promessas-que-o-vasco-cedera-ao-goias.ghtml",
+     "data": "2026-12-11T22:11:41.000Z"
+    },
+    {
+     "titulo": "Vasco anuncia renovação de contrato de quatro jogadores; veja a lista",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/11/vasco-anuncia-renovacao-de-contrato-de-quatro-jogadores-veja-a-lista.ghtml",
+     "data": "2026-12-11T19:58:20.000Z"
+    },
+    {
+     "titulo": "Ex-Vasco diz que já bebeu 70 cervejas por noite e relata tentativas de suicídio",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcnJRWlJTSGR0YURZUS1JVDBwT1hQVEEtbEhBOS1Fd213cG5uaFNCTjkteUdvck00Ym1lblYtSHRwcTd1V0JYdFcwZGUzVDdnNk1xSzlnWGV2S2phRzFXOHlZMldDX2pLRGduZkRESGpQdUxkbnVXRE5qX3Foemc2a1FvLV9xREotcVZseWlEaU01eWtDcEtqRlNsSndDaUljeDBrakwtWmVYeEhWdHBTNmV2cG9Gek9LakR3MDg2Z3dyN0pXUVBvMW9kQzNQUkZKZWhV?oc=5",
+     "data": "2026-12-11T12:45:33.000Z"
+    },
+    {
      "titulo": "Câmara do Rio aprova projeto que permite ao Vasco adquirir terreno de CT em Jacarepaguá",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/10/camara-do-rio-vota-projeto-que-permite-ao-vasco-adquirir-terreno-de-ct-em-jacarepagua.ghtml",
      "data": "2026-12-10T18:21:20.000Z"
-    },
-    {
-     "titulo": "Vasco oferece dinheiro e jogadores e fica perto de joia do Goiás, mas tem último entrave",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNmRTNUxQUWxXZlFVeTZ1SXlzaUxJaWxVWlpuUGFod0RwdGJqMG5JaUJiTnloWi1TVlhKMVp1emVyWmJ5X2pONTRwZWJieXI0TnJYc2R5RVFvM1RBclE1YXJOUHRyT0p1Mm5PUnkyNXhSaHZxOUZoU2dYTW9OSmtzUmRvMmJmd0ROb2RFVXJUWEFVV1pZanB1ZndNSzJOMTlKZmxjLVJrSFRzckRiRHRRSUtnR0hkSE4xNnRRb3ZwX00wczhFdW1pSndkbWx0Z0lqQnRjVHU1ekF5U3Y3bkxNQ3d1Mk1fR1FVVzY3OFVESG9IamNudGVZRA?oc=5",
-     "data": "2026-12-10T16:29:00.000Z"
-    },
-    {
-     "titulo": "Entenda como SAF planeja mudanças estruturais para potencializar base do Vasco",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/10/entenda-como-saf-planeja-mudancas-estruturais-para-potencializar-base-do-vasco.ghtml",
-     "data": "2026-12-10T15:00:00.000Z"
-    },
-    {
-     "titulo": "Al-Ettifaq tem proposta recusada por Thiago Mendes, volante do Vasco",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUHFZNXNDbms2cnJQTWZma0JOSWduenlRMkZMMFhqYTFFRkJISzhUU01CQlpMZXpQOEQ4dURRek5yU2QwUUZEVGdmcmUzNlVMSEJPdmxKdWNzVy1FakJseXVJVkR3TTljY05pNFBXSVloS2I1c21Nb0VuU05Jd0ttc0FkM2pnWEp2SDAyaXpYWmNrRzhsN3dkWUtOd01QUlhYNTZvMllZWlI1cFdBUzlOUkZGUGNXTGpVMFpxamplSUtXcDBocUVJT2NWMXJ2QlZWMEdYUHln?oc=5",
-     "data": "2026-12-09T20:24:18.000Z"
-    },
-    {
-     "titulo": "Grêmio consulta situação do volante Jair, de saída do Vasco",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPampaTlRrWm82czh6c3dhTmZGYUxtNHBjYXpXYzNHMXdha2d5TXNhVlVPOGRWMXhwclNaZXNzeFBHS0VVNmgzRWoySzR1SDlnei04UmkzOVFKS3BValJwcVNGQTg1ZDJTR1NpWThpNWtueGxNeG9XUkR2akVfbXRwSjJJdGxydi1fSDdGaTFfb2VqR0xFUFZTX2pqcw?oc=5",
-     "data": "2026-12-09T19:03:00.000Z"
-    },
-    {
-     "titulo": "Vasco sofre assédio de gigantes europeus e tenta segurar joias da base; veja bastidores",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMzY1RHd6MEYxV0tmaTFwb19EV1RxN1VWWkNxeHR5ZmtkcTJCV1dINjQ3TGQ1bF91U3lWWmI2RDVqdnItUG92SE1ZNkhfajAyay1DaVgtMklpX3d1LVRUMWhoZmg0dGtHVnRMci1JOXZ4cENWY1QtSkItU21GNHgtWGRwQU9PNTNia0ZNTGdlOERIMktMdU9DWmJIYWFkbWV2SXowTGJiRklqRXROanRiZWFCc05PeEVvYXgyZ1RpUTVocnN1aUdyWWdueDdpS29TaU1OTVZKb0dEQQ?oc=5",
-     "data": "2026-12-09T18:12:00.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:27.670Z",
+   "noticias_em": "2026-12-12T00:16:50.807Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFUzrTcQHWjvIF_XYTstdlbw": [
@@ -1247,6 +1247,24 @@
    "autor": "frases",
    "noticias": [
     {
+     "titulo": "Vitória anuncia novo vínculo com Ramon: contrato definitivo até 2028",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/11/vitoria-anuncia-novo-vinculo-com-ramon-contrato-definitivo-ate-2028.ghtml",
+     "data": "2026-12-11T22:54:08.000Z"
+    },
+    {
+     "titulo": "ASA x Ac. Vitória (19 de dez, 2026) Ao vivo",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HNVNNaWw4WVRHTXh5SGtzODhlZGk5Q2VVOWlLTTR6MWxMYTY5UDVvVTFReXNJT0tZMzZkWmxwalhlOWhQdFNrZGlrZlN3NVZiNFR4LS1rTlA3cGRIQWplU05ILXdsVHZKSVhRWA?oc=5",
+     "data": "2026-12-11T19:21:10.000Z"
+    },
+    {
+     "titulo": "Vitória renova os contratos dos zagueiros Brítez e Camutanga",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/11/vitoria-renova-os-contratos-dos-zagueiros-britez-e-camutanga.ghtml",
+     "data": "2026-12-11T16:43:34.000Z"
+    },
+    {
      "titulo": "Apresentado no Vitória, Michel Alves elogia Arcanjo, avalia venda de Renê e detalha perfil de reforços",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/10/apresentado-no-vitoria-michel-alves-elogia-arcanjo-avalia-venda-de-rene-e-detalha-perfil-de-reforcos.ghtml",
@@ -1263,27 +1281,9 @@
      "veiculo": "UOL Esporte",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLU5UXzR0UmlBekd5NDlMRDg5ZlpWTGlMNHNpVVlUX1NONW13QlVOdVFablAwRDg3MVVsdVpYT3pQcno4ZGFRVV9wUnpUZzF0ZHJwR1gwUVFSZGQ3N3pqT3FEVHdkbVRjZEpjU0tiaVBTaG5sb2g3eTJVbWZPQWRmRERmcnNKejZNbzB5ajc3TXNWRDEtUFBIZUlrNVBlcHZmdVk2YlRidkd3dzdjQkFyeDI5aEJRYjNZcXdpT2FhaEZpU3dKNzhIajZWM0tjZw?oc=5",
      "data": "2026-12-09T20:38:11.000Z"
-    },
-    {
-     "titulo": "Abel agradece por avião após vitória no Mundial: 'Vitória da presidente'",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDB6NnZMcUFOa3BRaGtBblU5NzVVcGxOT3ZwSG5FcjVqU2ZtMTdYdEhSUnNpSlFRY3BRbmNrSDZxUDFpVnAwdGdOQ2hXSHNDWE1mT0IxbE1Pd3oyN1JDNW4tQnhNQUVaUzRGeTJJcmpBYXpKd0t4TGdIQlhSVVR3QXN3emNtWlpta1piMHAtMzdmak1RV3Z6VWhWZHE3anFWWFZyZWdpVGg0RExQ?oc=5",
-     "data": "2026-12-09T19:07:55.000Z"
-    },
-    {
-     "titulo": "Vitória encaminha contratação do diretor de futebol Michel Alves, do Goiás",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/go/futebol/noticia/2026/12/09/vitoria-encaminha-contratacao-do-diretor-de-futebol-michel-alves-do-goias.ghtml",
-     "data": "2026-12-09T15:44:43.000Z"
-    },
-    {
-     "titulo": "Vitória mantém interesse em Diego Tarzia e Jamerson e confirma barca com jogadores em fim de contrato",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/09/vitoria-mantem-interesse-em-diego-tarzia-e-jamerson-e-confirma-barca-com-jogadores-em-fim-de-contrato.ghtml",
-     "data": "2026-12-09T15:28:03.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:29.446Z",
+   "noticias_em": "2026-12-12T00:16:52.535Z",
    "texto_em": "2026-12-03T04:11:47.594Z",
    "videos": {
     "UULFJrrx7FDDj1n4srLwoAK0WA": [
@@ -1352,7 +1352,7 @@
      "data": "2026-12-07T21:36:40.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:31.118Z",
+   "noticias_em": "2026-12-12T00:16:54.321Z",
    "texto": "Fase de ouro para o América-MG, que venceu 4 dos últimos cinco jogos. No último jogo, perdeu para o Avaí por 2 a 0 em casa. Em 19º lugar, com 29 pontos, a queda para a Série C já está confirmada, infelizmente. A defesa vem segura, com só 3 gols sofridos. Nos bastidores, a notícia que mais chama atenção é “TCE mantém suspensão de patrocínio de R$ 32 milhões para América-MG, Atlético-MG e Cruzeiro”, segundo o Globo Esporte. A temporada do América-MG na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T21:36:10.988Z",
@@ -1399,7 +1399,7 @@
      "data": "2026-12-04T13:52:28.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:33.242Z",
+   "noticias_em": "2026-12-12T00:16:56.478Z",
    "texto": "A fase não é das melhores para o Athletic: só 5 pontos nos últimos cinco jogos. No último jogo, ficou no 2 a 2 com o São Bernardo fora de casa. Em 13º lugar, com 48 pontos, o Athletic já não briga pelo acesso nem corre risco de cair: a temporada é de transição. Nos últimos 5 jogos, foram 6 gols marcados e 7 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Zeca, Kauan Lindes e mais dois anunciam saída do Athletic” (Globo Esporte). A temporada do Athletic na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-13T01:45:35.642Z",
@@ -1421,6 +1421,12 @@
   },
   "atletico-goianiense": {
    "noticias": [
+    {
+     "titulo": "Netinho aciona o Atlético-GO na CNRD e pede rescisão indireta",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/12/11/netinho-aciona-o-atletico-go-na-cnrd-e-pede-rescisao-indireta.ghtml",
+     "data": "2026-12-11T19:59:18.000Z"
+    },
     {
      "titulo": "Vila Nova pode mandar clássico contra o Goiás no Antônio Accioly, do Atlético-GO; entenda",
      "veiculo": "Globo Esporte",
@@ -1450,15 +1456,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/12/07/atletico-go-ainda-tenta-a-permanencia-de-geovany-soares.ghtml",
      "data": "2026-12-07T22:20:03.000Z"
-    },
-    {
-     "titulo": "Atlético Goianiense - Elenco 2026",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQkZYZ0kycnBPYzB2Qy0zREJBUmY1T29DUzhrMzdzZWdnOVhCYVJDYVM1UGlncWkxbkF1RWxDMVlOSXQtUE5jOXV6WEJERkRfQkgzTzRHRzFoc3NrLU1HMXdIbFN6bE00QUY2UWtZMmtOMHRQZnNJZTRqazZrWkM2dHA4elN5dHl2NnVvUzU3ZFFPcjh3T1FTNkE2ajdxQXNZZEFxb3NpTVhCakRWWkFteVFmbFhsMzVoS1hSc21oNGlNQlJYbFFXczl1OGh3Zw?oc=5",
-     "data": "2026-12-06T08:28:00.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:34.925Z",
+   "noticias_em": "2026-12-12T00:16:58.284Z",
    "texto": "O Atlético-GO vive uma fase de altos e baixos: 8 pontos nos últimos cinco jogos. No último jogo, venceu o Cuiabá por 1 a 0 em casa. Já são 3 jogos sem perder. Em 6º lugar, com 61 pontos, o Atlético-GO já não briga pelo acesso nem corre risco de cair: a temporada é de transição. Nos últimos 5 jogos, foram 5 gols marcados e 4 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Favorito? O que números dizem sobre Vila x Atlético-GO que vale vaga no Brasileirão e o que assistir no Disney+” (ESPN). A temporada do Atlético-GO na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-28T01:53:34.474Z",
@@ -1480,6 +1480,12 @@
   },
   "avai": {
    "noticias": [
+    {
+     "titulo": "Avaí contrata atacante Jean Dias, campeão da Série C pela Ponte Preta",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/11/avai-contrata-atacante-jean-dias-campeao-da-serie-c-pela-ponte-preta.ghtml",
+     "data": "2026-12-11T17:02:51.000Z"
+    },
     {
      "titulo": "Folha salarial e déficit de R$ 33 milhões do Avaí para 2027: confira orçamento detalhado",
      "veiculo": "Globo Esporte",
@@ -1509,15 +1515,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/09/dupla-de-goleiros-do-avai-igor-bohn-e-bruno-ferreira-deixam-o-clube.ghtml",
      "data": "2026-12-09T14:10:25.000Z"
-    },
-    {
-     "titulo": "Avaí fecha contratação do atacante colombiano Breyner Camilo",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/08/avai-fecha-contratacao-do-atacante-colombiano-breyner-camilo.ghtml",
-     "data": "2026-12-08T13:20:17.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:36.777Z",
+   "noticias_em": "2026-12-12T00:17:00.264Z",
    "texto": "O Avaí vive uma fase de altos e baixos: 7 pontos nos últimos cinco jogos. No último jogo, venceu o América-MG por 2 a 0 fora de casa. Em 16º lugar, com 43 pontos, o sinal de alerta está ligado: 43% de risco de cair. Nos últimos 5 jogos, foram 4 gols marcados e 4 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Daniel Penha retorna ao Avaí titular; veja o provável time para o último jogo da temporada” (Globo Esporte). A temporada do Avaí na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T21:36:10.988Z",
@@ -1539,6 +1539,18 @@
   },
   "botafogo-sp": {
    "noticias": [
+    {
+     "titulo": "Barreto diz que Tencati foi fator determinante para acerto com Botafogo-SP",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/11/barreto-diz-que-tencati-foi-fator-determinante-para-acerto-com-botafogo-sp.ghtml",
+     "data": "2026-12-11T16:58:58.000Z"
+    },
+    {
+     "titulo": "Paulistão: veja como foi o ano dos adversários do Botafogo-SP",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/11/paulistao-veja-como-foi-o-ano-dos-adversarios-do-botafogo-sp.ghtml",
+     "data": "2026-12-11T09:00:00.000Z"
+    },
     {
      "titulo": "Heron detalha negociação com Botafogo-SP: “Não tive dúvidas”",
      "veiculo": "Globo Esporte",
@@ -1562,21 +1574,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/08/guarani-acerta-contratacao-do-zagueiro-ericson-ex-botafogo-sp.ghtml",
      "data": "2026-12-08T11:45:19.000Z"
-    },
-    {
-     "titulo": "Entenda como será a pré-temporada do Botafogo-SP para 2027",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/08/entenda-como-sera-a-pre-temporada-do-botafogo-sp-para-2027.ghtml",
-     "data": "2026-12-08T09:00:01.000Z"
-    },
-    {
-     "titulo": "Botafogo-SP divulga primeiras fotos da pré-temporada para 2027; veja",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/07/botafogo-sp-divulga-primeiras-fotos-da-pre-temporada-para-2027-veja.ghtml",
-     "data": "2026-12-07T20:35:40.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:38.317Z",
+   "noticias_em": "2026-12-12T00:17:02.005Z",
    "texto": "O Botafogo-SP atravessa uma boa fase: somou 10 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Juventude por 2 a 0 fora de casa. Em 12º lugar, com 51 pontos, o Botafogo-SP já não briga pelo acesso nem corre risco de cair: a temporada é de transição. A defesa vem segura, com só 3 gols sofridos. Fora de campo, o assunto da semana é: “Botafogo-SP fecha patrocínio máster pontual para última rodada da Série B” (Globo Esporte). A temporada do Botafogo-SP na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T22:20:19.306Z",
@@ -1598,6 +1598,12 @@
   },
   "ceara": {
    "noticias": [
+    {
+     "titulo": "Melk pede R$ 3,5 milhões em ação contra Ceará, revela advogado do clube",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/10/melk-pede-r-35-milhoes-em-acao-contra-ceara-revela-advogado-do-clube.ghtml",
+     "data": "2026-12-10T23:25:19.000Z"
+    },
     {
      "titulo": "Ceará é multado pela Agefis por caso de acúmulo de lixo na sede",
      "veiculo": "Globo Esporte",
@@ -1627,15 +1633,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/09/ceara-faz-nova-promessa-de-pagamento-ao-elenco-e-preve-acordos-para-quitar-dividas-de-imagem.ghtml",
      "data": "2026-12-09T16:15:52.000Z"
-    },
-    {
-     "titulo": "Christianny Diógenes terá reunião com João Paulo Silva sobre real situação do Ceará",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/08/christianny-diogenes-tera-reuniao-com-joao-paulo-silva-sobre-real-situacao-do-ceara.ghtml",
-     "data": "2026-12-08T20:26:33.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:40.016Z",
+   "noticias_em": "2026-12-12T00:17:03.949Z",
    "texto": "A fase é ruim para o Ceará, que fez só 2 pontos dos últimos 15 possíveis. No último jogo, ficou no 1 a 1 com o CRB fora de casa. Já são 6 jogos sem vencer. Em 16º lugar, com 44 pontos, o Ceará já não briga pelo acesso nem corre risco de cair: a temporada é de transição. Nos últimos 5 jogos, foram 4 gols marcados e 8 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Escalação: Ceará enfrenta CRB em jogo decisivo, sob comando interino e com mudanças no time”, segundo o Globo Esporte. A temporada do Ceará na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T22:20:19.306Z",
@@ -1658,6 +1658,24 @@
   "crb": {
    "noticias": [
     {
+     "titulo": "CRB encaminha contratação de Robert, do Atlético-MG, e negocia com Alejo Cruz, ex-Atlético-GO",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/al/futebol/noticia/2026/12/11/crb-encaminha-contratacao-de-robert-e-negocia-com-alejo-cruz.ghtml",
+     "data": "2026-12-11T19:34:05.000Z"
+    },
+    {
+     "titulo": "Saiba como foi o desempenho de Léo Maia, reforço do CRB, no Figueirense",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/11/saiba-como-foi-o-desempenho-de-leo-maia-reforco-do-crb-no-figueirense.ghtml",
+     "data": "2026-12-11T19:16:53.000Z"
+    },
+    {
+     "titulo": "Ex-técnico do CRB muda de função para trabalhar no Flamengo",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/11/ex-tecnico-do-crb-muda-de-funcao-para-trabalhar-no-flamengo.ghtml",
+     "data": "2026-12-11T18:36:29.000Z"
+    },
+    {
      "titulo": "CRB contrata lateral Léo Maia, ex-Figueirense",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/al/futebol/noticia/2026/12/10/crb-contrata-lateral-leo-maia-ex-figuerense.ghtml",
@@ -1674,27 +1692,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/al/noticia/2026/12/10/crb-agradece-pc-gusmao-por-passagem-pelo-clube.ghtml",
      "data": "2026-12-10T15:18:45.000Z"
-    },
-    {
-     "titulo": "CRB anuncia a contratação do lateral Raí Lopes, ex-Sport",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/09/crb-anuncia-a-contratacao-do-lateral-rai-lopes-ex-sport.ghtml",
-     "data": "2026-12-09T14:27:03.000Z"
-    },
-    {
-     "titulo": "Raí Lopes, do Sport, pode ser o substituto do lateral Reverson no CRB",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/08/rai-lopes-do-sport-pode-ser-o-substituto-do-lateral-reverson-no-crb.ghtml",
-     "data": "2026-12-08T05:03:18.000Z"
-    },
-    {
-     "titulo": "CRB aparece entre os 30 clubes com maior público médio do Brasil em 2026; Flamengo lidera ranking",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/07/crb-aparece-entre-os-30-clubes-com-maior-publico-medio-do-brasil-em-2026-flamengo-lidera-ranking.ghtml",
-     "data": "2026-12-07T20:04:02.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:41.624Z",
+   "noticias_em": "2026-12-12T00:17:06.423Z",
    "texto": "O CRB vive uma fase de altos e baixos: 7 pontos nos últimos cinco jogos. No último jogo, ficou no 1 a 1 com o Ceará em casa. Em 7º lugar, com 59 pontos, o CRB já não briga pelo acesso nem corre risco de cair: a temporada é de transição. Nos últimos 5 jogos, foram 7 gols marcados e 5 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Com Fábio Matias, CRB tem oito vitórias como mandante em 11 jogos” (Globo Esporte). A temporada do CRB na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T22:20:19.306Z",
@@ -1716,6 +1716,18 @@
   },
   "criciuma": {
    "noticias": [
+    {
+     "titulo": "Internacional deve parcelas ao Criciúma pela contratação de Eduardo Baptista",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/11/internacional-deve-parcelas-ao-criciuma-pela-contratacao-de-eduardo-baptista.ghtml",
+     "data": "2026-12-11T14:16:31.000Z"
+    },
+    {
+     "titulo": "Criciúma prevê folha salarial de R$ 1,8 milhão para 2027",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/11/criciuma-preve-folha-salarial-de-r-18-milhao-para-2027.ghtml",
+     "data": "2026-12-11T12:00:45.000Z"
+    },
     {
      "titulo": "Site do Criciúma é hackeado com pedido de acordo financeiro: \"Se não quiser, queremos que se f...\"",
      "veiculo": "Globo Esporte",
@@ -1739,21 +1751,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/08/novorizontino-encaminha-contratacao-do-lateral-marcelo-hermes-do-criciuma.ghtml",
      "data": "2026-12-08T19:01:33.000Z"
-    },
-    {
-     "titulo": "Reestruturação, contratações pontuais e base: saiba o que o Criciúma pensa para 2027",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/08/reestruturacao-contratacoes-pontuais-e-base-saiba-o-que-o-criciuma-pensa-para-2027.ghtml",
-     "data": "2026-12-08T15:42:37.000Z"
-    },
-    {
-     "titulo": "Marcelo Hermes se despede do Criciúma: \"Vestir essa camisa foi uma honra\"",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/05/marcelo-hermes-se-despede-do-criciuma-vestir-essa-camisa-foi-uma-honra.ghtml",
-     "data": "2026-12-06T01:13:13.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:43.128Z",
+   "noticias_em": "2026-12-12T00:17:08.426Z",
    "texto": "O Criciúma vive uma fase de altos e baixos: 6 pontos nos últimos cinco jogos. No último jogo, perdeu para o Novorizontino por 1 a 0 em casa. Em 5º lugar, com 62 pontos, o Criciúma já não briga pelo acesso nem corre risco de cair: a temporada é de transição. Nos últimos 5 jogos, foram 4 gols marcados e 4 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Criciúma tem retornos e dúvida para decisão com o Fortaleza; veja provável time” (Globo Esporte). A temporada do Criciúma na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-29T01:51:59.172Z",
@@ -1812,7 +1812,7 @@
      "data": "2026-12-05T10:00:01.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:44.843Z",
+   "noticias_em": "2026-12-12T00:17:10.442Z",
    "texto": "Momento difícil para o Cuiabá: 0 pontos nos últimos cinco jogos. No último jogo, perdeu para o Atlético-GO por 1 a 0 fora de casa. São 6 derrotas seguidas. Em 14º lugar, com 47 pontos, o Cuiabá já não briga pelo acesso nem corre risco de cair: a temporada é de transição. O ataque anda travado, com só 2 gols em 5 jogos. Fora de campo, o assunto da semana é: “Ex-atacante de Cuiabá, Confiança e Atlético-GO, Tito é campeão como técnico do Mixto” (Globo Esporte). A temporada do Cuiabá na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T21:36:10.988Z",
@@ -1834,6 +1834,12 @@
   },
   "fortaleza": {
    "noticias": [
+    {
+     "titulo": "Fortaleza anuncia saída de volante Jaílson",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/11/fortaleza-anuncia-saida-de-volante-jailson.ghtml",
+     "data": "2026-12-11T13:26:36.000Z"
+    },
     {
      "titulo": "Além de Bruno Spindel, Fortaleza avalia André Mazzuco e Paulo Bracks para cargo de CEO",
      "veiculo": "Globo Esporte",
@@ -1863,15 +1869,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/08/postura-firme-de-cardona-se-destaca-em-acesso-do-fortaleza.ghtml",
      "data": "2026-12-08T07:00:00.000Z"
-    },
-    {
-     "titulo": "Fortaleza será julgado no CAS por dívida pela compra de Pablo Roberto",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/07/fortaleza-sera-julgado-no-cas-por-divida-pela-compra-de-pablo-roberto.ghtml",
-     "data": "2026-12-07T22:45:37.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:46.554Z",
+   "noticias_em": "2026-12-12T00:17:13.977Z",
    "texto": "Nem lá, nem cá: o Fortaleza fez 8 dos últimos 15 pontos possíveis. No último jogo, venceu o Vila Nova por 1 a 0 em casa. Em 4º lugar, com 65 pontos, o acesso está bem encaminhado: 100% de chance pelas nossas simulações. Nos últimos 5 jogos, foram 6 gols marcados e 4 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Vojvoda busca acesso no Fortaleza com mais de 50 mil torcedores na Arena Castelão”, segundo o Globo Esporte. A temporada do Fortaleza na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-29T01:51:59.172Z",
@@ -1894,6 +1894,24 @@
   "goias": {
    "noticias": [
     {
+     "titulo": "Lyncon e Samuel: veja quem são as jovens promessas que o Vasco cederá ao Goiás",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/11/lyncon-e-samuel-veja-quem-sao-as-jovens-promessas-que-o-vasco-cedera-ao-goias.ghtml",
+     "data": "2026-12-11T22:11:41.000Z"
+    },
+    {
+     "titulo": "Vasco acerta contratação de Lucas Rodrigues, joia do Goiás",
+     "veiculo": "ESPN",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNekxvMDg3SWJmR3QxdlFfdUVRaXVLamIxRjVoc2djazJEaXQ0RTdFT0VRWnZpWFNzNmtxZVNTZXp1VWcwdXgyZ2Q3VXdxM01ORkU1U2RpVnBhMXVHcmVDSzRzM29YazNmc3hnRWd2amZad25kTWs3RzdHSG1mRU9uSnJyeFFuNjVkazlzdlI5bWVYTDdkaGFiMGg1dTdwVWZ0eW1IZnpHdzF1UnE0eml5ak0tZzNuc3d1dkUwMQ?oc=5",
+     "data": "2026-12-11T17:22:00.000Z"
+    },
+    {
+     "titulo": "Mercado da Bola: Vasco oferece R$ 28 milhões e dois jogadores por volante revelação do Goiás",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX2dnR0d1Z2JhRWREaGM1Zm0yQ19reTdEel9WVDluS090b0ltSGhQZmYzbFpHU19vcHdZMUVNZkdoUXprTFVIYk1SN0NnNml4N3k0ajNTYUFjeG9zXzRJeUNYQlE3XzBFejJXdGxMa2p1eFdpV3BBZEVwdmdJVElDMy1HNmFSeUtOTDZfNTNKbDJMbTk1QURtNFBqc2ZnUm9EbGxBZndiN1BJQ0ZRS1BjbWRWRVRKN25XRXJENDctVGx1c0Z0UFRQeldGSHBXRV9YQkFGRVVycmlkbWMy?oc=5",
+     "data": "2026-12-10T23:55:57.000Z"
+    },
+    {
      "titulo": "Goiás anuncia Lucas Drubscky como novo diretor de futebol",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/10/goias-anuncia-lucas-drubscky-como-novo-diretor-de-futebol.ghtml",
@@ -1910,27 +1928,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/10/goias-encaminha-contratacao-do-diretor-de-futebol-lucas-drubscky.ghtml",
      "data": "2026-12-10T15:55:48.000Z"
-    },
-    {
-     "titulo": "Vila Nova pode mandar clássico contra o Goiás no Antônio Accioly, do Atlético-GO; entenda",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/09/vila-nova-pode-mandar-classico-contra-o-goias-no-antonio-accioly-do-atletico-go-entenda.ghtml",
-     "data": "2026-12-09T21:10:55.000Z"
-    },
-    {
-     "titulo": "Vitória encaminha contratação do diretor de futebol Michel Alves, do Goiás",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/go/futebol/noticia/2026/12/09/vitoria-encaminha-contratacao-do-diretor-de-futebol-michel-alves-do-goias.ghtml",
-     "data": "2026-12-09T15:44:43.000Z"
-    },
-    {
-     "titulo": "Ranking da CBF: Atlético-GO e Vila caem; Goiás mantém posição",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/go/futebol/noticia/2026/12/08/ranking-da-cbf-atletico-go-e-vila-caem-goias-mantem-posicao.ghtml",
-     "data": "2026-12-08T22:19:04.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:48.466Z",
+   "noticias_em": "2026-12-12T00:17:15.732Z",
    "texto": "O Goiás atravessa uma boa fase: somou 10 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Sport por 3 a 0 fora de casa. Em 8º lugar, com 58 pontos, o Goiás já não briga pelo acesso nem corre risco de cair: a temporada é de transição. Nos últimos 5 jogos, foram 5 gols marcados e 4 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Goiás consegue empréstimo e paga parte dos atrasados com elenco e funcionários” (Globo Esporte). A temporada do Goiás na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T22:20:19.306Z",
@@ -1952,6 +1952,18 @@
   },
   "juventude": {
    "noticias": [
+    {
+     "titulo": "Juventude avalia contratação do meia Vitor Bueno; veja detalhes",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/11/juventude-avalia-contratacao-do-meia-vitor-bueno-veja-detalhes.ghtml",
+     "data": "2026-12-11T22:22:29.000Z"
+    },
+    {
+     "titulo": "Juventude mantém base titular e projeta número de contratações para a Série A",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/11/juventude-mantem-base-titular-e-projeta-numero-de-contratacoes-para-a-serie-a.ghtml",
+     "data": "2026-12-11T11:00:00.000Z"
+    },
     {
      "titulo": "Juventude acerta contratação de atacante Thiaguinho, do CRB",
      "veiculo": "Globo Esporte",
@@ -1975,27 +1987,21 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/09/juventude-renova-com-meia-gabriel-pires-atacante-titular-nao-fica.ghtml",
      "data": "2026-12-09T19:30:27.000Z"
-    },
-    {
-     "titulo": "Vice de futebol do Juventude atualiza renovação com Jandrei e revela interesse em Marcelo Grohe",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/09/vice-de-futebol-do-juventude-atualiza-renovacao-com-jandrei-e-revela-interesse-em-marcelo-grohe.ghtml",
-     "data": "2026-12-09T11:14:41.000Z"
-    },
-    {
-     "titulo": "Fica no Juventude? Alan Ruschel responde sobre plano de carreira fora dos gramados",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/07/fica-no-juventude-alan-ruschel-responde-sobre-plano-de-carreira-fora-dos-gramados.ghtml",
-     "data": "2026-12-07T15:00:00.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:50.158Z",
+   "noticias_em": "2026-12-12T00:17:17.675Z",
    "texto": "O momento do Juventude é bom, com 11 pontos conquistados nos últimos cinco jogos. No último jogo, venceu o Botafogo-SP por 2 a 0 em casa. Já são 9 jogos sem perder. Em 2º lugar, com 71 pontos, o Juventude já garantiu o acesso à Série A. O ataque está afiado, com 12 gols em 5 jogos. Nos bastidores, a notícia que mais chama atenção é “Novorizontino ou Juventude: o que é preciso para título da Série B? Entenda”, segundo o UOL Esporte. A temporada do Juventude na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T22:20:19.306Z"
   },
   "londrina": {
    "noticias": [
+    {
+     "titulo": "Romarinho explica escolha pelo projeto do Londrina para 2027",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/11/romarinho-explica-escolha-pelo-projeto-do-londrina-para-2027.ghtml",
+     "data": "2026-12-11T07:00:01.000Z"
+    },
     {
      "titulo": "De volta ao Londrina, Jeferson aposta em reencontro com técnico para acelerar adaptação no elenco",
      "veiculo": "Globo Esporte",
@@ -2019,21 +2025,33 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/03/londrina-anuncia-retorno-do-lateral-direito-jeferson-para-a-temporada-2027.ghtml",
      "data": "2026-12-03T13:50:41.000Z"
-    },
-    {
-     "titulo": "Londrina renova com Luan Ribeiro, e Kozlinski passa por cirurgia no joelho",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/01/londrina-renova-com-luan-ribeiro-e-kozlinski-passa-por-cirurgia-no-joelho.ghtml",
-     "data": "2026-12-01T15:23:22.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:51.761Z",
+   "noticias_em": "2026-12-12T00:17:19.495Z",
    "texto": "O Londrina vive uma fase de altos e baixos: 6 pontos nos últimos cinco jogos. No último jogo, venceu o Náutico por 2 a 1 em casa. Em 18º lugar, com 35 pontos, a queda para a Série C já está confirmada, infelizmente. A defesa preocupa, com 10 gols sofridos. Fora de campo, o assunto da semana é: “Londrina x Náutico: jogo da última rodada da Série B é antecipado e terá portões fechados” (Globo Esporte). A temporada do Londrina na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-12T00:38:16.278Z"
   },
   "nautico": {
    "noticias": [
+    {
+     "titulo": "Vinícius pede rescisão unilateral de contrato com o Náutico",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/11/vinicius-pede-rescisao-unilateral-de-contrato-com-o-nautico.ghtml",
+     "data": "2026-12-11T23:47:47.000Z"
+    },
+    {
+     "titulo": "Conselho Fiscal do Náutico reprova proposta orçamentária de 2027 e propõe folha de R$ 823 mil",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/11/conselho-fiscal-do-nautico-reprova-proposta-orcamentaria-de-2027-e-propoe-folha-de-r-823-mil.ghtml",
+     "data": "2026-12-11T21:31:38.000Z"
+    },
+    {
+     "titulo": "Sete dos 11 contratados pelo Náutico já se apresentaram para a pré-temporada",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/11/sete-dos-11-contratados-pelo-nautico-ja-se-apresentaram-para-a-pre-temporada.ghtml",
+     "data": "2026-12-11T07:00:01.000Z"
+    },
     {
      "titulo": "Sem Vinícius, Náutico inicia pré-temporada com elenco recheado de pratas da casa; veja lista",
      "veiculo": "Globo Esporte",
@@ -2051,27 +2069,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/10/nautico-inicia-pre-temporada-com-reforcos-remanescentes-e-indefinicao-sobre-vinicius.ghtml",
      "data": "2026-12-10T07:00:01.000Z"
-    },
-    {
-     "titulo": "Náutico trabalha com saída de Vinícius e projeta temporada sem o atacante",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/09/nautico-trabalha-com-saida-de-vinicius-e-projeta-temporada-sem-o-atacante.ghtml",
-     "data": "2026-12-09T21:05:39.000Z"
-    },
-    {
-     "titulo": "Náutico recusa proposta do futebol português por Kauã Maranhão",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/09/nautico-recusa-proposta-do-futebol-portugues-por-kaua-maranhao.ghtml",
-     "data": "2026-12-09T11:10:30.000Z"
-    },
-    {
-     "titulo": "De olho em 2027: veja jogos de Sport, Náutico e Santa Cruz contra Botafogo e Internacional na Série B",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/08/de-olho-em-2027-veja-jogos-de-sport-nautico-e-santa-cruz-contra-botafogo-e-internacional-na-serie-b.ghtml",
-     "data": "2026-12-08T07:00:01.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:53.480Z",
+   "noticias_em": "2026-12-12T00:17:21.467Z",
    "texto": "A fase não é das melhores para o Náutico: só 4 pontos nos últimos cinco jogos. No último jogo, perdeu para o Londrina por 2 a 1 fora de casa. Em 15º lugar, com 46 pontos, o Náutico já não briga pelo acesso nem corre risco de cair: a temporada é de transição. O ataque anda travado, com só 2 gols em 5 jogos. Fora de campo, o assunto da semana é: “Apenas cinco jogadores que disputaram a Série B pelo Náutico possuem contrato para 2027” (Globo Esporte). A temporada do Náutico na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-12T00:38:16.278Z",
@@ -2094,6 +2094,12 @@
   "novorizontino": {
    "noticias": [
     {
+     "titulo": "Novorizontino provoca Mirassol nas redes sociais e projeta rival na lanterna da Série A de 2027",
+     "veiculo": "Globo Esporte",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdEs1Ykd1cnJyY3VUUkt2eTgtQWFaTmNoUUJjb1FUdmNyNnluS1NhTjhDUjNSdXhpQ0s2MGdvLU9YS2JHVURPZVRJeXBxSzI3Q2JqcFhHMzA5WmtodXBBQ0oweXRTNVZfTGtGS1hZSTV4UnQwLThIUHEtUHllWUQxN1ZQWTJUeUZTY005dXdtUXZ2M19seEJyYjJQOU9mLVFFWWJrSU9hUWczczA0aG92b2FMZGdHZ1R5OU43R3pkOHMydlZEQXdnMW9oYnhZWjZkYWl5eThGSzluQkdlZUZTeHpsRHc0VzN2WkY1bVlkdjNKYmFyUS1B0gGGAkFVX3lxTE8yUnJUeEZ3Y3J3dEVMUFJjN1ZYNzRVMDhGU3pRN25LdV9TZERCWl8wU0lJYjB2bkEzM25TWHVJcnBOZ3B2OUZ3b0lrMUdNZUo4NnZ0OVZNaGJGVENuWFJMdEF6bGdwa182VHhlQTA5STNfaEIxVEo3bm5tSGFIV0tDbnp1X0ZiT282LTkyQzJDRmpDMUg1Z1E4UEZZTElNTzJBY3ZQWkZnN19wNUdWZFVFYXdaMlRaYkxYNDVmaUxpRjhxc21ONmhyZFNRN01CSWprVFBLTENRLVBZTDV4N29Wb09WU3BzOUdQeUNSV3Zhd3BMQVlvWF82OF9ELVVKbWhDR2VCcVE?oc=5",
+     "data": "2026-12-11T17:20:16.000Z"
+    },
+    {
      "titulo": "Palmeiras sinaliza ao Novorizontino o objetivo de vender Rômulo",
      "veiculo": "UOL Esporte",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVnJGanE0VjZwbU1CRXUwRXpWcTZjVUNtMC1TX0NXZGpudTNSQVR6S0YtMXVwYlpFbkNxeDdzSUwxbkpwLU1oVlJOQlh6OVgzbGE3bmxUdnlLMU9mMy02NTZ2WEFkVkdRWEstQWF1S3Blb0lQai1rTUctbmE3SnJtSURrcVRQaU0tNlFJZkJhcGVRU1F4TmdPM2xWbS1pdHlRdVRoMzI4ZEIzbkliOUw0WktXaHRtdWFNUktscTNza3g0Yk1VWi1vQU52WllBUmZLVVNn?oc=5",
@@ -2115,22 +2121,16 @@
      "titulo": "Mercado da Bola: Fúria Novorizontino encaminha contratação de Yago Felipe, ex-Fluminense",
      "veiculo": "UOL Esporte",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUE1zSmFnelFhWDlIb0JQV01IaTJhdWE5MWhlaUhuWXpTRVBXNEtqUHlTb2pRSXlNY0UxbEpmQy03aTNKd0lad2ZIc0xmcGY1SkluYVZmZC10M09hd2c4M2FtVW9NaV9qV0swdURkLXlzbmR4ekxJZVQ4ZlB0bXVlY2dPWG1HYXZ0UWpEWXFJTF9pb0JxcF9aWlJKQ0xtTDRMQ3N1MTBDZ0t3TmVqdkhSdjdoZGRzdjVzakJvYldfTEo3S21YTFR5enpaQllyWGlXU3hvcFkzSQ?oc=5",
-     "data": "2026-12-09T20:00:00.000Z"
+     "data": "2026-12-10T01:00:00.000Z"
     },
     {
      "titulo": "Novorizontino encaminha contratação do lateral Marcelo Hermes, do Criciúma",
      "veiculo": "Globo Esporte",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQM1FIS3RWM1JMQ2JQWG1pQ2p1d09ic3NRMkZUY2xyVFQ4SmtRNnFjX3hpR2tOV3R5RC05Yl9vQkc3R3YyT0J1T3NFNGlaYWsydXRqWGlzTnZaTndnaFJYU09Va0VwaVVVVUNpY1luMkI0UWxQZmEwZk5sLVNrd0VJZ1FMOWdNQzZMYkdSTlVCbmI5eVF4STg5ZnRDbkpUY3FhcjFqRkFEVGloZzUwVndrZ2xFOVI5eUE0d1JmUUJURHhNRUVJc1NFemNDY3ZiME52RTRUVmd2QXRMNHQ4N2RDLW5vREFONXRUTG1aT3hwTGVqQmtE0gGDAkFVX3lxTE53d0JoVGVEWVNqNzYxYVJmRmVYS0E1WHJMdWhHbml4dWQwY1VlUENXY2Y5ZDZqNG5xZ1ZvbXR4ZndEMkpyTmxWczAwck1INWI2dlZNUHhoQXg4bWJwOUhEb196UWFQS3pod1pHYVd5eDdHWmdDdFNLOHBkWTd1bzZTcnN5c29nWnpVOXRaWkZpMDBLeVYzcF9ZSzRaVVotN3dFbHJZRGk0c3BjNDU0c3E4UGs3VVprREZOLTcwTzBfQWR0UnVRY19pX3NKNlRqZHNzOGRBSUVKX0NGWjVCVnBWWEtpVVJKRWt2NnhRU1dvcy1PSnVReXRTLW0tNkxKUVNmWG8?oc=5",
      "data": "2026-12-08T19:01:33.000Z"
-    },
-    {
-     "titulo": "Ano de goleadas: Novorizontino venceu 13 jogos com diferença de três ou mais gols",
-     "veiculo": "Globo Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMV9SclZndndXb3RMZkp6YnpqUExEeG9FdHY3QXlNc2pDdW43V0k1cF9QRmFoQzU2RG40TVhOOWVyRlZ6NWh4ZUNqWXNsdzE4OWNwQlJyZjhObExyVzNlQkxHMTkyN0VuOEZCaWZ0Yk1KX2l3TkdZSjZaem9OSXRoQ1JkVi1iVEFaaDdyeXNxb1IzWGVsSU0zc3lRNW90alVFVGVibk1VRHFzSlNKVGRLTjNzQ0dpaklvOGNra0t3Z1BUT2NDR0RCSmdlM0tzTVY3Tk9YbHdlVXVRcU5MN1NSUnhYQTV0bmNxVzVFYUNESVRJa1EtRVlUdXBHd01xQdIBjAJBVV95cUxNa1F0emszRnUwZENVZWhEV3cySFkxNWtfdGZkbmI1WlgxUDFoaHFwSURVZXB2TEMxVmVCdllQSlhmRFJBU1VhOVVpY29Ua0w5RXVPdFF2aVQxMU5kS1lwY0NOaUxXZnRIZFNQcWJ6dmxlYmU2RVhqTjcxcW81Yzl4NnlSV0R4OXpnVjJPNGszRWZkeEpraWZTcVE2d2pGZ0NRb0pSYzF6Y2x2eWRHOXlKYnhWclFuWW5HSUJOOHN3TzZsZmFJUHgwOHV1YlpiZWQxeUZtTnYxZFRSOU5NWnJLZmVxOHM3b3Y1ZDlfdUhvaURvYWtEcG41aExVNXc4YUFtX0pJemZUMFU0YVNJ?oc=5",
-     "data": "2026-12-08T10:00:01.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:54.262Z",
+   "noticias_em": "2026-12-12T00:17:22.191Z",
    "texto": "Fase de ouro para o Novorizontino, que venceu 4 dos últimos cinco jogos. No último jogo, venceu o Criciúma por 1 a 0 fora de casa. São 4 vitórias seguidas. Em 1º lugar, com 73 pontos, o Novorizontino já é campeão da Série B e está de volta à Série A! Nos últimos 5 jogos, foram 8 gols marcados e 4 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Ao vivo: Criciúma x Novorizontino | Rodada 38 | Campeonato Brasileiro Série B”, segundo o Globo Esporte. A temporada do Novorizontino na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T22:20:19.306Z",
@@ -2165,13 +2165,31 @@
      "data": "2026-12-05T21:13:02.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:55.902Z",
+   "noticias_em": "2026-12-12T00:17:24.120Z",
    "texto": "O Operário atravessa uma boa fase: somou 9 dos últimos 15 pontos possíveis. No último jogo, venceu a Ponte Preta por 2 a 0 fora de casa. Em 9º lugar, com 57 pontos, o Operário já não briga pelo acesso nem corre risco de cair: a temporada é de transição. Nos últimos 5 jogos, foram 7 gols marcados e 5 sofridos: tudo bem equilibrado. Fora de campo, o assunto da semana é: “Ponte Preta x Operário-PR: jogo da última rodada da Série B é antecipado pela CBF” (Globo Esporte). A temporada do Operário na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-13T00:17:48.181Z"
   },
   "ponte-preta": {
    "noticias": [
+    {
+     "titulo": "Pedro Lopes: Fair play: agência da CBF recebe denúncia de 47 clubes contra Ponte Preta",
+     "veiculo": "UOL Esporte",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDhsdVd6OWRJVDluaGxEazN3VERvRW52ZDlIblFMNkNYcTRlWFZaZVBBMXI4dGJVLTYwR24yZ2NBQ2dBaXFBZXVULTVrR2M0b1hheTBkM1ZVQW5aT21vcjFQd2NWTWNZOTZlNDRtRkFxZVU2U3B3U2Q0c1k1U1BUNnpFdGV4MmpSdnpQcklnbFdhM01WbzAwc0ludzdCR0k1dkJFV0llVV9tVFpSMU9aTGxGZVhnRnJkLTZ5czVYem44eGtDc2JWRC1FbVh4U0xXYURhbw?oc=5",
+     "data": "2026-12-11T19:05:39.000Z"
+    },
+    {
+     "titulo": "Ponte Preta é denunciada por 47 clubes, e caso será levado à Fifa",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/11/agencia-da-cbf-recebe-denuncia-de-47-clubes-contra-a-ponte-preta-e-vai-comunicar-caso-a-fifa.ghtml",
+     "data": "2026-12-11T18:37:47.000Z"
+    },
+    {
+     "titulo": "Com dívida milionária, Ponte Preta pode ser punida pela Fifa? Entenda os riscos",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/11/com-divida-milionaria-ponte-preta-pode-ser-punida-pela-fifa-entenda-os-riscos.ghtml",
+     "data": "2026-12-11T11:56:22.000Z"
+    },
     {
      "titulo": "Clubes preparam boicote contra a Ponte Preta e estudam ir à Fifa",
      "veiculo": "ESPN",
@@ -2189,27 +2207,9 @@
      "veiculo": "UOL Esporte",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVks0MjJDREt3U2pMTkVSM09uSEhFaHotZUZ3LXZQTHFZb25mVE5Jd2ZqNEFWOExJZ3I2WDVFSldDMmZuY2xUNFdpUmdOTEVFRUg1NEJmellNY0pmQWk3ckx3R2VsdG8?oc=5",
      "data": "2026-12-10T10:31:15.000Z"
-    },
-    {
-     "titulo": "Rodrigo Mattos: Clubes preparam denúncia contra Ponte Preta por ação anti-fair play",
-     "veiculo": "UOL Esporte",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb2dhZ2U3RWZha0F6ZE9DdzJsSjE5SnpfZzhjY0ZLWk9CNDl5N3ZMejNmMEVwcTJzeElwb0I2VE94VDV0ZGFrZjl2MjA3bHRuVkRhMS1WX0xpazVNVnd6X19HWTJ4aW9oVUMtOENVNmRMNkJvNFhXejh2dURyb1FRMTFSd3JuRE8yYTZsRldWWjFwbF9wb182OE1xQ3MwRjdTWTZVYlZKMUx2N2xUUTVuWl9ZQ2l0OXdueWdkd2JVN2ZYLWVhdUlnWmVBRjZkWGFNanFOMm1YcjVTTGtx?oc=5",
-     "data": "2026-12-10T07:46:00.000Z"
-    },
-    {
-     "titulo": "Clubes das séries A, B e C preparam boicote e estudam ir à Fifa contra Ponte Preta; entenda os bastidores",
-     "veiculo": "ESPN",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVlkZmhUVnpVMkZaclA4a0UtT1piVTcxdWxzMnpUSXc0Ni1weXZFSEk0UlFVdWxaOXZCelI2RFV1eW9FQnpkaGFJRTl3RmVRZjU3RUNjYWlQMmt0N3piZFdET0d1Yk91aG5WTWxkREdNUG5jSTh3RUhZempMcWJmUmJZcU96Mk1YNWtjeElvXzUwN01EMkZERklSSmptX3NRZGZsSWRmdXhDUUQ1NmVXY3hUeWdQUHJScUI2QXp5T0dadlJSMG1RZ3o4ZFFkZktHMmFNZXdWbm82TTg?oc=5",
-     "data": "2026-12-10T01:43:00.000Z"
-    },
-    {
-     "titulo": "Sem atuar em 2026, ex-São Paulo retorna à Ponte Preta para segunda passagem",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/09/sem-atuar-em-2026-ex-sao-paulo-retorna-a-ponte-preta-para-segunda-passagem.ghtml",
-     "data": "2026-12-09T20:00:00.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:57.707Z",
+   "noticias_em": "2026-12-12T00:17:25.832Z",
    "texto": "A fase é ruim para a Ponte Preta, que fez só 2 pontos dos últimos 15 possíveis. No último jogo, perdeu para o Operário por 2 a 0 em casa. São 3 derrotas seguidas. Em 20º lugar, com 15 pontos, a queda para a Série C já está confirmada, infelizmente. O ataque anda travado, com só 3 gols em 5 jogos. Nos bastidores, a notícia que mais chama atenção é “Morre Julio José Pepicelli, ex-lateral revelado na Ponte Preta e campeão pelo Athletico”, segundo o Globo Esporte. A temporada da Ponte Preta na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-13T00:17:48.181Z",
@@ -2232,6 +2232,12 @@
   "sao-bernardo": {
    "noticias": [
     {
+     "titulo": "Guarani avança em negociação e fica perto de contratar dupla do São Bernardo",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/11/guarani-avanca-em-negociacao-e-fica-perto-de-contratar-dupla-do-sao-bernardo.ghtml",
+     "data": "2026-12-11T11:18:49.000Z"
+    },
+    {
      "titulo": "Ceará anuncia lateral-direito Rodrigo Ferreira, ex-São Bernardo",
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/ce/futebol/noticia/2026/12/10/ceara-anuncia-lateral-direito-rodrigo-ferreira-ex-sao-bernardo.ghtml",
@@ -2244,7 +2250,7 @@
      "data": "2026-12-02T19:13:02.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:49:59.377Z",
+   "noticias_em": "2026-12-12T00:17:27.508Z",
    "texto": "Nem lá, nem cá: o São Bernardo fez 7 dos últimos 15 pontos possíveis. No último jogo, ficou no 2 a 2 com o Athletic em casa. Em 11º lugar, com 53 pontos, o São Bernardo já não briga pelo acesso nem corre risco de cair: a temporada é de transição. Nos últimos 5 jogos, foram 8 gols marcados e 8 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Chapecoense encaminha a contratação do técnico Vinícius Bergantin, do São Bernardo”, segundo o Globo Esporte. A temporada do São Bernardo na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-13T01:45:35.642Z",
@@ -2260,6 +2266,12 @@
   },
   "sport": {
    "noticias": [
+    {
+     "titulo": "Eleição do Sport coloca em disputa dois projetos e um desafio de modernização",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/pe/blogs/cabral-neto/post/2026/12/11/eleicao-do-sport-coloca-em-disputa-dois-projetos-e-um-desafio-de-modernizacao.ghtml",
+     "data": "2026-12-11T07:00:00.000Z"
+    },
     {
      "titulo": "Volante retorna ao Cruzeiro sem estrear pelo Sport, que mantém parte dos direitos; entenda",
      "veiculo": "Globo Esporte",
@@ -2289,21 +2301,21 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/08/de-olho-em-2027-veja-jogos-de-sport-nautico-e-santa-cruz-contra-botafogo-e-internacional-na-serie-b.ghtml",
      "data": "2026-12-08T07:00:01.000Z"
-    },
-    {
-     "titulo": "Contratações do Sport para 2027: veja quem chega, quem fica e quem vai embora",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/07/contratacoes-do-sport-para-2027-veja-quem-chega-quem-fica-e-quem-vai-embora.ghtml",
-     "data": "2026-12-07T07:00:00.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:50:01.045Z",
+   "noticias_em": "2026-12-12T00:17:29.464Z",
    "texto": "Nem lá, nem cá: o Sport fez 7 dos últimos 15 pontos possíveis. No último jogo, venceu o Goiás por 3 a 0 em casa. Em 9º lugar, com 58 pontos, o Sport já não briga pelo acesso nem corre risco de cair: a temporada é de transição. Nos últimos 5 jogos, foram 8 gols marcados e 7 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Dois reforços do Sport chegam à última rodada da Série B ainda sem estrear”, segundo o Globo Esporte. A temporada do Sport na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-14T22:20:19.306Z"
   },
   "vila-nova": {
    "noticias": [
+    {
+     "titulo": "Vila Nova demonstra interesse em Pedro Raul, do Corinthians",
+     "veiculo": "Globo Esporte",
+     "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/11/vila-nova-demonstra-interesse-e-tenta-viabilizar-contratacao-de-pedro-raul-do-corinthians.ghtml",
+     "data": "2026-12-11T17:18:01.000Z"
+    },
     {
      "titulo": "Vila Nova cogita levar jogos de maior apelo na Série A para Brasília",
      "veiculo": "Globo Esporte",
@@ -2333,15 +2345,9 @@
      "veiculo": "Globo Esporte",
      "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/08/vila-nova-renova-contrato-do-meia-dodo-ate-2027.ghtml",
      "data": "2026-12-08T20:42:25.000Z"
-    },
-    {
-     "titulo": "Vila Nova define data de reapresentação para a pré-temporada de 2027",
-     "veiculo": "Globo Esporte",
-     "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/07/vila-nova-define-data-de-reapresentacao-para-a-pre-temporada-de-2027.ghtml",
-     "data": "2026-12-07T20:15:47.000Z"
     }
    ],
-   "noticias_em": "2026-12-10T23:50:02.618Z",
+   "noticias_em": "2026-12-12T00:17:31.193Z",
    "texto": "O Vila Nova anda devendo, com apenas 5 dos últimos 15 pontos possíveis. No último jogo, perdeu para o Fortaleza por 1 a 0 fora de casa. Em 3º lugar, com 66 pontos, o acesso está bem encaminhado: 100% de chance pelas nossas simulações. Nos últimos 5 jogos, foram 7 gols marcados e 8 sofridos: tudo bem equilibrado. Nos bastidores, a notícia que mais chama atenção é “Vila Nova pode ter mudança no ataque em decisão contra o Atlético-GO; veja a provável escalação”, segundo o Globo Esporte. A temporada do Vila Nova na Série B já terminou.",
    "autor": "frases",
    "texto_em": "2026-11-28T01:53:34.474Z"
