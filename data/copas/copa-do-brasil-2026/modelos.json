@@ -1,8 +1,8 @@
 {
   "competicao": "Copa do Brasil",
   "temporada": 2026,
-  "dados_baixados_em": "2026-12-20T10:06:03-03:00",
-  "estimado_em": "2026-12-20T10:06:05-03:00",
+  "dados_baixados_em": "2026-12-21T13:42:17-03:00",
+  "estimado_em": "2026-12-21T13:42:20-03:00",
   "parametros": {
     "forca_prior": 3,
     "gols_por_jogo_prior": 2.5,
