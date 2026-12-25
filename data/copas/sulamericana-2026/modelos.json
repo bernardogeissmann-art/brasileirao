@@ -1,8 +1,8 @@
 {
   "competicao": "Copa Sul-Americana",
   "temporada": 2026,
-  "dados_baixados_em": "2026-12-24T11:42:07-03:00",
-  "estimado_em": "2026-12-24T11:42:09-03:00",
+  "dados_baixados_em": "2026-12-25T11:35:05-03:00",
+  "estimado_em": "2026-12-25T11:35:08-03:00",
   "parametros": {
     "forca_prior": 3,
     "gols_por_jogo_prior": 2.5,
