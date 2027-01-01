@@ -1,8 +1,8 @@
 {
   "competicao": "Copa Libertadores",
   "temporada": 2026,
-  "dados_baixados_em": "2026-12-31T12:07:31-03:00",
-  "estimado_em": "2026-12-31T12:07:34-03:00",
+  "dados_baixados_em": "2027-01-01T12:39:47-03:00",
+  "estimado_em": "2027-01-01T12:39:49-03:00",
   "parametros": {
     "forca_prior": 3,
     "gols_por_jogo_prior": 2.5,
